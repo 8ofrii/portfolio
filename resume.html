@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mahmoud Abd El-Ghaffar - Resume</title>
+  <title>Mahmoud Abd El-Ghaffar - AI Product Engineer Resume</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,65 +15,85 @@
       padding: 0;
     }
     body {
-      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       color: #0f172a;
-      background-color: #f1f5f9;
-      padding: 36px 20px;
-      line-height: 1.5;
+      background-color: #f8fafc;
+      padding: 32px 20px;
+      line-height: 1.55;
     }
     .print-bar {
       max-width: 860px;
       margin: 0 auto 20px;
       display: flex;
+      flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
+      gap: 12px;
       background: #0f172a;
       color: #fff;
       padding: 14px 24px;
       border-radius: 10px;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.12);
     }
-    .print-btn {
-      background: #0284c7;
-      color: #fff;
-      border: none;
-      padding: 10px 22px;
+    .bar-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
       border-radius: 6px;
       font-weight: 700;
-      font-size: 14px;
+      font-size: 13.5px;
+      text-decoration: none;
       cursor: pointer;
-      transition: background 0.2s;
+      border: none;
+      transition: all 0.2s ease;
     }
-    .print-btn:hover {
+    .btn-primary {
+      background: #0284c7;
+      color: #fff;
+    }
+    .btn-primary:hover {
       background: #0369a1;
+    }
+    .btn-secondary {
+      background: #334155;
+      color: #f8fafc;
+    }
+    .btn-secondary:hover {
+      background: #475569;
     }
     .page-container {
       max-width: 860px;
       margin: 0 auto;
       background: #ffffff;
-      padding: 44px 52px;
-      box-shadow: 0 12px 35px rgba(0,0,0,0.07);
+      padding: 44px 50px;
+      box-shadow: 0 4px 25px rgba(0,0,0,0.05);
       border-radius: 10px;
+      border: 1px solid #e2e8f0;
     }
     .header {
-      border-bottom: 2.5px solid #0284c7;
+      border-bottom: 2px solid #0284c7;
       padding-bottom: 16px;
       margin-bottom: 22px;
     }
     .header h1 {
       font-family: 'Outfit', sans-serif;
-      font-size: 27px;
+      font-size: 26px;
       font-weight: 800;
       color: #0f172a;
       letter-spacing: -0.5px;
       margin-bottom: 4px;
     }
     .header .title {
-      font-size: 14px;
+      font-size: 14.5px;
       font-weight: 700;
       color: #0284c7;
       margin-bottom: 10px;
-      letter-spacing: 0.2px;
     }
     .header .contact-info {
       font-size: 13px;
@@ -88,7 +108,7 @@
       font-size: 13px;
       display: flex;
       flex-wrap: wrap;
-      gap: 18px;
+      gap: 16px;
     }
     .header a {
       color: #0284c7;
@@ -100,7 +120,7 @@
     }
     h2 {
       font-family: 'Outfit', sans-serif;
-      font-size: 14.5px;
+      font-size: 14px;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.8px;
@@ -110,7 +130,7 @@
       margin: 20px 0 10px;
     }
     p {
-      font-size: 12.8px;
+      font-size: 13px;
       color: #334155;
       margin-bottom: 10px;
       line-height: 1.6;
@@ -123,7 +143,7 @@
       margin-bottom: 14px;
     }
     .skill-row {
-      font-size: 12.5px;
+      font-size: 12.8px;
       color: #334155;
       line-height: 1.5;
     }
@@ -137,7 +157,9 @@
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      margin-bottom: 4px;
+      margin-bottom: 3px;
+      flex-wrap: wrap;
+      gap: 4px;
     }
     .exp-role {
       font-size: 14.5px;
@@ -145,7 +167,7 @@
       color: #0f172a;
     }
     .exp-company {
-      font-size: 13.5px;
+      font-size: 14px;
       font-weight: 700;
       color: #0284c7;
     }
@@ -157,12 +179,18 @@
       padding: 2px 8px;
       border-radius: 4px;
     }
+    .exp-sub {
+      font-size: 12px;
+      font-style: italic;
+      color: #64748b;
+      margin-bottom: 6px;
+    }
     ul {
       padding-left: 18px;
-      margin-top: 5px;
+      margin-top: 4px;
     }
     li {
-      font-size: 12.5px;
+      font-size: 12.8px;
       color: #334155;
       margin-bottom: 5px;
       line-height: 1.55;
@@ -170,6 +198,32 @@
     }
     li strong {
       color: #0f172a;
+    }
+    .project-card {
+      margin-bottom: 14px;
+    }
+    .project-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: #0f172a;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .badge {
+      font-size: 11px;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-weight: 700;
+    }
+    .badge-public {
+      background: #e0f2fe;
+      color: #0369a1;
+    }
+    .badge-internal {
+      background: #f1f5f9;
+      color: #475569;
     }
 
     @media print {
@@ -182,6 +236,7 @@
       }
       .page-container {
         box-shadow: none;
+        border: none;
         padding: 0;
         max-width: 100%;
       }
@@ -198,37 +253,42 @@
 
   <div class="print-bar">
     <span><strong>Mahmoud Abd El-Ghaffar — Curriculum Vitae</strong></span>
-    <button class="print-btn" onclick="window.print()">📥 Save / Download PDF</button>
+    <div class="bar-actions">
+      <a href="Mahmoud_Abd_El-Ghaffar_Resume.pdf" download class="btn btn-primary">📥 Download PDF</a>
+      <a href="Mahmoud_Abd_El-Ghaffar_AI_Product_Engineer.docx" download class="btn btn-secondary">📄 Download DOCX</a>
+      <button class="btn btn-secondary" onclick="window.print()">🖨️ Print</button>
+    </div>
   </div>
 
   <div class="page-container">
     <div class="header">
       <h1>MAHMOUD ABD EL-GHAFFAR (Mahmoud Zanaty)</h1>
-      <div class="title">AI Automation & Integration Architect | Multi-Agent Systems, Enterprise ERP BI & Core Engineering</div>
+      <div class="title">AI Product Engineer | AI Solutions, Automation & Web Applications</div>
       <div class="contact-info">
-        <span>📍 Benha / Cairo, Egypt</span>
+        <span>📍 Cairo / Benha, Egypt</span>
         <span>📞 <a href="tel:+201024190741">+20 102 419 0741</a></span>
-        <span>✉️ mahmoudzanaty454@gmail.com</span>
+        <span>✉️ <a href="mailto:mahmoudzanaty454@gmail.com">mahmoudzanaty454@gmail.com</a></span>
       </div>
       <div class="contact-links">
         <span>🔗 LinkedIn: <a href="https://www.linkedin.com/in/mahmoud-abd-el-gaffar-4aa378219/" target="_blank">linkedin.com/in/mahmoud-abd-el-gaffar-4aa378219</a></span>
-        <span>🌐 Portfolio: <a href="https://portfolio-mrt6.onrender.com/" target="_blank">https://portfolio-mrt6.onrender.com/</a></span>
+        <span>💻 GitHub: <a href="https://github.com/8ofrii" target="_blank">github.com/8ofrii</a></span>
+        <span>🌐 Portfolio: <a href="https://portfolio-mrt6.onrender.com/" target="_blank">portfolio-mrt6.onrender.com</a></span>
       </div>
     </div>
 
     <h2>Professional Summary</h2>
     <p>
-      Accomplished <strong>Computer Engineer</strong> and <strong>AI Agent Architect</strong> with extensive expertise designing, scaling, and deploying autonomous AI agent networks, enterprise <strong>Pinecone</strong> RAG pipelines, and multi-platform automation ecosystems. Built and co-built <strong>30+ native integration nodes in AI MicroMind Core</strong> and engineered <strong>30+ production AI workflows</strong> connecting enterprise ERPs (<strong>Oracle, Microsoft Dynamics, SAP, Odoo, Oracle Fusion, Dynamics 365 OData, SQL</strong>) with advanced LLMs (<strong>GPT-4o, Claude 3.5 Sonnet, Gemini 2.0 Flash</strong>). Architect of the <strong>AI MicroMind App & Rebort Bot Conversational BI Framework</strong>, full-stack mobile applications, MicroMind MicroApps middleware, and custom integrations across 12+ enterprise platforms (<strong>Lark Suite, Bubble.io, Teamwork, ConnectWise, Zoom, Slack, WAPA</strong>). Proficient in <strong>Docker, AWS, Linux VPS, Render, and GitHub CI/CD</strong>.
+      Computer Engineering graduate and AI Product Engineer specializing in translating business requirements into complete, production-ready digital products. Experienced in end-to-end technical ownership—spanning requirements research, solution architecture, AI-assisted development (leveraging Claude Code and Google Antigravity), API integrations, and thorough testing. Proven ability in developing custom platform integration nodes, conversational BI data agents over relational databases, workflow creation and monetization systems, and responsive web dashboards.
     </p>
 
     <h2>Core Technical Competencies</h2>
     <div class="skills-list">
-      <div class="skill-row">• <strong>Agent & Workflow Frameworks:</strong> MicroMind Platform (30+ Native Core Nodes), n8n, LangChain (Expert), LangGraph (Advanced), Model Context Protocol (MCP), Webhooks, Schedulers</div>
-      <div class="skill-row">• <strong>Enterprise ERPs & Database BI:</strong> Conversational BI over Oracle ERP, Oracle Fusion, Dynamics 365 OData, SAP, Odoo, PostgreSQL, SQL Server, LLM-to-SQL</div>
-      <div class="skill-row">• <strong>Vector Databases & RAG:</strong> Pinecone Vector DB (Hybrid Dense+Sparse Search), OpenAI Embeddings, PGVector, Contextual Chunking & Retrieval</div>
-      <div class="skill-row">• <strong>Custom App Dev & Integrations:</strong> Lark Suite, Bubble.io, Teamwork, Teamwork Desk, ConnectWise, ClickUp, Zoom, Slack, Discord, Telegram, WAPA (WhatsApp API)</div>
-      <div class="skill-row">• <strong>Mobile & Full-Stack Engineering:</strong> Full-Stack Mobile Applications (Front-End & Back-End), AI MicroMind MicroApps Middleware, Node.js, Python, REST APIs, WebSockets</div>
-      <div class="skill-row">• <strong>DevOps, Cloud & AI Acceleration:</strong> Docker, AWS, DigitalOcean Linux VPS, Render, GitHub CI/CD, Google Antigravity, Claude Code, OpenAI Codex</div>
+      <div class="skill-row">• <strong>AI & Automation:</strong> AI Agents, Workflow Automation, Flowise, MicroMind Platform, n8n, Make, Zapier, RAG Concepts, LangChain, LangGraph, Model Context Protocol (MCP), LLM APIs.</div>
+      <div class="skill-row">• <strong>Enterprise Integrations:</strong> REST APIs, Webhooks, OAuth 2.0, Google Workspace, Microsoft 365, CRM Integrations (HubSpot), ERP Data Interfaces, WhatsApp Business API (WAPA).</div>
+      <div class="skill-row">• <strong>Web & UI Engineering:</strong> HTML5, CSS3, JavaScript (Practical Foundation), Bootstrap, Responsive UI/UX, Component Architecture, Product Dashboards.</div>
+      <div class="skill-row">• <strong>Databases:</strong> PostgreSQL (Direct Hands-on), MySQL, Relational Schema Design, Parameterized Querying.</div>
+      <div class="skill-row">• <strong>Tools & Deployment:</strong> Google Antigravity, Claude Code, Git/GitHub, Docker, Render, AWS, Linux VPS.</div>
+      <div class="skill-row">• <strong>Programming Foundations:</strong> JavaScript (Practical), TypeScript (Basic), Python (Basic).</div>
     </div>
 
     <h2>Professional Experience</h2>
@@ -238,55 +298,73 @@
         <div>
           <span class="exp-role">AI & Automation Engineer</span> — <span class="exp-company">AI MicroMind</span>
         </div>
-        <span class="exp-date">2024 – 2026</span>
+        <span class="exp-date">2024 – Present</span>
       </div>
+      <div class="exp-sub">Startup environment with end-to-end task ownership across platform features and integrations:</div>
       <ul>
-        <li>Built and co-built <strong>30+ native integration nodes directly inside AI MicroMind Core</strong> (Node.js runtime) for WAPA (WhatsApp API), Telegram, Gmail, Weather, MCP Client, Pinecone, Webhooks, Schedulers, and PostgreSQL Audit Loggers using AI coding tools (<strong>Antigravity, Claude Code, Codex</strong>).</li>
-        <li>Architected the <strong>AI MicroMind App</strong> featuring the <strong>Rebort Bot Framework</strong> and <strong>Advanced BI & Reporting Tools</strong>, enabling non-technical users to query on-premise ERPs (<strong>Oracle, SAP, Microsoft Dynamics, Odoo, SQL</strong>) and cloud platforms (<strong>Oracle Fusion, Dynamics 365 OData</strong>) via natural language.</li>
-        <li>Engineered full-stack mobile applications (frontend & backend) and constructed <strong>AI MicroMind MicroApps</strong>, establishing plug-and-play middleware to integrate third-party applications into the MicroMind ecosystem.</li>
-        <li>Developed custom integration applications and automated event pipelines across <strong>Lark Suite, Bubble.io, Teamwork, Teamwork Desk, ConnectWise, ClickUp, Zoom, Slack, Discord, Telegram, Facebook Messenger, and WAPA</strong>.</li>
-        <li>Constructed multi-agent graph workflows using <strong>LangChain (Expert)</strong> and <strong>LangGraph (Advanced)</strong>, implementing Model Context Protocol (MCP) server dispatchers for safe backend script execution via Claude and GPT prompts.</li>
-        <li>Managed containerization, deployment, server monitoring, and continuous integration across <strong>AWS, Docker, DigitalOcean Linux VPS, Render, and GitHub Actions</strong>.</li>
+        <li><strong>End-to-End Ownership:</strong> Independently owned technical tasks from requirements definition through research, implementation direction, testing, and production delivery.</li>
+        <li><strong>Platform & Node Development:</strong> Engineered and enhanced native platform nodes in Node.js runtime (including WAPA WhatsApp API, Telegram, Webhook dispatchers, Cron Schedulers, and PostgreSQL logging) utilizing AI-assisted development tools (Claude Code, Google Antigravity).</li>
+        <li><strong>AI Data Agent & Reporting:</strong> Developed an AI Data Agent translating natural language queries into relational database operations, delivering automated analytical business summaries without manual SQL reporting.</li>
+        <li><strong>Workflow Creation & Monetization (Internal):</strong> Researched and integrated Flowise platform APIs to build an end-to-end workflow creation engine; enabled automated Chatflow/Agent Flow construction from natural language problem definitions with LLM model selection, API key configuration, and monetization mechanisms.</li>
+        <li><strong>Web Applications & Dashboards:</strong> Built and deployed responsive web dashboards connecting client interfaces with backend APIs and PostgreSQL databases on Render.</li>
       </ul>
     </div>
 
     <div class="exp-item">
       <div class="exp-header">
         <div>
-          <span class="exp-role">Automation Engineer</span> — <span class="exp-company">Operatives (IT Services)</span>
+          <span class="exp-role">Workflow Automation & Operations Specialist</span> — <span class="exp-company">Operatives</span>
         </div>
-        <span class="exp-date">Jun 2021 – Jan 2022</span>
+        <span class="exp-date">2020 – 2022</span>
       </div>
       <ul>
-        <li>Analyzed cross-departmental business workflows and engineered automated data synchronization pipelines, eliminating manual operational bottlenecks and accelerating cross-functional service delivery.</li>
+        <li><strong>Workflow Automation (2021 – 2022):</strong> Designed and maintained internal event-driven automations using n8n, Zapier, Make, and Teamwork; eliminated manual data entry bottlenecks through webhook integrations and dynamic variable mapping.</li>
+        <li><strong>Operations & E-Invoicing Support (2020 – 2021):</strong> Troubleshooted operational discrepancies and supported electronic invoicing system workflows across enterprise business systems.</li>
       </ul>
     </div>
 
-    <div class="exp-item">
-      <div class="exp-header">
-        <div>
-          <span class="exp-role">Operation Engineer & Admin</span> — <span class="exp-company">Operatives (IT Services)</span>
-        </div>
-        <span class="exp-date">Jan 2020 – Jun 2021</span>
+    <h2>Selected Key Projects</h2>
+
+    <div class="project-card">
+      <div class="project-title">
+        <span>1. Smart Task Assistant</span>
+        <span class="badge badge-public">Public Production</span>
+        <span>• <a href="https://github.com/8ofrii/smart-task-assistant" target="_blank">github.com/8ofrii/smart-task-assistant</a></span>
+        <span>• <a href="https://smart-task-assistant-5gu8.onrender.com" target="_blank">Live Demo</a></span>
       </div>
       <ul>
-        <li>Administered IT infrastructure operations, monitored workflow execution logs, enforced strict SLA compliance, and resolved technical service tickets.</li>
+        <li><strong>Architecture & Security:</strong> Built an intelligent task management system in TypeScript & PostgreSQL enforcing deterministic Role-Based Access Control (RBAC) that isolates the AI layer from operational execution. Features comprehensive audit logging, Arabic NLP handling, and <strong>29 automated tests</strong> (Vitest).</li>
       </ul>
     </div>
 
-    <h2>Key Technical Architecture Projects</h2>
-    <ul>
-      <li>• <strong>AI MicroMind App & Rebort Bot Framework:</strong> Conversational BI reporting engine translating natural language prompts into live SQL/OData queries across Oracle, SAP, Dynamics 365, Odoo, and SQL databases.</li>
-      <li>• <strong>AI MicroMind Core Node Architecture (30+ Native Nodes):</strong> Custom Node.js native nodes extending core platform capabilities for WAPA, Telegram, Gmail, Weather, MCP, Pinecone, and Cron Schedulers.</li>
-      <li>• <strong>AI MicroMind MicroApps & Mobile Architecture:</strong> Modular middleware connecting cross-platform mobile apps and 12+ SaaS platforms (Lark, Bubble.io, Teamwork, ConnectWise, ClickUp, Zoom, Slack).</li>
-      <li>• <strong>Stateful Multi-Agent Graphs (LangChain & LangGraph):</strong> Hierarchical supervisor agent graphs featuring state persistence, conditional branching, and self-correcting prompt loops.</li>
-      <li>• <strong>Pinecone Enterprise RAG & Telemetry Suite:</strong> Hybrid dense/sparse semantic retrieval pipeline paired with PostgreSQL audit logging and LangSmith observability.</li>
-      <li>• <strong>Cloud DevOps & Containerization Suite:</strong> Multi-stage Dockerized environments deployed across AWS, DigitalOcean Linux VPS, and Render with automated CI/CD.</li>
-    </ul>
+    <div class="project-card">
+      <div class="project-title">
+        <span>2. AI Workflow Creation & Monetization Engine</span>
+        <span class="badge badge-internal">Internal Development</span>
+      </div>
+      <ul>
+        <li><strong>Flowise API Integration:</strong> Researched Flowise APIs to automate Chatflow and Agent Flow creation from natural language descriptions; implemented API key management and token-based usage monetization with complete endpoint testing.</li>
+      </ul>
+    </div>
 
-    <h2>Education</h2>
-    <p><strong>B.Sc. in Computer Engineering</strong> — Faculty of Engineering Shoubra, Benha University (Benha, Egypt)</p>
-    <p style="font-size: 12px; color: #64748b;">Specialization: Computer Systems Architecture, Database Management Systems, Software Engineering & AI Systems.</p>
+    <div class="project-card">
+      <div class="project-title">
+        <span>3. AI Data Agent & Conversational Reporting</span>
+        <span class="badge badge-internal">Internal Project</span>
+      </div>
+      <ul>
+        <li><strong>Business Intelligence:</strong> Engineered a natural-language-to-SQL conversational interface that inspects schema metadata and extracts structured business reports securely without manual SQL report writing.</li>
+      </ul>
+    </div>
+
+    <h2>Education & Professional Training</h2>
+    <div style="margin-bottom: 8px;">
+      <p style="margin-bottom: 2px;"><strong>B.Sc. in Computer Engineering</strong> — Faculty of Engineering Shoubra, Benha University (2025)</p>
+    </div>
+    <div>
+      <p style="margin-bottom: 2px;"><strong>Web Design & Freelancing Professional Diploma (120 Hours)</strong> — NTI / ITIDA (National Telecommunication Institute, 2024)</p>
+      <p style="font-size: 12px; color: #64748b; margin-top: 2px;">Specialization: HTML5, CSS3, JavaScript, Bootstrap, UI/UX Principles, Client Proposals & Personal Branding.</p>
+    </div>
   </div>
 
 </body>
