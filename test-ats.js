@@ -59,13 +59,11 @@ async function testATS() {
   });
 
   const keywords = [
-    'AI Product', 'Full-Stack Engineer', 'Workflow Automation', 'AI Agents',
-    'Smart Task Assistant', 'Down Plus', 'Hesaby', 'Finance Navigator',
-    'Flowise', 'MicroMind', 'TypeScript', 'JavaScript', 'Node.js', 'NestJS',
-    'React', 'Next.js', 'React Native', 'PostgreSQL', 'Prisma', 'pgvector',
-    'REST APIs', 'Webhooks', 'OAuth 2.0', 'Claude Code', 'Antigravity',
-    'Docker', 'Render', 'n8n', 'Zapier', 'Make', 'LangChain', 'LangGraph',
-    'RBAC', 'Computer Engineering', 'HTML5', 'CSS3', 'Tailwind', 'Bootstrap'
+    'AI Product Engineer', 'AI Solutions', 'Workflow Automation', 'Web Applications',
+    'Smart Task Assistant', 'Flowise', 'MicroMind', 'TypeScript', 'PostgreSQL',
+    'REST APIs', 'Webhooks', 'OAuth 2.0', 'Claude Code', 'Antigravity', 'Docker',
+    'Render', 'n8n', 'Zapier', 'Make', 'LangChain', 'LangGraph', 'RBAC',
+    'Computer Engineering', 'Dashboards', 'HTML5', 'CSS3', 'JavaScript'
   ];
 
   console.log('\n--- 3. TARGET ATS KEYWORD DENSITY EVALUATION ---');
