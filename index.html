@@ -3,20 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mahmoud Abd El-Ghaffar | AI Product Engineer & Solutions Specialist</title>
-  <meta name="description" content="Portfolio of Mahmoud Abd El-Ghaffar - Computer Engineer & AI Product Engineer. End-to-end development of AI-powered web applications, workflow automation engines, custom platform nodes, and enterprise integrations.">
+  <title>Mahmoud Abd El-Ghaffar | AI Product & Full-Stack Engineer</title>
+  <meta name="description" content="Portfolio of Mahmoud Abd El-Ghaffar (Mahmoud Zanaty) — Computer Engineer, AI Product & Full-Stack Engineer. End-to-end development of AI-powered web & mobile applications, 30+ custom platform nodes, Flowise workflow engines, conversational ERP/SQL BI agents, and enterprise integrations.">
   <link rel="shortcut icon" href="favicon.ico">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   
   <!-- Fonts & Icons -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <!-- Ambient Background Glows & Interactive Particle Network -->
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+  <div class="bg-glow bg-glow-3"></div>
+  <canvas id="particle-canvas"></canvas>
+
   <!-- Toast Notification -->
   <div id="toast" class="toast">
     <i class="fa-solid fa-check-circle"></i>
@@ -28,12 +34,13 @@
     <div class="nav-container">
       <a href="#" class="nav-brand">
         <span class="brand-text">Mahmoud <strong>Abd El-Ghaffar</strong></span>
-        <span class="brand-badge">AI PRODUCT ENGINEER</span>
+        <span class="brand-badge">AI PRODUCT & FULL-STACK ENGINEER</span>
       </a>
       <ul class="nav-links" id="nav-links">
         <li><a href="#about">About</a></li>
-        <li><a href="#approach">Methodology</a></li>
-        <li><a href="#projects">Case Studies</a></li>
+        <li><a href="#architecture">Architecture</a></li>
+        <li><a href="#projects">Case Studies (10)</a></li>
+        <li><a href="#ai-dev">Engineering</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#experience">Experience</a></li>
       </ul>
@@ -64,98 +71,149 @@
   <section id="about" class="hero-section">
     <div class="hero-container">
       <div class="hero-pill-badge reveal">
-        <span class="pulse-dot"></span> Computer Engineering • AI Product Engineer & Solutions Specialist
+        <span class="pulse-dot"></span> Computer Engineer • AI Product & Full-Stack Engineer • Automation Specialist
       </div>
 
       <h1 class="hero-title reveal">
-        Building AI-Powered Digital Products <br>
-        <span class="gradient-text">& Intelligent Workflow Solutions</span>
+        Engineering Intelligent AI Products, <br>
+        <span class="gradient-text">Full-Stack Apps & Workflow Engines</span>
       </h1>
       
       <p class="hero-subtitle reveal">
-        Translating business requirements into complete, production-ready web applications and automation engines. Experienced in end-to-end technical ownership—leveraging modern AI-assisted engineering (Claude Code & Antigravity), custom integration nodes, and relational database architectures.
+        Translating complex business requirements into complete, production-ready AI systems, multi-tenant web & mobile applications, and enterprise automation architectures. Experienced in end-to-end technical ownership—combining <strong>TypeScript, Node.js, NestJS, React, Next.js, React Native & PostgreSQL</strong> with <strong>30+ custom platform nodes</strong>, <strong>Flowise workflow engines</strong>, <strong>conversational ERP/SQL BI agents</strong>, and modern AI-augmented engineering (<strong>Claude Code & Google Antigravity</strong>).
       </p>
       
       <div class="hero-tags reveal">
-        <span class="tag"><i class="fa-solid fa-bolt"></i> AI-Assisted Engineering (Claude Code & Antigravity)</span>
-        <span class="tag"><i class="fa-solid fa-shield-halved"></i> TypeScript & PostgreSQL RBAC</span>
-        <span class="tag"><i class="fa-solid fa-diagram-project"></i> Workflow Automation (Flowise, n8n, Make)</span>
-        <span class="tag"><i class="fa-solid fa-plug"></i> Custom Platform Nodes (Node.js & APIs)</span>
-        <span class="tag"><i class="fa-solid fa-table-columns"></i> Web Dashboards & UI/UX</span>
+        <span class="tag"><i class="fa-solid fa-wand-magic-sparkles"></i> AI-Augmented Dev (Claude Code & Antigravity)</span>
+        <span class="tag"><i class="fa-solid fa-layer-group"></i> Full-Stack & Mobile (TypeScript, React, Next.js, NestJS, Expo)</span>
+        <span class="tag"><i class="fa-solid fa-diagram-project"></i> AI Agents & Workflows (Flowise, MicroMind, LangGraph, n8n)</span>
+        <span class="tag"><i class="fa-solid fa-plug"></i> 30+ Native Platform Nodes & MCP</span>
+        <span class="tag"><i class="fa-solid fa-shield-halved"></i> PostgreSQL RBAC, pgvector & Conversational BI</span>
       </div>
 
       <div class="hero-cta-group reveal">
         <a href="#projects" class="btn btn-primary btn-lg">
-          <i class="fa-solid fa-layer-group"></i> Explore Case Studies
+          <i class="fa-solid fa-rocket"></i> Explore 10 Case Studies
         </a>
         <a href="resume.html" target="_blank" class="btn btn-glass btn-lg">
           <i class="fa-solid fa-file-pdf"></i> View & Download CV
         </a>
+        <button class="btn btn-outline btn-lg" onclick="openResumeModal()">
+          <i class="fa-solid fa-eye"></i> Quick CV Preview
+        </button>
         <button class="btn btn-outline btn-lg" onclick="copyEmail()">
           <i class="fa-solid fa-copy"></i> Copy Email
         </button>
       </div>
 
-      <!-- Verified Implementation Highlights -->
+      <!-- Verified Implementation & Impact Highlights -->
       <div class="metrics-grid reveal">
         <div class="metric-card">
-          <div class="metric-num"><i class="fa-solid fa-shield-halved" style="color: var(--primary-cyan);"></i></div>
-          <div class="metric-label">Smart Task Assistant</div>
-          <div class="metric-sub">Public project with TypeScript, PostgreSQL & 29 tests</div>
+          <div class="metric-num">10+</div>
+          <div class="metric-label">Production Products & Case Studies</div>
+          <div class="metric-sub">Public GitHub repos, SaaS portals & AI engines</div>
         </div>
         <div class="metric-card">
-          <div class="metric-num"><i class="fa-solid fa-diagram-project" style="color: var(--primary-blue);"></i></div>
-          <div class="metric-label">Flowise Workflow Engine</div>
-          <div class="metric-sub">Automated Chatflow creation & monetization APIs</div>
+          <div class="metric-num">30+ Nodes</div>
+          <div class="metric-label">MicroMind Core Native Extensions</div>
+          <div class="metric-sub">WAPA, Telegram, MCP, Pinecone & Audit Loggers</div>
         </div>
         <div class="metric-card">
-          <div class="metric-num"><i class="fa-solid fa-plug" style="color: var(--accent-neon);"></i></div>
-          <div class="metric-label">Custom Platform Nodes</div>
-          <div class="metric-sub">Native Node.js nodes for WAPA, Telegram, & audit logs</div>
+          <div class="metric-num">29 Tests</div>
+          <div class="metric-label">Verified RBAC & Security Boundaries</div>
+          <div class="metric-sub">Smart Task Assistant • TypeScript & PostgreSQL</div>
         </div>
         <div class="metric-card">
-          <div class="metric-num"><i class="fa-solid fa-user-check" style="color: var(--primary-purple);"></i></div>
-          <div class="metric-label">End-to-End Ownership</div>
-          <div class="metric-sub">From requirements & architecture to testing & delivery</div>
+          <div class="metric-num">Full-Stack</div>
+          <div class="metric-label">Web, Mobile & ERP Architectures</div>
+          <div class="metric-sub">React 19, Next.js 14, NestJS, Express & Expo</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-num">NL-to-SQL</div>
+          <div class="metric-label">Conversational BI & Flowise Engine</div>
+          <div class="metric-sub">Automated Chatflow builder & ERP/SQL analytics</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-num">12+ SaaS</div>
+          <div class="metric-label">Enterprise Platform Integrations</div>
+          <div class="metric-sub">Lark, Teamwork, HubSpot, WAPA & ERP OData</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Engineering Philosophy & Approach -->
-  <section id="approach" class="section glass-section">
+  <!-- System Architecture & Engineering Approach -->
+  <section id="architecture" class="section glass-section">
     <div class="section-container">
       <div class="section-header reveal">
-        <span class="section-subtitle">ENGINEERING APPROACH</span>
-        <h2 class="section-title">How I Build: Product Engineering with Modern AI Tools</h2>
-        <p class="section-desc">I combine computer engineering fundamentals with AI-assisted development tools to deliver complete digital products rapidly and reliably.</p>
+        <span class="section-subtitle">SYSTEM ARCHITECTURE & METHODOLOGY</span>
+        <h2 class="section-title">End-to-End Product & AI Ecosystem Topology</h2>
+        <p class="section-desc">Combining computer engineering fundamentals with modern AI-assisted development to architect, build, test, and deploy complete multi-tier systems.</p>
       </div>
 
+      <!-- 3-Tier Enterprise Architecture Visualizer -->
+      <div class="arch-visualizer-card reveal">
+        <div class="arch-header">
+          <div class="arch-title"><i class="fa-solid fa-sitemap" style="color: var(--primary-cyan); margin-right: 8px;"></i> 3-Tier Full-Stack & AI Execution Architecture</div>
+          <span class="card-category-badge">PRODUCTION SYSTEM DESIGN</span>
+        </div>
+
+        <div class="arch-flow-grid">
+          <div class="arch-tier">
+            <span class="tier-badge">TIER 1 — CLIENT, MOBILE & SAAS LAYER</span>
+            <h3 class="tier-title">Web Portals, Mobile Apps & MicroApps</h3>
+            <p class="tier-desc">Responsive bilingual (RTL/LTR) web applications, cross-platform mobile apps, and bidirectional webhooks across 12+ enterprise platforms.</p>
+            <div class="tier-chips">
+              <span>React 19 / Vite</span> <span>Next.js 14</span> <span>React Native (Expo)</span> <span>Tailwind v4 / Bootstrap</span> <span>WAPA / Telegram</span> <span>Lark / Teamwork</span>
+            </div>
+          </div>
+
+          <div class="arch-tier">
+            <span class="tier-badge">TIER 2 — AI CORE, FLOWISE & BACKEND APIs</span>
+            <h3 class="tier-title">Agent Orchestration & Security Boundaries</h3>
+            <p class="tier-desc">Deterministic RBAC enforcement, PII anonymization boundaries, 30+ native Node.js platform nodes, Flowise Chatflow builders, and NL-to-SQL BI parsers.</p>
+            <div class="tier-chips">
+              <span>Node.js / NestJS / Express</span> <span>TypeScript RBAC</span> <span>30+ Native Nodes</span> <span>Flowise APIs</span> <span>LangChain & LangGraph</span> <span>MCP Server</span>
+            </div>
+          </div>
+
+          <div class="arch-tier">
+            <span class="tier-badge">TIER 3 — DATA, VECTOR RAG, ERPS & CLOUD</span>
+            <h3 class="tier-title">Databases, ERP Connectors & DevOps</h3>
+            <p class="tier-desc">Parameterized relational querying, semantic vector retrieval, enterprise ERP adapters, audit logging, and containerized cloud deployments.</p>
+            <div class="tier-chips">
+              <span>PostgreSQL 16 & Prisma</span> <span>pgvector & Pinecone</span> <span>Redis & BullMQ</span> <span>Oracle / SAP / Dynamics / Odoo</span> <span>Docker & AWS S3</span> <span>Render & Linux VPS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3-Phase Engineering Methodology -->
       <div class="arch-flow-grid">
         <div class="arch-tier reveal">
-          <span class="tier-badge">PHASE 1</span>
-          <h3 class="tier-title">Requirements & Architecture</h3>
-          <p class="tier-desc">Deeply understanding business requirements, researching API documentation, designing database schemas, and defining strict authorization boundaries.</p>
+          <span class="tier-badge">PHASE 1 — DISCOVERY & DESIGN</span>
+          <h3 class="tier-title">Requirements & Security Architecture</h3>
+          <p class="tier-desc">Translating business pain points into structured technical specifications, researching third-party API docs, designing normalized PostgreSQL schemas, and establishing strict RBAC and PII boundaries.</p>
           <div class="tier-chips">
-            <span>Problem Discovery</span> <span>System Design</span> <span>Database Schemas</span> <span>Security Boundaries</span>
+            <span>Requirements Analysis</span> <span>Schema Design</span> <span>RBAC Matrices</span> <span>API Blueprints</span>
           </div>
         </div>
 
         <div class="arch-tier reveal">
-          <span class="tier-badge">PHASE 2</span>
-          <h3 class="tier-title">AI-Assisted Implementation</h3>
-          <p class="tier-desc">Leveraging Claude Code and Google Antigravity as powerful engineering co-pilots for rapid scaffolding, while independently guiding the logic, reviewing every line, and resolving bottlenecks.</p>
+          <span class="tier-badge">PHASE 2 — AI-AUGMENTED BUILD</span>
+          <h3 class="tier-title">Rapid Full-Stack & Node Engineering</h3>
+          <p class="tier-desc">Leveraging Claude Code, Google Antigravity, and Codex as high-velocity engineering co-pilots while maintaining full control over business logic, code review, edge cases, and system integration.</p>
           <div class="tier-chips">
-            <span>Claude Code</span> <span>Antigravity</span> <span>Node.js / TypeScript</span> <span>Custom Nodes</span>
+            <span>Claude Code</span> <span>Google Antigravity</span> <span>Full-Stack TS/JS</span> <span>Custom Nodes</span>
           </div>
         </div>
 
         <div class="arch-tier reveal">
-          <span class="tier-badge">PHASE 3</span>
-          <h3 class="tier-title">Verification & Production Delivery</h3>
-          <p class="tier-desc">Writing automated tests, validating endpoint responses, handling edge cases, deploying to cloud environments (Render, Linux VPS), and ensuring production reliability.</p>
+          <span class="tier-badge">PHASE 3 — VERIFICATION & DELIVERY</span>
+          <h3 class="tier-title">Automated Testing & Cloud Deployment</h3>
+          <p class="tier-desc">Writing automated integration and security test suites (Vitest/Playwright), verifying REST endpoints, configuring audit trails, and deploying reliable containers to Render, AWS, and Linux VPS.</p>
           <div class="tier-chips">
-            <span>Automated Tests</span> <span>Audit Logging</span> <span>Render Deployment</span> <span>Monitoring</span>
+            <span>Vitest Suites</span> <span>Endpoint Verification</span> <span>Audit Logging</span> <span>Cloud CI/CD</span>
           </div>
         </div>
       </div>
@@ -166,23 +224,23 @@
   <section id="projects" class="section">
     <div class="section-container">
       <div class="section-header reveal">
-        <span class="section-subtitle">FEATURED WORK</span>
-        <h2 class="section-title">Project Case Studies</h2>
-        <p class="section-desc">Detailed walkthroughs of real digital products, platform extensions, and automation architectures built with end-to-end technical ownership.</p>
+        <span class="section-subtitle">PORTFOLIO & CASE STUDIES</span>
+        <h2 class="section-title">10 Production Projects & Enterprise Systems</h2>
+        <p class="section-desc">Explore public full-stack GitHub repositories, live deployed applications, and internal AI platform architectures built with end-to-end ownership.</p>
       </div>
 
       <!-- Filter Controls -->
       <div class="workflow-controls reveal">
         <div class="search-input-wrapper">
           <i class="fa-solid fa-magnifying-glass"></i>
-          <input type="text" id="workflow-search" class="search-input" placeholder="Search projects by tech or keyword (e.g. TypeScript, Flowise, PostgreSQL, APIs)..." autocomplete="off">
+          <input type="text" id="workflow-search" class="search-input" placeholder="Search 10 case studies by tech or keyword (e.g. TypeScript, NestJS, ERP, Flowise, React, PostgreSQL)..." autocomplete="off">
         </div>
 
         <div class="filter-tabs">
-          <button class="tab-btn active" onclick="filterProjects('all')">All Projects</button>
-          <button class="tab-btn" onclick="filterProjects('public')">Public Projects</button>
-          <button class="tab-btn" onclick="filterProjects('internal')">Internal Solutions</button>
-          <button class="tab-btn" onclick="filterProjects('platform')">Platform & Web</button>
+          <button class="tab-btn active" onclick="filterProjects('all', this)">All Projects (10)</button>
+          <button class="tab-btn" onclick="filterProjects('public', this)">Public GitHub & Full-Stack (6)</button>
+          <button class="tab-btn" onclick="filterProjects('internal', this)">AI Engines & Internal BI (2)</button>
+          <button class="tab-btn" onclick="filterProjects('platform', this)">Platform Nodes & SaaS (2)</button>
         </div>
       </div>
 
@@ -191,69 +249,163 @@
     </div>
   </section>
 
+  <!-- AI-Powered Engineering Spotlight -->
+  <section id="ai-dev" class="section glass-section">
+    <div class="section-container">
+      <div class="two-col-grid">
+        <div class="col-text reveal">
+          <span class="badge-pill"><i class="fa-solid fa-bolt-lightning"></i> AI-Augmented Product Engineering</span>
+          <h2 class="gradient-text">From Business Problem to Production System</h2>
+          <p>
+            Modern product engineering demands both strong computer engineering foundations and high-velocity execution. By combining deep system design with AI-assisted development tools (<strong>Google Antigravity, Claude Code, Codex</strong>), I deliver full-stack web/mobile applications, custom platform runtime nodes, and enterprise workflow engines rapidly without compromising security or code quality.
+          </p>
+          <ul class="feature-list">
+            <li>
+              <div class="feat-icon"><i class="fa-solid fa-shield-halved"></i></div>
+              <div>
+                <strong>Deterministic Security & PII Anonymization:</strong>
+                <p>Architecting systems like <em>Smart Task Assistant</em> and <em>Down Plus</em> where RBAC authorization and PII anonymization are enforced deterministically in backend code before any LLM prompt executes.</p>
+              </div>
+            </li>
+            <li>
+              <div class="feat-icon"><i class="fa-solid fa-plug"></i></div>
+              <div>
+                <strong>30+ Native Platform Nodes & Flowise Monetization:</strong>
+                <p>Extending core workflow engines with native Node.js integrations (<em>WAPA, Telegram, MCP, Pinecone, PostgreSQL Audit Logs</em>) and programmatic Flowise Chatflow generation with token monetization.</p>
+              </div>
+            </li>
+            <li>
+              <div class="feat-icon"><i class="fa-solid fa-chart-pie"></i></div>
+              <div>
+                <strong>Conversational ERP/SQL BI & Full-Stack Portals:</strong>
+                <p>Building natural-language-to-SQL/OData reporting agents over <em>PostgreSQL, Oracle, SAP, Dynamics 365 & Odoo</em> alongside bilingual (Arabic/English RTL) React, Next.js, and React Native applications.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="col-visual reveal">
+          <div class="terminal-card">
+            <div class="terminal-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="terminal-title">mahmoud-zanaty-engineering.stack.ts</span>
+            </div>
+            <pre class="terminal-body"><code><span class="code-comment">// Mahmoud Abd El-Ghaffar — Engineering Profile</span>
+<span class="code-keyword">export const</span> engineerProfile = {
+  <span class="code-type">role</span>: <span class="code-string">"AI Product & Full-Stack Engineer"</span>,
+  <span class="code-type">education</span>: <span class="code-string">"B.Sc. Computer Engineering (Benha Univ, 2025)"</span>,
+  <span class="code-type">fullStack</span>: [
+    <span class="code-string">"TypeScript"</span>, <span class="code-string">"Node.js"</span>, <span class="code-string">"NestJS"</span>, <span class="code-string">"Express"</span>,
+    <span class="code-string">"React 19"</span>, <span class="code-string">"Next.js 14"</span>, <span class="code-string">"React Native (Expo)"</span>
+  ],
+  <span class="code-type">aiAndAutomation</span>: [
+    <span class="code-string">"AI MicroMind (30+ Native Nodes)"</span>, <span class="code-string">"Flowise APIs"</span>,
+    <span class="code-string">"LangChain & LangGraph"</span>, <span class="code-string">"MCP"</span>, <span class="code-string">"n8n / Make / Zapier"</span>
+  ],
+  <span class="code-type">dataAndSecurity</span>: [
+    <span class="code-string">"PostgreSQL 16 + Prisma"</span>, <span class="code-string">"pgvector & Pinecone RAG"</span>,
+    <span class="code-string">"Deterministic RBAC"</span>, <span class="code-string">"NL-to-SQL / ERP BI"</span>
+  ],
+  <span class="code-type">publicRepos</span>: <span class="code-string">"github.com/8ofrii (10+ Projects)"</span>
+};</code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Skills Matrix -->
-  <section id="skills" class="section glass-section">
+  <section id="skills" class="section">
     <div class="section-container">
       <div class="section-header reveal">
         <span class="section-subtitle">TECHNICAL COMPETENCIES</span>
-        <h2 class="section-title">Skills & Tooling Matrix</h2>
-        <p class="section-desc">An honest representation of technical capabilities based on demonstrated project experience.</p>
+        <h2 class="section-title">Comprehensive Skills & Tooling Matrix</h2>
+        <p class="section-desc">Demonstrated capabilities across AI orchestration, full-stack web & mobile engineering, relational/vector databases, and enterprise integrations.</p>
       </div>
 
       <div class="skills-grid">
         <div class="skill-category reveal">
           <div class="cat-header">
             <i class="fa-solid fa-diagram-project cat-icon"></i>
-            <h3>AI & Workflow Platforms</h3>
+            <h3>AI Agents & Workflow Platforms</h3>
           </div>
           <div class="skill-list">
-            <div class="skill-item"><span>Flowise & Chatflow APIs</span> <span class="level">Hands-on</span></div>
-            <div class="skill-item"><span>MicroMind Platform & Custom Nodes</span> <span class="level">Core Dev</span></div>
-            <div class="skill-item"><span>n8n, Make, Zapier (Since 2021)</span> <span class="level">Experienced</span></div>
-            <div class="skill-item"><span>AI Agents & Conversational BI</span> <span class="level">Applied</span></div>
-            <div class="skill-item"><span>RAG Concepts & MCP Protocol</span> <span class="level">Applied</span></div>
-          </div>
-        </div>
-
-        <div class="skill-category reveal">
-          <div class="cat-header">
-            <i class="fa-solid fa-plug cat-icon"></i>
-            <h3>Enterprise Integrations</h3>
-          </div>
-          <div class="skill-list">
-            <div class="skill-item"><span>REST APIs & Webhooks</span> <span class="level">Hands-on</span></div>
-            <div class="skill-item"><span>OAuth 2.0 & Token Auth</span> <span class="level">Hands-on</span></div>
-            <div class="skill-item"><span>WhatsApp Business API (WAPA)</span> <span class="level">Production</span></div>
-            <div class="skill-item"><span>Google Workspace & Microsoft 365</span> <span class="level">Integration</span></div>
-            <div class="skill-item"><span>CRM (HubSpot) & ERP Connectivity</span> <span class="level">Integration</span></div>
+            <div class="skill-item"><span>AI MicroMind Core (30+ Native Nodes)</span> <span class="level">Core Dev</span></div>
+            <div class="skill-item"><span>Flowise & Programmatic Chatflow APIs</span> <span class="level">Production</span></div>
+            <div class="skill-item"><span>LangChain & LangGraph Workflows</span> <span class="level">Advanced</span></div>
+            <div class="skill-item"><span>n8n, Make & Zapier (Since 2021)</span> <span class="level">Experienced</span></div>
+            <div class="skill-item"><span>Model Context Protocol (MCP) & RAG</span> <span class="level">Applied</span></div>
           </div>
         </div>
 
         <div class="skill-category reveal">
           <div class="cat-header">
             <i class="fa-solid fa-laptop-code cat-icon"></i>
-            <h3>Web & UI Engineering</h3>
+            <h3>Full-Stack & Mobile Engineering</h3>
           </div>
           <div class="skill-list">
-            <div class="skill-item"><span>HTML5 & Semantic Markup</span> <span class="level">Proficient</span></div>
-            <div class="skill-item"><span>CSS3, Flexbox & Responsive Layouts</span> <span class="level">Proficient</span></div>
-            <div class="skill-item"><span>JavaScript (DOM & Async Operations)</span> <span class="level">Practical</span></div>
-            <div class="skill-item"><span>Bootstrap 5 Framework</span> <span class="level">Proficient</span></div>
-            <div class="skill-item"><span>Product Dashboards & UI/UX</span> <span class="level">Hands-on</span></div>
+            <div class="skill-item"><span>TypeScript & Modern JavaScript (ES6+)</span> <span class="level">Hands-on</span></div>
+            <div class="skill-item"><span>React 19, Vite & Next.js 14 (App Router)</span> <span class="level">Production</span></div>
+            <div class="skill-item"><span>Node.js, Express.js & NestJS APIs</span> <span class="level">Production</span></div>
+            <div class="skill-item"><span>React Native (Expo) Mobile Apps</span> <span class="level">Hands-on</span></div>
+            <div class="skill-item"><span>HTML5, CSS3, Tailwind v4 & Bootstrap 5</span> <span class="level">Proficient</span></div>
           </div>
         </div>
 
         <div class="skill-category reveal">
           <div class="cat-header">
             <i class="fa-solid fa-database cat-icon"></i>
-            <h3>Databases & Cloud Deploy</h3>
+            <h3>Databases, BI & Security</h3>
           </div>
           <div class="skill-list">
-            <div class="skill-item"><span>PostgreSQL (Schema Design & RBAC)</span> <span class="level">Hands-on</span></div>
-            <div class="skill-item"><span>MySQL (Relational Queries)</span> <span class="level">Hands-on</span></div>
-            <div class="skill-item"><span>Docker Containerization</span> <span class="level">Practical</span></div>
-            <div class="skill-item"><span>Render Cloud Deployment</span> <span class="level">Production</span></div>
-            <div class="skill-item"><span>AWS & Linux VPS Administration</span> <span class="level">Practical</span></div>
+            <div class="skill-item"><span>PostgreSQL 16 & Prisma ORM</span> <span class="level">Production</span></div>
+            <div class="skill-item"><span>Deterministic RBAC, JWT & OAuth 2.0</span> <span class="level">Production</span></div>
+            <div class="skill-item"><span>Conversational BI (NL-to-SQL / OData)</span> <span class="level">Core Dev</span></div>
+            <div class="skill-item"><span>Pinecone & pgvector Semantic Search</span> <span class="level">Applied</span></div>
+            <div class="skill-item"><span>MySQL, SQL Server, Redis & BullMQ</span> <span class="level">Hands-on</span></div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="cat-header">
+            <i class="fa-solid fa-plug cat-icon"></i>
+            <h3>Enterprise ERP & SaaS Integrations</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item"><span>REST APIs, Webhooks & OData</span> <span class="level">Proficient</span></div>
+            <div class="skill-item"><span>WhatsApp Business API (WAPA) & Telegram</span> <span class="level">Production</span></div>
+            <div class="skill-item"><span>Oracle, SAP, Dynamics 365 & Odoo BI</span> <span class="level">Integration</span></div>
+            <div class="skill-item"><span>Lark, Bubble.io, Teamwork & ConnectWise</span> <span class="level">Integration</span></div>
+            <div class="skill-item"><span>HubSpot, Google Workspace & Microsoft 365</span> <span class="level">Integration</span></div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="cat-header">
+            <i class="fa-solid fa-server cat-icon"></i>
+            <h3>Cloud, DevOps & Quality Assurance</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item"><span>Render Cloud & Linux VPS Deployment</span> <span class="level">Production</span></div>
+            <div class="skill-item"><span>Docker, Docker Compose & Turborepo</span> <span class="level">Practical</span></div>
+            <div class="skill-item"><span>AWS (EC2, S3) & DigitalOcean</span> <span class="level">Practical</span></div>
+            <div class="skill-item"><span>Vitest Automated Testing & Playwright</span> <span class="level">Hands-on</span></div>
+            <div class="skill-item"><span>Git, GitHub Actions CI/CD & Audit Logs</span> <span class="level">Proficient</span></div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="cat-header">
+            <i class="fa-solid fa-wand-magic-sparkles cat-icon"></i>
+            <h3>AI-Augmented Product Delivery</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item"><span>Google Antigravity & Claude Code</span> <span class="level">Advanced</span></div>
+            <div class="skill-item"><span>End-to-End Requirements to Delivery</span> <span class="level">Core Strength</span></div>
+            <div class="skill-item"><span>Bilingual Arabic NLP & RTL/LTR UI</span> <span class="level">Specialized</span></div>
+            <div class="skill-item"><span>Prompt Injection & PII Boundaries</span> <span class="level">Production</span></div>
+            <div class="skill-item"><span>Technical Research & API Architecture</span> <span class="level">Proficient</span></div>
           </div>
         </div>
       </div>
@@ -261,12 +413,12 @@
   </section>
 
   <!-- Experience & Education -->
-  <section id="experience" class="section">
+  <section id="experience" class="section glass-section">
     <div class="section-container">
       <div class="section-header reveal">
-        <span class="section-subtitle">BACKGROUND</span>
+        <span class="section-subtitle">CAREER & ACADEMIC TRACK</span>
         <h2 class="section-title">Professional Experience & Education</h2>
-        <p class="section-desc">Track record of technical problem-solving, platform engineering, and formal education.</p>
+        <p class="section-desc">Proven track record of platform engineering, full-stack product delivery, workflow automation, and computer engineering education.</p>
       </div>
 
       <div class="timeline">
@@ -274,13 +426,19 @@
           <div class="timeline-dot"></div>
           <div class="timeline-content">
             <div class="timeline-date">2024 – Present</div>
-            <h3 class="timeline-role">AI & Automation Engineer</h3>
-            <h4 class="timeline-company">AI MicroMind</h4>
+            <h3 class="timeline-role">AI Product & Automation Engineer</h3>
+            <h4 class="timeline-company">AI MicroMind • Cairo, Egypt</h4>
             <p class="timeline-desc">
-              Startup environment with end-to-end task ownership. Engineered native platform nodes in Node.js (WAPA WhatsApp, Telegram, Schedulers, and PostgreSQL logging), developed conversational AI Data Agents over relational databases, integrated Flowise APIs for automated Chatflow creation, and built responsive web dashboards deployed on Render.
+              Full end-to-end ownership of platform features, AI agents, and web applications in a fast-paced startup environment:
             </p>
+            <ul class="timeline-bullets">
+              <li><strong>30+ Native Platform Nodes:</strong> Engineered and co-built 30+ native integration nodes in the AI MicroMind Core runtime (Node.js) for WhatsApp Business API (WAPA), Telegram, Gmail, Weather, MCP Client/Server, Pinecone Vector DB, Webhooks, Cron Schedulers, and PostgreSQL Audit Loggers using Claude Code & Google Antigravity.</li>
+              <li><strong>Conversational AI Data Agent & Rebort Bot BI:</strong> Architected a schema-aware conversational BI engine translating natural language questions into safe, read-only SQL and OData queries across PostgreSQL, MySQL, SQL Server, and Enterprise ERPs (Oracle, SAP, Dynamics 365, Odoo).</li>
+              <li><strong>Flowise Workflow Creation & Monetization Engine:</strong> Researched and integrated Flowise APIs to automatically construct Chatflows and Agent Flows from natural language problem statements, handling dynamic LLM routing, API key management, and token monetization across all endpoints.</li>
+              <li><strong>Full-Stack Apps, Mobile & 12+ Integrations:</strong> Built responsive web dashboards, mobile clients, and MicroApps middleware integrating Lark Suite, Bubble.io, Teamwork, ConnectWise, ClickUp, Zoom, Slack, and Discord deployed on Render, AWS, and Linux VPS.</li>
+            </ul>
             <div class="timeline-tags">
-              <span>Platform Nodes</span> <span>Flowise APIs</span> <span>PostgreSQL</span> <span>AI-Assisted Dev</span> <span>Render</span>
+              <span>30+ Native Nodes</span> <span>Flowise APIs</span> <span>Conversational BI (SQL/ERP)</span> <span>Node.js / TypeScript</span> <span>PostgreSQL</span> <span>Claude Code & Antigravity</span> <span>Render / Docker</span>
             </div>
           </div>
         </div>
@@ -290,12 +448,16 @@
           <div class="timeline-content">
             <div class="timeline-date">2020 – 2022</div>
             <h3 class="timeline-role">Workflow Automation & Operations Specialist</h3>
-            <h4 class="timeline-company">Operatives</h4>
+            <h4 class="timeline-company">Operatives (IT & Business Services) • Cairo, Egypt</h4>
             <p class="timeline-desc">
-              Automated internal cross-departmental operations using n8n, Zapier, Make, and Teamwork. Handled operational troubleshooting for electronic invoicing systems and business software integrations.
+              Progressed from IT Operations & E-Invoicing support to designing cross-departmental workflow automations:
             </p>
+            <ul class="timeline-bullets">
+              <li><strong>Workflow Automation Engineer (Jun 2021 – Dec 2022):</strong> Designed and deployed event-driven automation pipelines across internal tools using n8n, Zapier, Make, and Teamwork; eliminated manual data entry bottlenecks by mapping dynamic variables (task IDs, owners, SLA statuses) via webhooks.</li>
+              <li><strong>Operations & E-Invoicing Specialist (Jan 2020 – Jun 2021):</strong> Administered operational workflows, monitored execution logs for SLA compliance, and collaborated with engineering teams to troubleshoot electronic invoicing (E-Invoicing) and enterprise software discrepancies.</li>
+            </ul>
             <div class="timeline-tags">
-              <span>n8n</span> <span>Zapier</span> <span>Make</span> <span>E-Invoicing</span> <span>Webhooks</span>
+              <span>n8n</span> <span>Zapier</span> <span>Make</span> <span>Teamwork</span> <span>E-Invoicing Systems</span> <span>Webhooks & SLA Ops</span>
             </div>
           </div>
         </div>
@@ -307,8 +469,11 @@
             <h3 class="timeline-role">B.Sc. in Computer Engineering</h3>
             <h4 class="timeline-company">Faculty of Engineering Shoubra — Benha University</h4>
             <p class="timeline-desc">
-              Strong engineering foundation in computer systems architecture, database management systems, algorithms, and software engineering.
+              Comprehensive engineering education in computer systems architecture, relational database management systems, data structures & algorithms, operating systems, computer networks, and software engineering.
             </p>
+            <div class="timeline-tags">
+              <span>Computer Systems Architecture</span> <span>Database Systems</span> <span>Software Engineering</span> <span>Algorithms</span>
+            </div>
           </div>
         </div>
 
@@ -319,21 +484,46 @@
             <h3 class="timeline-role">Web Design & Freelancing Professional Diploma (120 Hours)</h3>
             <h4 class="timeline-company">NTI / ITIDA (National Telecommunication Institute)</h4>
             <p class="timeline-desc">
-              Intensive 120-hour practical diploma covering HTML5, CSS3, JavaScript, Bootstrap, UI/UX fundamentals, client proposals, and portfolio engineering.
+              Intensive 120-hour practical scholarship covering semantic HTML5, modern CSS3, JavaScript, Bootstrap 5, responsive UI/UX principles, personal branding, and technical client proposal writing.
             </p>
+            <div class="timeline-tags">
+              <span>HTML5 & CSS3</span> <span>JavaScript</span> <span>Bootstrap 5</span> <span>UI/UX Design</span>
+            </div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Contact Section -->
-  <section id="contact" class="section glass-section">
+  <!-- Contact & CV Download Section -->
+  <section id="contact" class="section">
     <div class="section-container">
       <div class="contact-card reveal">
-        <span class="section-subtitle">GET IN TOUCH</span>
+        <span class="section-subtitle">GET IN TOUCH & DOWNLOAD CV</span>
         <h2 class="section-title">Let's Build Intelligent Products Together</h2>
-        <p>Available for AI Product Engineering roles, solutions consulting, and contract engineering projects.</p>
+        <p>Available for full-time AI Product / Full-Stack / Automation Engineering roles, technical consulting, and enterprise projects.</p>
+
+        <!-- Direct Resume Download Bar -->
+        <div class="cv-download-banner">
+          <div class="cv-banner-text">
+            <h4><i class="fa-solid fa-file-shield"></i> ATS-Optimized Resumes Ready for Download</h4>
+            <p>Available in both PDF and Microsoft Word (.docx) formats tailored for Product Engineering or Automation & Integration roles.</p>
+          </div>
+          <div class="cv-banner-actions">
+            <a href="Mahmoud_Abd_El-Ghaffar_Resume.pdf" download class="btn btn-primary">
+              <i class="fa-solid fa-file-pdf"></i> AI Product & Full-Stack CV (PDF)
+            </a>
+            <a href="Mahmoud_Abd_El-Ghaffar_AI_Product_Engineer.docx" download class="btn btn-glass">
+              <i class="fa-solid fa-file-word"></i> Product CV (DOCX)
+            </a>
+            <a href="Mahmoud_Abd_El-Ghaffar_Automation_Engineer.pdf" download class="btn btn-outline">
+              <i class="fa-solid fa-file-pdf"></i> Automation Engineer CV (PDF)
+            </a>
+            <a href="resume.html" target="_blank" class="btn btn-outline">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Web CV Page
+            </a>
+          </div>
+        </div>
 
         <div class="contact-methods">
           <div class="contact-box" onclick="copyEmail()">
@@ -357,7 +547,7 @@
           <a href="https://www.linkedin.com/in/mahmoud-abd-el-gaffar-4aa378219/" target="_blank" rel="noopener" class="contact-box contact-box-link">
             <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
             <div class="contact-info">
-              <span class="contact-label">LinkedIn</span>
+              <span class="contact-label">LinkedIn Profile</span>
               <strong class="contact-value">Mahmoud Abd El-Ghaffar</strong>
             </div>
             <div class="action-pill"><i class="fa-solid fa-arrow-up-right-from-square"></i> Visit</div>
@@ -366,10 +556,10 @@
           <a href="https://github.com/8ofrii" target="_blank" rel="noopener" class="contact-box contact-box-link">
             <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
             <div class="contact-info">
-              <span class="contact-label">GitHub</span>
+              <span class="contact-label">GitHub Repositories (10+)</span>
               <strong class="contact-value">github.com/8ofrii</strong>
             </div>
-            <div class="action-pill"><i class="fa-solid fa-arrow-up-right-from-square"></i> Visit</div>
+            <div class="action-pill"><i class="fa-solid fa-arrow-up-right-from-square"></i> Explore</div>
           </a>
         </div>
       </div>
@@ -379,7 +569,7 @@
   <!-- Footer -->
   <footer class="footer">
     <div class="footer-container">
-      <p>© 2026 Mahmoud Abd El-Ghaffar (Mahmoud Zanaty) • AI Product Engineer.</p>
+      <p>© 2026 Mahmoud Abd El-Ghaffar (Mahmoud Zanaty) • AI Product & Full-Stack Engineer. Built with Precision.</p>
       <div class="footer-socials">
         <a href="https://www.linkedin.com/in/mahmoud-abd-el-gaffar-4aa378219/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
         <a href="https://github.com/8ofrii" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
@@ -394,6 +584,25 @@
     <div class="modal-content">
       <button class="modal-close" onclick="closeProjectModal()">&times;</button>
       <div id="modal-project-details"></div>
+    </div>
+  </div>
+
+  <!-- Quick Resume Preview Modal -->
+  <div id="resume-modal" class="modal">
+    <div class="modal-content modal-lg">
+      <div class="modal-header">
+        <h2><i class="fa-solid fa-file-lines" style="color: var(--primary-cyan); margin-right: 8px;"></i> Mahmoud Abd El-Ghaffar — Curriculum Vitae</h2>
+        <div class="modal-header-actions">
+          <a href="resume.html" target="_blank" class="btn btn-primary btn-sm">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Printable CV Page
+          </a>
+          <a href="Mahmoud_Abd_El-Ghaffar_Resume.pdf" download class="btn btn-outline btn-sm">
+            <i class="fa-solid fa-download"></i> Download PDF
+          </a>
+          <button class="modal-close" style="position: static;" onclick="closeResumeModal()">&times;</button>
+        </div>
+      </div>
+      <div class="modal-body resume-body" id="resume-body-content"></div>
     </div>
   </div>
 
