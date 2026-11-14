@@ -1,51 +1,37 @@
-# Mahmoud Zanaty - AI & Workflow Automation Builder Portfolio
+# Mahmoud Abd El-Ghaffar — AI Product Engineer Portfolio & CV
 
-Welcome to the official web portfolio repository for **Mahmoud Zanaty (Mahmoud Abd El Ghaffar)** — AI & Workflow Automation Engineer.
-
----
-
-## 🚀 Quick Deployment Guide
-
-This portfolio is built with pure HTML5, CSS3 (Glassmorphism + Cyber Neon theme), and modern JavaScript. It requires zero build steps or server runtime.
-
-### Option 1: Deploy on Render (Recommended)
-1. Push this folder (`mahmoud_zanaty_portfolio`) to your **GitHub** account repository (e.g. `mahmoud-zanaty-portfolio`).
-2. Log in to [Render Dashboard](https://dashboard.render.com/).
-3. Click **New +** -> **Static Site**.
-4. Connect your GitHub repository.
-5. Set:
-   - **Name**: `mahmoud-zanaty-portfolio`
-   - **Build Command**: *(Leave empty)*
-   - **Publish Directory**: `./` (or `root`)
-6. Click **Create Static Site**. Render will deploy it instantly with a free SSL certificate!
+Official web portfolio and ATS-optimized CV suite for **Mahmoud Abd El-Ghaffar (Mahmoud Zanaty)** — Computer Engineering graduate and **AI Product Engineer** specializing in AI solutions, workflow automation, enterprise integrations, and web applications.
 
 ---
 
-### Option 2: Deploy on Vercel
-1. Install Vercel CLI: `npm i -g vercel` or log in to [Vercel Dashboard](https://vercel.com).
-2. Import your GitHub repository.
-3. Select **Other** as framework preset and click **Deploy**.
+## ✨ Design & Architecture
+
+- **Design System:** Executive Frosted Glassmorphism supporting both **Light Mode** (warm alabaster cream & airy sky-blue mesh) and **Dark Mode** (deep oceanic petrol & translucent frosted glass).
+- **Zero-Build Frontend:** Pure semantic HTML5, modern CSS3 (`backdrop-filter`, CSS variables, fluid responsive grids), and vanilla JavaScript (`index.html`, `styles.css`, `script.js`, `resume.html`).
+- **CV Generation & Verification Suite:**
+  - `CV_Master.md` — Editable Markdown master copy.
+  - `generate-pdf.js` — Generates ATS-compliant PDF resumes with clickable hyperlink annotations (`Mahmoud_Abd_El-Ghaffar_Resume.pdf`, `Mahmoud_Abd_El-Ghaffar_CV.pdf`, and `Mahmoud_Abd_El-Ghaffar_Automation_Engineer.pdf`).
+  - `generate-docx.js` — Generates editable Microsoft Word resumes (`Mahmoud_Abd_El-Ghaffar_AI_Product_Engineer.docx` and `Mahmoud_Abd_El-Ghaffar_Automation_Engineer.docx`).
+  - `test-ats.js`, `inspect-pdf.js`, `verify-hyperlinks.js` — Automated ATS parsing, text extraction, and hyperlink integrity checks.
 
 ---
 
-### Option 3: Deploy on Netlify
-1. Log in to [Netlify](https://app.netlify.com/).
-2. Drag and drop this folder (`mahmoud_zanaty_portfolio`) into Netlify's **Deploy Site** area.
-3. Your site will be live instantly!
+## 🚀 Deployment
+
+Configured for static deployment via [`render.yaml`](./render.yaml) (Render Static Site, GitHub Pages, Vercel, or Netlify) with zero build steps required for the web portfolio.
 
 ---
 
-### Option 4: Deploy on GitHub Pages
-1. Push this code to a GitHub repository.
-2. Go to **Settings** -> **Pages**.
-3. Under **Branch**, select `main` / `master` and folder `/ (root)`.
-4. Click **Save**.
+## 🛠️ Local Commands
 
----
+Preview the portfolio locally:
+```bash
+npx serve .
+```
 
-## 🛠 Local Preview Instructions
-
-You can preview the website locally anytime:
-- **VS Code**: Right click `index.html` and select **Open with Live Server**.
-- **Python**: Run `python -m http.server 8000` inside this folder and open `http://localhost:8000`.
-- **Node.js**: Run `npx serve .` inside this folder.
+Regenerate PDF & DOCX resumes and run all ATS / hyperlink verification checks:
+```bash
+npm install
+npm run build:cv
+npm run verify:cv
+```

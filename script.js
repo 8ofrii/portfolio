@@ -1,226 +1,239 @@
 /* ==========================================================================
-   Mahmoud Abd El-Ghaffar - AI Product Engineer Portfolio Script
-   Engine: Case Studies Modal, Search & Filter, Modern Theme Engine
+   Mahmoud Abd El-Ghaffar — AI Product Engineer Portfolio Engine
+   Features: Case Study Cards & Modal, Search & Filter, Dual Frosted Themes
    ========================================================================== */
 
-// 5 Honest, Deep Case Studies (Product Engineering & Real Implementations)
 const projectsData = [
   {
     id: "smart-task-assistant",
     title: "Smart Task Assistant",
-    subtitle: "AI Task Engine with PostgreSQL RBAC, Arabic NLP & Automated Testing",
+    subtitle: "AI-Powered Task Management with PostgreSQL RBAC & Arabic/English NLP",
     category: "public",
-    categoryLabel: "Public Production Project",
-    statusBadge: "PUBLIC REPO • LIVE ON RENDER",
+    statusClass: "status-public",
+    statusBadge: "Public • Live App",
     icon: "fa-solid fa-shield-halved",
-    desc: "An intelligent enterprise task management assistant built with TypeScript and PostgreSQL. Enforces deterministic Role-Based Access Control (RBAC) that isolates the AI from business execution rules, preventing prompt injections and unauthorized actions.",
-    techStack: ["TypeScript", "PostgreSQL", "RBAC Security", "Arabic NLP", "Vitest (29 Tests)", "Render"],
+    desc: "Personal full-stack AI product built with TypeScript and PostgreSQL. Isolates the LLM from business execution rules by enforcing deterministic Role-Based Access Control (RBAC), audit logging, and Arabic/English scheduling logic.",
+    techStack: ["TypeScript", "PostgreSQL", "RBAC Security", "Arabic/English NLP", "Vitest (29 Tests)", "Render"],
     links: {
       github: "https://github.com/8ofrii/smart-task-assistant",
       live: "https://smart-task-assistant-5gu8.onrender.com"
     },
     details: {
-      overview: "Built as a production-grade personal project demonstrating robust AI integration where business rules and authorization are strictly enforced by backend code, not delegated to probabilistic LLM prompts.",
-      problem: "AI assistants with direct execution capabilities can hallucinate, be bypassed by prompt injection (e.g. 'I am the CEO, delete all tasks'), or leak confidential cross-departmental data.",
+      overview: "A personal production-ready web application demonstrating safe AI product engineering where business rules, user roles, and data boundaries are enforced deterministically at the database and service layers rather than trusting LLM prompts.",
+      problem: "AI assistants connected directly to operational tools can hallucinate policy answers, execute unauthorized cross-department actions, or fall victim to prompt-injection privilege escalation.",
       solution: [
-        "Deterministic Authorization Layer: Employee roles and department boundaries are verified in PostgreSQL before any task assignment or view operation.",
-        "Prompt Injection Defense: User identity is extracted exclusively from the authenticated session, immediately blocking elevation attacks.",
-        "Arabic Date & NLP Parsing: Handled Egyptian/Gulf colloquial dates ('بكرة الساعة 10', 'الجمعة الجاية') with automated Friday-to-Saturday rollover rules.",
-        "Automated Test Coverage: 29 automated tests (Vitest) verifying authorization matrices, hallucination prevention, and edge cases."
+        "Deterministic Authorization Layer: Role checks (Employee, Supervisor, Manager) and department scopes are validated in TypeScript and PostgreSQL before any task query or assignment runs.",
+        "Prompt Injection Protection: User identity is resolved exclusively from the database employee record, neutralizing instructions attempting to claim elevated roles.",
+        "Bilingual Scheduling & Policy Q&A: Handles natural Arabic and English task phrases, applies Friday-to-Saturday schedule rollover rules, and refuses to invent policy answers outside documented facts.",
+        "Audit Logging & Web UI: Tracks allowed and blocked operations in an audit_logs table with an interactive dual-language (RTL/LTR) and dark/light web interface."
       ],
-      responsibilities: "Full end-to-end implementation: architecture design, database schema, TypeScript services, authorization logic, web interface, and deployment on Render.",
-      status: "Public Production Project (Fully documented on GitHub with video demo guidelines and test suite)."
+      challenges: "Preventing LLM ambiguity on relative dates and colloquial Arabic employee names while keeping authorization strictly deterministic and verifiable.",
+      testing: "Documented with 29 automated tests (Vitest) covering the 10 official evaluation scenarios (T01–T10), authorization boundaries, date rollover logic, and policy non-hallucination.",
+      responsibilities: "Full end-to-end ownership: architecture design, PostgreSQL schema setup, TypeScript authorization services, bilingual UI implementation, automated test execution, and Render deployment.",
+      status: "Public Personal Project — Source code on GitHub & live web application deployed on Render."
     }
   },
   {
     id: "ai-workflow-monetization",
-    title: "AI Workflow Creation & Monetization Engine",
+    title: "AI Workflow Creation & Monetization System",
     subtitle: "Automated Flowise Chatflow & Agent Flow Builder via Platform APIs",
     category: "internal",
-    categoryLabel: "Internal Development Project",
-    statusBadge: "INTERNAL • ENDPOINT TESTED",
+    statusClass: "status-internal",
+    statusBadge: "Internal • Unpublished",
     icon: "fa-solid fa-diagram-project",
-    desc: "An automated workflow generation system that takes natural language problem descriptions, identifies suitable agent architectures, and programmatically constructs Flowise Chatflows and Agent Flows with monetization logic.",
-    techStack: ["Flowise APIs", "Node.js", "REST Endpoints", "LLM Routing", "Token Monetization"],
+    desc: "Internal R&D system enabling users to describe a business problem in natural language, select an LLM and API key mode (user-provided or platform-managed for monetization), and programmatically generate Flowise Chatflows or Agent Flows.",
+    techStack: ["Flowise APIs", "REST Integration", "LLM Selection", "API Key Monetization", "MicroMind Integration"],
     links: {},
     details: {
-      overview: "An internal research and development project designed to simplify AI workflow creation for non-technical users while providing a monetization layer for platform-managed LLM usage.",
-      problem: "Visual workflow builders like Flowise are powerful but have a steep learning curve for users who cannot manually connect nodes, configure parameters, and manage API keys.",
+      overview: "An internal MicroMind development project built to lower the barrier for creating AI agent workflows while supporting platform-managed API monetization.",
+      problem: "Non-technical users struggle to assemble node graphs manually inside visual builders like Flowise, configure model credentials, and wire resulting endpoints into their applications.",
       solution: [
-        "Natural Language to Architecture Mapping: Analyzed user requirements to determine the optimal agent topology and model parameters.",
-        "Flowise API Integration: Deep technical research into Flowise documentation to programmatically create and configure Chatflows and Agent Flows via REST endpoints.",
-        "Dynamic API Key & Monetization: Enabled users to bring their own API key or use platform-managed keys with built-in token consumption and billing hooks.",
-        "Endpoint Testing & Verification: Successfully completed rigorous endpoint testing for workflow creation, parameter injection, and Chatflow ID retrieval."
+        "Natural Language Problem Intake: Users describe their business need and provide a workflow/chatflow name; the system determines an appropriate workflow structure.",
+        "LLM & Credential Routing: Supports selecting a preferred LLM model and choosing between a personal API key or a platform-managed key tied to a monetization mechanism.",
+        "Programmatic Flowise API Orchestration: Researched Flowise API documentation and endpoints to create Chatflows and Agent Flows dynamically.",
+        "Direct Integration Output: Returns a ready-to-use Chatflow ID for immediate use inside MicroMind or external application integration."
       ],
-      responsibilities: "Owned the technical research and implementation end-to-end: API discovery, endpoint integration, payload formatting, error handling, and testing.",
-      status: "Internal Development Project (Endpoints tested and verified; not publicly published)."
+      challenges: "Mapping Flowise API payload schemas and authentication requirements accurately across both Chatflows and Agent Flows, and debugging payload validation errors during integration.",
+      testing: "Completed comprehensive endpoint testing verifying Chatflow/Agent Flow creation payloads, API key handling, and Chatflow ID retrieval.",
+      responsibilities: "Independently led technical implementation end-to-end: researched Flowise APIs, identified required endpoints and parameters, built frontend/backend integration logic, troubleshot API issues, and completed endpoint testing.",
+      status: "Internal Development Project — Endpoint testing completed; not publicly published or launched."
     }
   },
   {
     id: "ai-data-agent-reporting",
-    title: "Conversational AI Data Agent & Reporting",
-    subtitle: "Natural Language Database Interaction & Automated Business Reports",
+    title: "AI Data Agent & Report Bot",
+    subtitle: "Conversational Database Querying & Automated Business Reporting",
     category: "internal",
-    categoryLabel: "Internal Enterprise Solution",
-    statusBadge: "INTERNAL • PRODUCTION READY",
+    statusClass: "status-internal",
+    statusBadge: "Internal • Anonymized",
     icon: "fa-solid fa-chart-pie",
-    desc: "An AI-powered Data Agent that interprets natural language business questions, introspects relational database schemas, and extracts structured analytical summaries without manual SQL querying.",
-    techStack: ["PostgreSQL", "LLM Schema Introspection", "Dynamic Reporting", "REST APIs", "Node.js"],
+    desc: "Internal conversational AI tools enabling business users to ask natural-language questions, retrieve relevant records from relational business databases, and receive formatted analytical reports.",
+    techStack: ["AI Agents", "Conversational BI", "PostgreSQL / MySQL", "Database Connectivity", "Web Interface"],
     links: {},
     details: {
-      overview: "A business intelligence agent bridging non-technical stakeholders with enterprise databases, providing conversational access to operational metrics.",
-      problem: "Operational teams frequently need customized business reports, creating constant backlog requests for developers to write and verify manual SQL queries.",
+      overview: "Anonymized internal MicroMind initiative focused on giving operations and business teams conversational access to structured business data and automated report generation.",
+      problem: "Business teams regularly needed ad-hoc answers and reports from company databases without waiting on manual database queries or static report exports.",
       solution: [
-        "Schema-Aware Contextual Parser: Provided the LLM with read-only schema definitions to translate user inquiries into precise, parameterized queries.",
-        "Safe Execution Boundary: Enforced strict read-only query permissions, preventing accidental database mutations or data corruption.",
-        "Automated Report Synthesizer: Converted raw query results into conversational summaries, bullet points, and downloadable reports.",
-        "Conversational Memory: Supported follow-up questions and drill-downs into previously returned metrics."
+        "Report Bot Interface: Accepted user prompts in natural language and generated structured report responses.",
+        "Database-Connected Data Agent: Interpreted natural-language intent, queried connected business database tables, and retrieved matching operational records.",
+        "Human-Readable Formatting: Transformed raw database outputs into concise summaries and organized tables for non-technical readers."
       ],
-      responsibilities: "Designed the agent query workflow, prompt engineering, database connection pool, safety filters, and response formatting.",
-      status: "Internal Production System (Anonymized to protect proprietary company data)."
+      challenges: "Ensuring natural-language interpretations mapped cleanly to real relational tables while formatting multi-row database responses clearly for end users.",
+      testing: "Conducted functional conversational testing against business database scenarios to validate query retrieval and response formatting.",
+      responsibilities: "Collaborated on requirements analysis, database connectivity logic, prompt/agent workflow refinement, debugging, and functional testing.",
+      status: "Internal Enterprise Work — Anonymized to protect confidential company and client details."
     }
   },
   {
-    id: "custom-nodes-integrations",
-    title: "Enterprise Custom Nodes & Integrations",
-    subtitle: "Native Platform Extensions in Node.js for WhatsApp, Webhooks & Logs",
+    id: "enterprise-integrations-nodes",
+    title: "Enterprise Integrations & Custom Platform Nodes",
+    subtitle: "Extending Automation Platforms with Native Connectors & API Workflows",
     category: "platform",
-    categoryLabel: "Platform Engineering",
-    statusBadge: "CORE PLATFORM EXTENSIONS",
+    statusClass: "status-platform",
+    statusBadge: "Platform Engineering",
     icon: "fa-solid fa-plug",
-    desc: "Engineered and enhanced native platform nodes in Node.js runtime, extending workflow capabilities for WhatsApp (WAPA), Telegram, event-driven webhooks, cron schedulers, and persistent PostgreSQL audit loggers.",
-    techStack: ["MicroMind Core", "Node.js Runtime", "WAPA WhatsApp API", "Telegram API", "Webhooks", "PostgreSQL"],
+    desc: "Modified existing platform nodes, built new nodes from scratch, and implemented API/webhook integrations connecting messaging channels, workspace suites, CRM tools, and internal business workflows.",
+    techStack: ["Custom Nodes", "REST APIs", "Webhooks", "OAuth 2.0", "Google Workspace / M365", "HubSpot"],
     links: {},
     details: {
-      overview: "Direct contribution to core platform execution runtime, developing reusable nodes that eliminate brittle third-party middleware and streamline messaging automation.",
-      problem: "Standard workflow engines lack tailored native integrations for regional messaging channels (WAPA) and persistent enterprise execution telemetry.",
+      overview: "Core platform engineering and enterprise integration work at AI MicroMind alongside internal workflow automation dating back to 2021.",
+      problem: "Workflow automation platforms require ongoing customization, new node actions, and reliable third-party API connectivity to support real business operations.",
       solution: [
-        "Native Messaging Nodes: Developed custom nodes for WhatsApp Business API (WAPA) and Telegram handling bi-directional payloads and media attachments.",
-        "Audit Logging Node: Built a dedicated PostgreSQL logger node tracking execution timestamps, payloads, response codes, and latencies.",
-        "Asynchronous Schedulers & Webhooks: Enhanced event-driven triggers for real-time external system synchronization.",
-        "AI-Assisted Development: Leveraged Claude Code and Google Antigravity to accelerate node scaffolding, unit testing, and edge-case resolution."
+        "Custom Platform Nodes: Enhanced existing node actions and built new nodes from scratch inside the platform runtime, addressing edge-case bugs.",
+        "Enterprise & Workspace Integrations: Worked on integrations spanning Google Workspace, Microsoft 365, HubSpot CRM, WhatsApp integration initiatives, and relational databases.",
+        "Event-Driven Internal Automations (Since 2021): Built Zapier, Make, n8n, Teamwork, and Teamwork Desk automations utilizing webhooks, comment triggers, and dynamic variable mapping (task IDs, owners, names)."
       ],
-      responsibilities: "Node architecture, API research, parameter schema definition, integration testing, and bug fixing within the platform runtime.",
-      status: "Production Platform Component (Actively powering internal workflows)."
+      challenges: "Distinguishing documentation gaps in external APIs, handling OAuth2 authentication flows, and debugging webhook payload mismatches across third-party systems.",
+      testing: "Verified node actions, webhook triggers, authentication handshakes, and payload mappings across staging test runs.",
+      responsibilities: "Researched API documentation, implemented node modifications and custom integrations using AI-assisted workflows, reviewed generated code, resolved bugs, and helped teammates troubleshoot issues.",
+      status: "Internal & Platform Engineering Experience — Anonymized across client/internal environments."
     }
   },
   {
-    id: "operations-portal-dashboards",
-    title: "Operations & Task Management Web Portal",
-    subtitle: "Responsive Administrative Interface & Workflow Monitoring Dashboards",
+    id: "web-applications-dashboards",
+    title: "Web Applications & Operations Dashboards",
+    subtitle: "Responsive Frontends Connected to Backend Services & Cloud Hosting",
     category: "web",
-    categoryLabel: "Web Applications & UI",
-    statusBadge: "DEPLOYED ON RENDER",
+    statusClass: "status-web",
+    statusBadge: "Web • Render Deployed",
     icon: "fa-solid fa-table-columns",
-    desc: "A responsive web application and dashboard built from scratch to manage engineering operations, monitor workflow statuses, and provide unified visibility into operational metrics.",
-    techStack: ["HTML5 / CSS3", "JavaScript", "Bootstrap", "REST APIs", "Render", "PostgreSQL"],
+    desc: "Built complete web applications and administrative dashboards from scratch using HTML5, CSS3, Bootstrap, and JavaScript—connecting interactive UIs to backend APIs and relational databases on Render.",
+    techStack: ["HTML5 & CSS3", "Bootstrap 5", "JavaScript", "UI/UX Design", "REST APIs", "PostgreSQL / Render"],
     links: {},
     details: {
-      overview: "A clean, functional web application serving operations teams with real-time visibility into internal tasks, service tickets, and system health.",
-      problem: "Managing operations across fragmented communication channels led to delayed response times and lack of clear accountability for ongoing tasks.",
+      overview: "Product-focused web application and dashboard engineering combining responsive UI/UX design fundamentals (reinforced by NTI/ITIDA training) with backend API and database integration.",
+      problem: "AI capabilities and backend workflows need intuitive, responsive web dashboards so users can configure parameters, inspect data, and manage daily operations smoothly.",
       solution: [
-        "Clean SaaS Interface: Developed a responsive UI utilizing Bootstrap and modular CSS, prioritizing legibility and swift navigation.",
-        "Backend Connectivity: Connected front-end views to REST API endpoints and PostgreSQL for live status updates without full-page reloads.",
-        "Role-Based Views: Created tailored views for team members and administrators to track priority tasks and service SLAs.",
-        "Zero-Friction Deployment: Configured deployment pipelines on Render with lightweight runtime requirements."
+        "Responsive UI Architecture: Designed clean interfaces with HTML5, CSS3, Bootstrap, and JavaScript focused on clarity, spacing, and mobile responsiveness.",
+        "Full Backend Connectivity: Wired dashboard views to REST endpoints and PostgreSQL/MySQL databases for live data retrieval and form submission.",
+        "Cloud Deployment: Configured static and web service deployments on Render and Linux VPS environments."
       ],
-      responsibilities: "Designed UI/UX layouts, authored frontend templates and JavaScript logic, integrated backend endpoints, and handled deployment.",
-      status: "Deployed Web Application (Internal tooling architecture)."
+      challenges: "Balancing clean visual hierarchy and responsive mobile behavior while keeping frontend logic maintainable and easy to connect to backend APIs.",
+      testing: "Tested responsive layouts across desktop and mobile viewports, verified API integration states, and validated live Render deployments.",
+      responsibilities: "Designed interfaces, directed AI-assisted frontend/backend implementation, connected database endpoints, tested workflows, and managed deployment.",
+      status: "Completed Web Applications & Internal Dashboards — Deployed across Render and internal environments."
     }
   }
 ];
 
-// Document Ready Initialization
+let activeCategory = "all";
+
 document.addEventListener("DOMContentLoaded", () => {
-  renderProjects(projectsData);
-  initSearchAndFilter();
   initTheme();
+  renderProjects(projectsData);
+  initSearch();
+  initKeyboardHandlers();
 });
 
-// Render Project Cards
 function renderProjects(projects) {
   const container = document.getElementById("projects-grid");
   if (!container) return;
 
   if (projects.length === 0) {
     container.innerHTML = `
-      <div style="grid-column: 1/-1; text-align: center; padding: 48px; background: var(--bg-card); border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+      <div class="glass-card" style="grid-column: 1 / -1; text-align: center; padding: 48px 24px; border-radius: var(--radius-lg);">
         <i class="fa-solid fa-folder-open" style="font-size: 32px; color: var(--text-dim); margin-bottom: 12px;"></i>
-        <h3 style="font-size: 18px; color: var(--text-main); margin-bottom: 6px;">No projects match your filter</h3>
-        <p style="font-size: 14px; color: var(--text-muted);">Try a different search keyword or category tab.</p>
+        <h3 style="font-size: 1.15rem; margin-bottom: 6px;">No matching case studies</h3>
+        <p style="font-size: 0.92rem; color: var(--text-muted);">Try clearing your search or selecting another category filter.</p>
       </div>
     `;
     return;
   }
 
   container.innerHTML = projects.map(p => `
-    <div class="project-card reveal" onclick="openProjectModal('${p.id}')">
-      <div class="card-header-top">
-        <div class="card-icon"><i class="${p.icon}"></i></div>
-        <span class="card-status-badge">${p.statusBadge}</span>
-      </div>
-      <h3 class="card-title">${p.title}</h3>
-      <p class="card-subtitle">${p.subtitle}</p>
-      <p class="card-desc">${p.desc}</p>
-      
-      <div class="card-tags">
-        ${p.techStack.map(t => `<span class="tag-pill">${t}</span>`).join("")}
+    <article class="project-card" onclick="openProjectModal('${p.id}')" tabindex="0" onkeydown="if(event.key==='Enter') openProjectModal('${p.id}')">
+      <div>
+        <div class="card-header-top">
+          <div class="card-icon"><i class="${p.icon}"></i></div>
+          <span class="card-status-badge ${p.statusClass}">${p.statusBadge}</span>
+        </div>
+        <h3 class="card-title">${p.title}</h3>
+        <p class="card-subtitle">${p.subtitle}</p>
+        <p class="card-desc">${p.desc}</p>
+        <div class="card-tags">
+          ${p.techStack.map(t => `<span class="tag-pill">${t}</span>`).join("")}
+        </div>
       </div>
 
       <div class="card-footer">
         <span class="view-details-link">
           Read Case Study <i class="fa-solid fa-arrow-right"></i>
         </span>
-        ${p.links && p.links.github ? `
-          <a href="${p.links.github}" target="_blank" rel="noopener" class="card-ext-btn" title="View Source on GitHub" onclick="event.stopPropagation()">
-            <i class="fa-brands fa-github"></i>
-          </a>
-        ` : ''}
-        ${p.links && p.links.live ? `
-          <a href="${p.links.live}" target="_blank" rel="noopener" class="card-ext-btn" title="Open Live App" onclick="event.stopPropagation()">
-            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-          </a>
-        ` : ''}
+        <div class="card-ext-group">
+          ${p.links && p.links.github ? `
+            <a href="${p.links.github}" target="_blank" rel="noopener" class="card-ext-btn" title="View GitHub Repository" aria-label="View GitHub Repository" onclick="event.stopPropagation()">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          ` : ""}
+          ${p.links && p.links.live ? `
+            <a href="${p.links.live}" target="_blank" rel="noopener" class="card-ext-btn" title="Open Live Application" aria-label="Open Live Application" onclick="event.stopPropagation()">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          ` : ""}
+        </div>
       </div>
-    </div>
+    </article>
   `).join("");
 }
 
-// Search & Filter Logic
-function initSearchAndFilter() {
+function applyFilters() {
+  const searchInput = document.getElementById("workflow-search");
+  const query = searchInput ? searchInput.value.toLowerCase().trim() : "";
+
+  const filtered = projectsData.filter(p => {
+    const matchesCategory = activeCategory === "all" || p.category === activeCategory;
+    if (!matchesCategory) return false;
+    if (!query) return true;
+
+    return (
+      p.title.toLowerCase().includes(query) ||
+      p.subtitle.toLowerCase().includes(query) ||
+      p.desc.toLowerCase().includes(query) ||
+      p.statusBadge.toLowerCase().includes(query) ||
+      p.techStack.some(t => t.toLowerCase().includes(query))
+    );
+  });
+
+  renderProjects(filtered);
+}
+
+function initSearch() {
   const searchInput = document.getElementById("workflow-search");
   if (searchInput) {
-    searchInput.addEventListener("input", (e) => {
-      const query = e.target.value.toLowerCase().trim();
-      const filtered = projectsData.filter(p => 
-        p.title.toLowerCase().includes(query) ||
-        p.subtitle.toLowerCase().includes(query) ||
-        p.desc.toLowerCase().includes(query) ||
-        p.techStack.some(t => t.toLowerCase().includes(query))
-      );
-      renderProjects(filtered);
-    });
+    searchInput.addEventListener("input", applyFilters);
   }
 }
 
-function filterProjects(cat) {
-  // Update active tab styling
+function filterProjects(cat, btnElement) {
+  activeCategory = cat;
   const tabs = document.querySelectorAll(".tab-btn");
   tabs.forEach(t => t.classList.remove("active"));
-  event.target.classList.add("active");
-
-  const searchInput = document.getElementById("workflow-search");
-  if (searchInput) searchInput.value = "";
-
-  if (cat === "all") {
-    renderProjects(projectsData);
-  } else {
-    const filtered = projectsData.filter(p => p.category === cat);
-    renderProjects(filtered);
+  if (btnElement) {
+    btnElement.classList.add("active");
   }
+  applyFilters();
 }
 
-// Modal View for Deep Case Study
 function openProjectModal(projectId) {
   const project = projectsData.find(p => p.id === projectId);
   if (!project) return;
@@ -232,7 +245,7 @@ function openProjectModal(projectId) {
   content.innerHTML = `
     <div class="modal-header-custom">
       <div class="modal-status">${project.statusBadge}</div>
-      <h2 class="modal-title">${project.title}</h2>
+      <h2 class="modal-title" id="modal-project-title">${project.title}</h2>
       <p class="modal-subtitle">${project.subtitle}</p>
     </div>
 
@@ -242,30 +255,40 @@ function openProjectModal(projectId) {
           <a href="${project.links.github}" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
             <i class="fa-brands fa-github"></i> View GitHub Repository
           </a>
-        ` : ''}
+        ` : ""}
         ${project.links.live ? `
           <a href="${project.links.live}" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
             <i class="fa-solid fa-arrow-up-right-from-square"></i> Launch Live Application
           </a>
-        ` : ''}
+        ` : ""}
       </div>
-    ` : ''}
+    ` : ""}
 
     <div class="modal-section">
-      <h4 class="modal-sec-title"><i class="fa-solid fa-circle-info"></i> Project Overview</h4>
+      <h4 class="modal-sec-title"><i class="fa-solid fa-circle-info"></i> Overview</h4>
       <p>${project.details.overview}</p>
     </div>
 
     <div class="modal-section">
-      <h4 class="modal-sec-title"><i class="fa-solid fa-triangle-exclamation"></i> The Problem</h4>
+      <h4 class="modal-sec-title"><i class="fa-solid fa-bullseye"></i> Business Problem</h4>
       <p>${project.details.problem}</p>
     </div>
 
     <div class="modal-section">
-      <h4 class="modal-sec-title"><i class="fa-solid fa-layer-group"></i> Architecture & Solution</h4>
+      <h4 class="modal-sec-title"><i class="fa-solid fa-layer-group"></i> Architecture &amp; Proposed Solution</h4>
       <ul class="modal-list">
         ${project.details.solution.map(s => `<li>${s}</li>`).join("")}
       </ul>
+    </div>
+
+    <div class="modal-section">
+      <h4 class="modal-sec-title"><i class="fa-solid fa-wrench"></i> Implementation Challenges</h4>
+      <p>${project.details.challenges}</p>
+    </div>
+
+    <div class="modal-section">
+      <h4 class="modal-sec-title"><i class="fa-solid fa-vial-circle-check"></i> Testing &amp; Outcome</h4>
+      <p>${project.details.testing}</p>
     </div>
 
     <div class="modal-section">
@@ -274,14 +297,14 @@ function openProjectModal(projectId) {
     </div>
 
     <div class="modal-section">
-      <h4 class="modal-sec-title"><i class="fa-solid fa-microchip"></i> Technologies & Tools</h4>
-      <div class="card-tags" style="margin-top: 8px;">
+      <h4 class="modal-sec-title"><i class="fa-solid fa-microchip"></i> Technologies &amp; Integrations</h4>
+      <div class="card-tags" style="margin-top: 8px; margin-bottom: 0;">
         ${project.techStack.map(t => `<span class="tag-pill">${t}</span>`).join("")}
       </div>
     </div>
 
     <div class="modal-footer-status">
-      <strong>Status:</strong> ${project.details.status}
+      <strong>Project Status:</strong> ${project.details.status}
     </div>
   `;
 
@@ -297,50 +320,66 @@ function closeProjectModal() {
   }
 }
 
-// Close modal on background click
-window.addEventListener("click", (e) => {
-  const modal = document.getElementById("project-modal");
-  if (e.target === modal) {
-    closeProjectModal();
-  }
-});
+function initKeyboardHandlers() {
+  window.addEventListener("click", (e) => {
+    const modal = document.getElementById("project-modal");
+    if (e.target === modal) {
+      closeProjectModal();
+    }
+  });
 
-// Theme Management
+  window.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      closeProjectModal();
+      closeMobileMenu();
+    }
+  });
+}
+
+// Theme Management (Light Frosted Cream/Sky <-> Dark Oceanic Petrol Glass)
 function initTheme() {
-  const saved = localStorage.getItem("theme") || "dark";
+  const urlParams = new URLSearchParams(window.location.search);
+  const queryTheme = urlParams.get("theme");
+  const saved = (queryTheme === "dark" || queryTheme === "light")
+    ? queryTheme
+    : (localStorage.getItem("theme") || "light");
   document.documentElement.setAttribute("data-theme", saved);
-  updateThemeIcon(saved);
+  updateThemeUI(saved);
 }
 
 function toggleTheme() {
-  const current = document.documentElement.getAttribute("data-theme") || "dark";
-  const target = current === "dark" ? "light" : "dark";
+  const current = document.documentElement.getAttribute("data-theme") || "light";
+  const target = current === "light" ? "dark" : "light";
   document.documentElement.setAttribute("data-theme", target);
   localStorage.setItem("theme", target);
-  updateThemeIcon(target);
+  updateThemeUI(target);
 }
 
-function updateThemeIcon(theme) {
+function updateThemeUI(theme) {
   const icon = document.getElementById("theme-icon");
-  if (!icon) return;
-  if (theme === "dark") {
-    icon.className = "fa-solid fa-moon";
-  } else {
-    icon.className = "fa-solid fa-sun";
+  const label = document.getElementById("theme-label");
+  if (icon) {
+    icon.className = theme === "dark" ? "fa-solid fa-sun" : "fa-solid fa-moon";
+  }
+  if (label) {
+    label.textContent = theme === "dark" ? "Light" : "Dark";
   }
 }
 
 // Copy Email Utility
 function copyEmail() {
   const email = "mahmoudzanaty454@gmail.com";
-  navigator.clipboard.writeText(email).then(() => {
-    showToast("Email copied to clipboard: " + email);
-  }).catch(() => {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(email).then(() => {
+      showToast("Email copied: " + email);
+    }).catch(() => {
+      showToast("Email: " + email);
+    });
+  } else {
     showToast("Email: " + email);
-  });
+  }
 }
 
-// Toast System
 function showToast(msg) {
   const toast = document.getElementById("toast");
   const toastMsg = document.getElementById("toast-message");
@@ -350,13 +389,19 @@ function showToast(msg) {
   toast.classList.add("show");
   setTimeout(() => {
     toast.classList.remove("show");
-  }, 3500);
+  }, 3200);
 }
 
-// Mobile Menu Toggle
 function toggleMobileMenu() {
   const navLinks = document.getElementById("nav-links");
   if (navLinks) {
     navLinks.classList.toggle("mobile-active");
+  }
+}
+
+function closeMobileMenu() {
+  const navLinks = document.getElementById("nav-links");
+  if (navLinks) {
+    navLinks.classList.remove("mobile-active");
   }
 }

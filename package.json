@@ -1,4 +1,11 @@
 {
+  "name": "mahmoud-abd-el-ghaffar-portfolio",
+  "version": "2.0.0",
+  "description": "AI Product Engineer Portfolio & ATS-Optimized Resume Suite",
+  "scripts": {
+    "build:cv": "node generate-pdf.js && node generate-docx.js",
+    "verify:cv": "node test-ats.js && node verify-hyperlinks.js && node inspect-pdf.js"
+  },
   "dependencies": {
     "docx": "^9.15.3",
     "pdf-parse": "^1.1.1",

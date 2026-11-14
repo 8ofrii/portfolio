@@ -12,18 +12,18 @@
 
 ## Professional Summary
 
-Computer Engineering graduate and AI Product Engineer specializing in translating business requirements into complete, production-ready digital solutions. Experienced in end-to-end technical ownership—spanning requirements research, system architecture, AI-assisted development (leveraging tools like Claude Code and Google Antigravity), API integrations, and quality testing. Proven ability in developing custom platform integration nodes, conversational BI data agents over relational databases, workflow creation and monetization architectures, and responsive web dashboards.
+Computer Engineering graduate and AI Product Engineer specializing in translating business requirements into complete, production-ready digital products. Experienced in end-to-end technical ownership—spanning requirements research, solution architecture, AI-assisted development (using Claude Code and Google Antigravity), API integrations, and thorough testing. Proven ability in developing custom platform integration nodes, conversational BI data agents over relational databases, workflow creation and monetization architectures, and responsive web dashboards.
 
 ---
 
-## Core Competencies
+## Core Technical Competencies
 
 - **AI & Automation:** AI Agents, Workflow Automation, Flowise, MicroMind Platform, n8n, Make, Zapier, RAG Concepts, LangChain, LangGraph, Model Context Protocol (MCP), LLM API Integrations.
-- **Enterprise Integrations:** REST APIs, Webhooks, OAuth 2.0, Google Workspace, Microsoft 365, CRM Integrations (HubSpot), ERP Data Interfaces, WhatsApp Business API (WAPA).
-- **Web & Dashboard Engineering:** HTML5, CSS3, JavaScript (Practical Foundation), Bootstrap, Responsive UI/UX, Component Architecture, Product Dashboards.
-- **Databases:** PostgreSQL (Direct hands-on experience), MySQL, Schema Design, Relational Querying.
-- **Tools & Deployment:** Google Antigravity, Claude Code, Git/GitHub, Docker, Render, AWS, Linux VPS.
-- **Programming Foundations:** JavaScript (Practical), TypeScript (Basic), Python (Basic).
+- **Enterprise Integrations:** REST APIs, Webhooks, OAuth 2.0, Google Workspace, Microsoft 365, CRM Integrations (HubSpot), WhatsApp Integration Initiatives, ERP Exposure (SAP, Odoo, Oracle).
+- **Web & UI Engineering:** HTML5, CSS3, Bootstrap 5, Responsive UI/UX, Dashboard Development, JavaScript (Practical Foundation), Frontend/Backend Integration.
+- **Databases:** PostgreSQL (Direct Hands-on), MySQL (Direct Hands-on), Relational Schema Design, Parameterized Querying.
+- **Development & Cloud:** Google Antigravity, Claude Code, Git/GitHub, Render, Docker, AWS, DigitalOcean, Linux VPS.
+- **Programming Foundations:** JavaScript (Practical Foundation), TypeScript (Basic), Python (Basic).
 
 ---
 
@@ -31,19 +31,19 @@ Computer Engineering graduate and AI Product Engineer specializing in translatin
 
 ### **AI MicroMind** — *AI & Automation Engineer*
 **2024 – Present**
-*Startup platform engineering environment with full end-to-end task ownership.*
+*Startup environment owning technical tasks end-to-end from requirements analysis to testing and delivery.*
 
-- **AI Platform & Node Development:** Engineered and enhanced native platform nodes in Node.js runtime (including WhatsApp/WAPA, Telegram, custom Webhook dispatchers, Cron Schedulers, and PostgreSQL audit logging) using AI-assisted development tools (Claude Code, Google Antigravity).
-- **AI Data Agent & Reporting Engine:** Developed a conversational Data Agent interpreting natural language user questions into structured database queries over relational schemas; automated the generation of clear business intelligence summaries without manual SQL reporting.
-- **Workflow Creation & Monetization System (Internal Project):** Researched and integrated Flowise platform APIs to build an end-to-end system allowing users to describe business problems in natural language, automatically generate corresponding Chatflows or Agent Flows, select LLMs, configure user/platform API keys, and implement monetization logic (fully tested across all endpoints).
-- **Web Application & Dashboard Development:** Built and styled interactive web dashboards and application frontends using HTML, CSS, JavaScript, and Bootstrap; connected client interfaces to backend APIs and PostgreSQL databases deployed on Render.
-- **End-to-End Delivery:** Led technical research on third-party documentation and APIs, designed implementation blueprints, conducted functional testing, debugged edge cases, and assisted team members in resolving platform bottlenecks.
+- **End-to-End Ownership:** Independently led technical tasks from requirements gathering and API research through solution design, AI-assisted coding, code review, debugging, testing, and delivery.
+- **AI Platform & Node Development:** Modified existing platform components and built new custom nodes from scratch, enhancing node actions and resolving bugs using Claude Code and Google Antigravity.
+- **AI Data Agent & Report Bot:** Worked on conversational AI tools including a Report Bot and Data Agent that interpret natural-language questions, query connected business databases, and return formatted reports.
+- **Workflow Creation & Monetization System (Internal):** Independently implemented an internal system integrating Flowise APIs to generate Chatflows and Agent Flows from natural language problem descriptions, with LLM selection, API key routing, and monetization support.
+- **Web Applications & Enterprise Integrations:** Built responsive web dashboards connected to backend APIs and databases (deployed on Render); worked on integrations across Google Workspace, Microsoft 365, HubSpot, webhooks, and external APIs.
 
-### **Operatives** — *Workflow Automation & Operations Specialist*
+### **Operatives** — *Workflow Automation & Operations*
 **2020 – 2022**
 
-- **Workflow Automation (2021 – 2022):** Designed and deployed event-driven automation pipelines across internal tools using n8n, Zapier, Make, and Teamwork; eliminated manual data entry bottlenecks by mapping dynamic variables (task IDs, owners, statuses) across systems.
-- **Operations & E-Invoicing Support (2020 – 2021):** Investigated operational issues and supported electronic invoicing system processes; collaborated with technical teams to troubleshoot discrepancies across enterprise business systems.
+- **Internal Workflow Automation (2021 – 2022):** Built internal business process automations using Zapier, Make, n8n, Teamwork, and Teamwork Desk, utilizing event-driven triggers, webhooks, comment-based automation, and dynamic variable mapping.
+- **Operations & E-Invoicing Support (2020 – 2021):** Worked with electronic invoicing processes, troubleshot system discrepancies, and supported enterprise applications with exposure to SAP, Odoo, and Oracle.
 
 ---
 
@@ -51,31 +51,23 @@ Computer Engineering graduate and AI Product Engineer specializing in translatin
 
 ### **1. Smart Task Assistant** *(Public Production Project)*
 - **Links:** [GitHub Repository](https://github.com/8ofrii/smart-task-assistant) • [Live Application](https://smart-task-assistant-5gu8.onrender.com)
-- **Stack:** TypeScript, PostgreSQL, Role-Based Access Control (RBAC), LLM Integration, Arabic NLP, Render.
-- **Highlights:** Built an intelligent task management assistant enforcing strict deterministic authorization boundaries (RBAC) that prevent AI prompt injection and unauthorized task assignment. Features comprehensive audit logging and **29 automated tests** covering integration and security constraints.
+- **Stack:** TypeScript, PostgreSQL, Role-Based Access Control (RBAC), Arabic/English NLP, Vitest, Render.
+- **Highlights:** Personal project enforcing deterministic authorization boundaries (RBAC) that isolate the AI layer from business execution rules. Features comprehensive audit logging and **29 automated tests**.
 
-### **2. AI Workflow Creation & Monetization Engine** *(Internal Project)*
-- **Stack:** Flowise APIs, Node.js, REST Endpoints, LLM Routing, Token Monetization.
-- **Highlights:** Implemented an automated pipeline translating natural language problem statements into functional Flowise Chatflows and Agent Flows. Handled dynamic API key assignment, user credit monetization parameters, and endpoint verification.
+### **2. AI Workflow Creation & Monetization System** *(Internal Development • Unpublished)*
+- **Stack:** Flowise APIs, REST Integration, LLM Selection, API Key Monetization.
+- **Highlights:** Researched Flowise APIs and endpoints to automate Chatflow and Agent Flow creation from natural language descriptions, supporting user/platform API key selection and monetization logic with completed endpoint testing.
 
-### **3. AI Data Agent & Conversational Reporting** *(Internal Project)*
-- **Stack:** PostgreSQL, Natural Language Processing, Dynamic Reporting, Web UI.
-- **Highlights:** Engineered a conversational interface allowing non-technical stakeholders to query operational databases using natural language, returning structured data tables and automated summaries.
-
-### **4. Enterprise Integrations & Native Platform Nodes** *(MicroMind Core)*
-- **Stack:** Node.js, Webhooks, REST APIs, OAuth 2.0, WAPA, Telegram, PostgreSQL.
-- **Highlights:** Extended core platform execution by implementing resilient native nodes for messaging gateways, scheduled event triggers, and persistent execution loggers.
-
-### **5. Operations Management Web Portal** *(Full-Stack Application)*
-- **Stack:** HTML5, CSS3, JavaScript, Bootstrap, Node.js, Relational DBs.
-- **Highlights:** Developed an administrative operations portal managing workflows, tasks, and system monitoring metrics with responsive UI/UX and role-based views.
+### **3. AI Data Agent & Conversational Reporting** *(Internal • Anonymized)*
+- **Stack:** AI Agents, Relational Databases (PostgreSQL / MySQL), Dynamic Reporting, Web UI.
+- **Highlights:** Natural-language interface connecting to business databases, retrieving relevant operational results, and formatting structured report outputs for stakeholders.
 
 ---
 
-## Education & Training
+## Education & Professional Training
 
 - **B.Sc. in Computer Engineering**  
-  *Faculty of Engineering Shoubra, Benha University* (2025)
-- **Web Design & Freelancing Professional Diploma (120 Hours)**  
-  *NTI / ITIDA (National Telecommunication Institute)* (Aug – Sep 2024)  
-  *Focus: HTML5, CSS3, JavaScript, Bootstrap, UI/UX Principles, Personal Branding, Client Proposals.*
+  *Faculty of Engineering, Shoubra — Benha University* (Graduated 2025)
+- **Web Designer Professional Training (120 Hours)**  
+  *NTI / ITIDA (National Telecommunication Institute)* (Aug 25 – Sep 19, 2024)  
+  *Focus: HTML, CSS, JavaScript, Bootstrap, UI/UX Fundamentals, Portfolio Development, Pricing, Project Management & Proposal Writing.*
