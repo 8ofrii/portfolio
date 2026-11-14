@@ -22,7 +22,6 @@ function verifyLinks(fileName) {
     { name: 'GitHub', pass: uriMatches.some((m) => m.includes('github.com/8ofrii')) },
     { name: 'Portfolio', pass: uriMatches.some((m) => m.includes('portfolio-mrt6.onrender.com')) },
     { name: 'SmartTaskRepo', pass: uriMatches.some((m) => m.includes('github.com/8ofrii/smart-task-assistant')) },
-    { name: 'SmartTaskLive', pass: uriMatches.some((m) => m.includes('smart-task-assistant-5gu8.onrender.com')) },
     { name: 'Email', pass: uriMatches.some((m) => m.includes('mailto:mahmoudzanaty454@gmail.com')) },
     { name: 'Phone', pass: uriMatches.some((m) => m.includes('tel:+201024190741')) }
   ];

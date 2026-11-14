@@ -7,30 +7,29 @@ const projectsData = [
   {
     id: "smart-task-assistant",
     title: "Smart Task Assistant",
-    subtitle: "AI-Powered Task Management with PostgreSQL RBAC & Arabic/English NLP",
+    subtitle: "Technical Assessment Project — PostgreSQL RBAC & Arabic/English NLP",
     category: "public",
     statusClass: "status-public",
-    statusBadge: "Public • Live App",
+    statusBadge: "Technical Assessment • Open Source",
     icon: "fa-solid fa-shield-halved",
-    desc: "Personal full-stack AI product built with TypeScript and PostgreSQL. Isolates the LLM from business execution rules by enforcing deterministic Role-Based Access Control (RBAC), audit logging, and Arabic/English scheduling logic.",
-    techStack: ["TypeScript", "PostgreSQL", "RBAC Security", "Arabic/English NLP", "Vitest (29 Tests)", "Render"],
+    desc: "Open-source engineering assessment built with TypeScript and PostgreSQL. Isolates the LLM from business execution rules by enforcing deterministic Role-Based Access Control (RBAC), audit logging, and Arabic/English scheduling logic.",
+    techStack: ["TypeScript", "PostgreSQL", "RBAC Security", "Zod & Luxon", "Arabic/English NLP", "Vitest (29 Tests)"],
     links: {
-      github: "https://github.com/8ofrii/smart-task-assistant",
-      live: "https://smart-task-assistant-5gu8.onrender.com"
+      github: "https://github.com/8ofrii/smart-task-assistant"
     },
     details: {
-      overview: "A personal production-ready web application demonstrating safe AI product engineering where business rules, user roles, and data boundaries are enforced deterministically at the database and service layers rather than trusting LLM prompts.",
+      overview: "A role-evaluation technical assessment application demonstrating safe AI product engineering where business rules, user roles, and data boundaries are enforced deterministically at the database and service layers rather than trusting LLM prompts.",
       problem: "AI assistants connected directly to operational tools can hallucinate policy answers, execute unauthorized cross-department actions, or fall victim to prompt-injection privilege escalation.",
       solution: [
         "Deterministic Authorization Layer: Role checks (Employee, Supervisor, Manager) and department scopes are validated in TypeScript and PostgreSQL before any task query or assignment runs.",
         "Prompt Injection Protection: User identity is resolved exclusively from the database employee record, neutralizing instructions attempting to claim elevated roles.",
         "Bilingual Scheduling & Policy Q&A: Handles natural Arabic and English task phrases, applies Friday-to-Saturday schedule rollover rules, and refuses to invent policy answers outside documented facts.",
-        "Audit Logging & Web UI: Tracks allowed and blocked operations in an audit_logs table with an interactive dual-language (RTL/LTR) and dark/light web interface."
+        "Audit Logging & Web UI: Tracks allowed and blocked operations in an audit_logs table with an interactive dual-language (RTL/LTR) and dark/light assessment web interface."
       ],
       challenges: "Preventing LLM ambiguity on relative dates and colloquial Arabic employee names while keeping authorization strictly deterministic and verifiable.",
       testing: "Documented with 29 automated tests (Vitest) covering the 10 official evaluation scenarios (T01–T10), authorization boundaries, date rollover logic, and policy non-hallucination.",
-      responsibilities: "Full end-to-end ownership: architecture design, PostgreSQL schema setup, TypeScript authorization services, bilingual UI implementation, automated test execution, and Render deployment.",
-      status: "Public Personal Project — Source code on GitHub & live web application deployed on Render."
+      responsibilities: "End-to-end assessment ownership: architecture design, PostgreSQL schema setup, TypeScript authorization services, bilingual UI implementation, cost modeling (DECISIONS.md), and automated test verification.",
+      status: "Open-Source Technical Assessment Project — Source code and documentation available on GitHub (not hosted as a live production service)."
     }
   },
   {

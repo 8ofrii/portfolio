@@ -106,21 +106,20 @@ const projects = {
   smartTaskAssistant: {
     id: 'smart-task-assistant',
     title: 'Smart Task Assistant',
-    status: 'Public Production • Live Demo',
+    status: 'Technical Assessment • Open Source',
     statusKind: 'public',
     links: [
-      { label: 'github.com/8ofrii/smart-task-assistant', url: 'https://github.com/8ofrii/smart-task-assistant' },
-      { label: 'Live App (Render)', url: 'https://smart-task-assistant-5gu8.onrender.com' }
+      { label: 'github.com/8ofrii/smart-task-assistant', url: 'https://github.com/8ofrii/smart-task-assistant' }
     ],
-    stack: 'TypeScript • PostgreSQL • Deterministic RBAC • Zod • Luxon • Arabic/English NLP • Vitest • Render',
+    stack: 'TypeScript • PostgreSQL • Deterministic RBAC • Zod • Luxon • Arabic/English NLP • Vitest',
     bullets: [
       {
         label: 'Security & Architecture',
-        text: 'Designed a bilingual (Arabic/English RTL & LTR) AI task management application that strictly isolates LLM semantic parsing from business execution rules by enforcing deterministic Role-Based Access Control (authorization.service.ts, task.service.ts) and database-backed identity verification in PostgreSQL.'
+        text: 'Engineered a bilingual (Arabic/English RTL & LTR) AI task management application for a technical role evaluation—isolating LLM semantic parsing from business execution rules via deterministic Role-Based Access Control (authorization.service.ts, task.service.ts) and PostgreSQL identity verification.'
       },
       {
         label: 'Safeguards & Verification',
-        text: 'Blocks prompt-injection role escalation (403 Forbidden logged to audit_logs), enforces Friday-to-Saturday schedule rollover (Asia/Riyadh timezone via Luxon), grounds policy Q&A without hallucination, documents 100-employee cost modeling (DECISIONS.md), and passes 29 automated Vitest tests plus an interactive T01–T10 web verification suite.'
+        text: 'Blocks prompt-injection role escalation (403 Forbidden logged to audit_logs), enforces Friday-to-Saturday schedule rollover (Asia/Riyadh timezone via Luxon), grounds policy Q&A without hallucination, documents 100-employee cost modeling (DECISIONS.md), and passes 29 automated Vitest tests plus an interactive T01–T10 evaluation UI.'
       }
     ]
   },

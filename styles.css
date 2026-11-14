@@ -607,7 +607,7 @@ h1, h2, h3, h4, h5 {
 }
 
 /* ==========================================================================
-   Executive Glass Highlight Cards (With Smooth Reference Sparklines)
+   Executive Glass Highlight Cards
    ========================================================================== */
 .metrics-grid {
   display: grid;
@@ -622,14 +622,14 @@ h1, h2, h3, h4, h5 {
   -webkit-backdrop-filter: blur(24px) saturate(160%);
   border: 1px solid var(--border-glass);
   border-radius: var(--radius-lg);
-  padding: 22px 22px 16px;
+  padding: 22px;
   box-shadow: var(--shadow-glass);
   transition: var(--transition);
   position: relative;
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
 }
 
 .metric-card::before {
@@ -706,14 +706,7 @@ h1, h2, h3, h4, h5 {
   font-size: 0.84rem;
   color: var(--text-muted);
   line-height: 1.5;
-  margin-bottom: 14px;
-}
-
-.metric-sparkline {
-  width: 100%;
-  height: 36px;
-  display: block;
-  opacity: 0.9;
+  margin-bottom: 0;
 }
 
 /* ==========================================================================
