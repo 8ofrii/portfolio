@@ -36,21 +36,21 @@ Computer Engineering graduate (2025) and AI Automation & Integration Engineer wi
 ## Professional Experience
 
 ### **AI MicroMind** — *AI & Automation Engineer*
-**2024 – Present**
+**Feb 2024 – Present**
 *Startup engineering environment with independent end-to-end ownership from requirements research through design, verification, and delivery.*
 
 - **End-to-End Solution Ownership:** Independently owned features and standalone deliverables from requirements gathering and API documentation research through architecture design, AI-assisted implementation (Claude Code, Google Antigravity), code review, debugging, and functional testing.
 - **Workflow Creation & Monetization System (Internal):** Solely executed A-to-Z technical implementation of an internal Flowise API integration converting natural-language problem descriptions into programmatic Chatflows and Agent Flows—with LLM selection, dual-key routing (user key vs. platform monetization key), and Chatflow ID provisioning.
 - **Conversational BI Data Agent & Report Bot:** Developed and refined conversational BI tools—including a natural-language Report Bot and a database-connected Data Agent—interpreting user queries, querying connected relational business databases, and formatting structured operational outputs.
 - **Web Applications & Operational Dashboards:** Built responsive web applications and internal dashboards from scratch (HTML5, CSS3, Bootstrap 5, JavaScript), connecting interactive interfaces to backend services and relational databases deployed on Render.
-- **AI Platform Nodes & Core Debugging:** Architected new custom platform nodes from scratch and upgraded existing node actions inside the automation runtime, investigating integration edge cases and supporting cross-team technical troubleshooting.
+- **AI Platform Nodes & Core Debugging:** Built, restructured, and refined 30+ custom workflow and integration nodes from scratch and across existing platform runtimes—enhancing node actions, organizing node tiers iteratively (~10 nodes per iteration), investigating integration edge cases, and supporting cross-team debugging.
 - **Enterprise & SaaS API Integrations:** Researched external API contracts, OAuth 2.0 authentication flows, and webhook payloads to work on integrations across Google Workspace, Microsoft 365, HubSpot CRM, external REST services, databases, and WhatsApp integration initiatives.
 
 ### **Operatives** — *Workflow Automation & Operations Specialist*
 **2020 – 2022**
 *Progressive operational and internal workflow automation roles separated across distinct delivery phases.*
 
-- **Internal Workflow Automation (2021 – 2022):** Designed and deployed internal business process automations across Zapier, Make, n8n, Teamwork, and Teamwork Desk—utilizing event-driven triggers, webhooks, automated task creation, comment-based automation, and dynamic variable mapping (task IDs, names, owners).
+- **Internal Workflow Automation (2021 – 2022):** Designed and deployed internal business process automations across Zapier, Make, n8n, Teamwork, and Teamwork Desk supporting internal operations across ~30 companies—utilizing event-driven triggers, webhooks, automated task creation, comment-based automation, and dynamic variable mapping (task IDs, names, owners) to significantly reduce repetitive manual work.
 - **Operations & E-Invoicing Support (2020 – 2021):** Supported electronic invoicing operations, investigated cross-system discrepancies, and resolved daily workflow bottlenecks across enterprise business environments with hands-on exposure to SAP, Odoo, and Oracle.
 
 ---
@@ -74,7 +74,7 @@ Computer Engineering graduate (2025) and AI Automation & Integration Engineer wi
 
 ### **4. Enterprise Integrations & Custom Platform Nodes** *(Platform Engineering • Anonymized)*
 - **Stack:** Custom Nodes • REST APIs • Webhooks • OAuth 2.0 • Google Workspace • Microsoft 365 • HubSpot • n8n / Make / Zapier
-- **Connectors & Runtime Extensions:** Extended automation platform capabilities by building custom nodes from scratch, upgrading existing actions, and connecting external APIs, OAuth 2.0 services, webhooks, CRM/workspace suites, and internal Teamwork/n8n/Make/Zapier pipelines dating back to 2021.
+- **Connectors & Runtime Extensions:** Extended automation platform capabilities by building and iteratively restructuring 30+ custom workflow and integration nodes (~10 nodes per iteration), upgrading existing actions, and connecting external APIs, OAuth 2.0 services, webhooks, CRM/workspace suites, and internal Teamwork/n8n/Make/Zapier pipelines supporting ~30 companies dating back to 2021.
 
 ### **5. Web Applications & Operational Dashboards** *(Web & UI • Render Deployed)*
 - **Stack:** HTML5 • CSS3 • Bootstrap 5 • JavaScript • REST APIs • PostgreSQL / MySQL • Render

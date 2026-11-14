@@ -55,7 +55,7 @@ const skillSets = {
 const experienceMicroMind = {
   role: 'AI & Automation Engineer',
   company: 'AI MicroMind',
-  period: '2024 – Present',
+  period: 'Feb 2024 – Present',
   subtitle: 'Startup engineering environment with independent end-to-end ownership from requirements research through design, verification, and delivery.',
   bullets: {
     ownership: {
@@ -68,7 +68,7 @@ const experienceMicroMind = {
     },
     nodes: {
       label: 'AI Platform Nodes & Core Debugging',
-      text: 'Architected new custom platform nodes from scratch and upgraded existing node actions inside the automation runtime, investigating integration edge cases and supporting cross-team technical troubleshooting.'
+      text: 'Built, restructured, and refined 30+ custom workflow and integration nodes from scratch and across existing platform runtimes—enhancing node actions, organizing node tiers iteratively (~10 nodes per iteration), investigating integration edge cases, and supporting cross-team debugging.'
     },
     dataAgent: {
       label: 'Conversational BI Data Agent & Report Bot',
@@ -93,7 +93,7 @@ const experienceOperatives = {
   bullets: [
     {
       label: 'Internal Workflow Automation (2021 – 2022)',
-      text: 'Designed and deployed internal business process automations across Zapier, Make, n8n, Teamwork, and Teamwork Desk—utilizing event-driven triggers, webhooks, automated task creation, comment-based automation, and dynamic variable mapping (task IDs, names, owners).'
+      text: 'Designed and deployed internal business process automations across Zapier, Make, n8n, Teamwork, and Teamwork Desk supporting internal operations across ~30 companies—utilizing event-driven triggers, webhooks, automated task creation, comment-based automation, and dynamic variable mapping (task IDs, names, owners) to significantly reduce repetitive manual work.'
     },
     {
       label: 'Operations & E-Invoicing Support (2020 – 2021)',
@@ -165,7 +165,7 @@ const projects = {
     bullets: [
       {
         label: 'Connectors & Runtime Extensions',
-        text: 'Extended automation platform capabilities by building custom nodes from scratch, upgrading existing actions, and connecting external APIs, OAuth 2.0 services, webhooks, CRM/workspace suites, and internal Teamwork/n8n/Make/Zapier pipelines dating back to 2021.'
+        text: 'Extended automation platform capabilities by building and iteratively restructuring 30+ custom workflow and integration nodes (~10 nodes per iteration), upgrading existing actions, and connecting external APIs, OAuth 2.0 services, webhooks, CRM/workspace suites, and internal Teamwork/n8n/Make/Zapier pipelines supporting ~30 companies dating back to 2021.'
       }
     ]
   },

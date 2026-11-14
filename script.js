@@ -91,16 +91,16 @@ const projectsData = [
     statusClass: "status-platform",
     statusBadge: "Platform Engineering",
     icon: "fa-solid fa-plug",
-    desc: "Modified existing platform nodes, built new nodes from scratch, and implemented API/webhook integrations connecting messaging channels, workspace suites, CRM tools, and internal business workflows.",
-    techStack: ["Custom Nodes", "REST APIs", "Webhooks", "OAuth 2.0", "Google Workspace / M365", "HubSpot"],
+    desc: "Built, restructured, and refined 30+ custom workflow and integration nodes inside the platform runtime, and implemented API/webhook integrations alongside internal pipelines supporting ~30 companies.",
+    techStack: ["30+ Custom Nodes", "REST APIs", "Webhooks", "OAuth 2.0", "Google Workspace / M365", "HubSpot"],
     links: {},
     details: {
-      overview: "Core platform engineering and enterprise integration work at AI MicroMind alongside internal workflow automation dating back to 2021.",
-      problem: "Workflow automation platforms require ongoing customization, new node actions, and reliable third-party API connectivity to support real business operations.",
+      overview: "Core platform engineering and enterprise integration work at AI MicroMind (anonymized) alongside internal workflow automation dating back to 2021.",
+      problem: "Workflow automation platforms require ongoing customization, well-structured node hierarchies, new node actions, and reliable third-party API connectivity to support real business operations without repetitive manual overhead.",
       solution: [
-        "Custom Platform Nodes: Enhanced existing node actions and built new nodes from scratch inside the platform runtime, addressing edge-case bugs.",
+        "30+ Custom Platform Nodes: Built new nodes from scratch, enhanced existing node actions, and iteratively restructured node tiers (~10 nodes per iteration) inside the platform runtime while resolving edge-case bugs.",
         "Enterprise & Workspace Integrations: Worked on integrations spanning Google Workspace, Microsoft 365, HubSpot CRM, WhatsApp integration initiatives, and relational databases.",
-        "Event-Driven Internal Automations (Since 2021): Built Zapier, Make, n8n, Teamwork, and Teamwork Desk automations utilizing webhooks, comment triggers, and dynamic variable mapping (task IDs, owners, names)."
+        "Event-Driven Internal Automations (Since 2021): Built internal Zapier, Make, n8n, Teamwork, and Teamwork Desk automations supporting workflows across ~30 companies using webhooks, comment triggers, and dynamic variable mapping (task IDs, owners, names) to reduce repetitive manual work."
       ],
       challenges: "Distinguishing documentation gaps in external APIs, handling OAuth2 authentication flows, and debugging webhook payload mismatches across third-party systems.",
       testing: "Verified node actions, webhook triggers, authentication handshakes, and payload mappings across staging test runs.",
