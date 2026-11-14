@@ -142,25 +142,24 @@ function generateResumePDF(outputPath) {
     doc.fillColor(primary).font('Helvetica-Bold')
       .text(profile.phoneDisplay, { link: profile.phoneHref, underline: true, continued: true });
     doc.fillColor(bodyText).font('Helvetica')
-      .text('  •  Email: ', { continued: true });
+      .text('  •  Email: ', { link: null, underline: false, continued: true });
     doc.fillColor(primary).font('Helvetica-Bold')
       .text(profile.email, { link: profile.emailHref, underline: true });
 
-    doc.moveDown(0.16);
+    doc.moveDown(0.18);
 
-    // Contact Line 2 (sized compactly so all three links sit cleanly on one unbroken line)
-    doc.fillColor(bodyText).font('Helvetica').fontSize(8.15)
-      .text('LinkedIn: ', margin, doc.y, { continued: true });
+    // Contact Line 2 (clean clickable hyperlink labels without raw URL clutter)
+    doc.fontSize(8.8);
     doc.fillColor(primary).font('Helvetica-Bold')
-      .text(profile.linkedinDisplay, { link: profile.linkedinHref, underline: true, continued: true });
-    doc.fillColor(bodyText).font('Helvetica')
-      .text('  •  GitHub: ', { continued: true });
+      .text('LinkedIn', margin, doc.y, { link: profile.linkedinHref, underline: true, continued: true });
+    doc.fillColor(muted).font('Helvetica')
+      .text('   •   ', { link: null, underline: false, continued: true });
     doc.fillColor(primary).font('Helvetica-Bold')
-      .text(profile.githubDisplay, { link: profile.githubHref, underline: true, continued: true });
-    doc.fillColor(bodyText).font('Helvetica')
-      .text('  •  Portfolio: ', { continued: true });
+      .text('GitHub', { link: profile.githubHref, underline: true, continued: true });
+    doc.fillColor(muted).font('Helvetica')
+      .text('   •   ', { link: null, underline: false, continued: true });
     doc.fillColor(primary).font('Helvetica-Bold')
-      .text(profile.portfolioDisplay, { link: profile.portfolioHref, underline: true });
+      .text('Portfolio', { link: profile.portfolioHref, underline: true });
 
     doc.y += 7;
     doc.strokeColor(primary).lineWidth(1.1).moveTo(margin, doc.y).lineTo(pageWidth - margin, doc.y).stroke();

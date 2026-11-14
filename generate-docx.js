@@ -70,12 +70,11 @@ async function createResumeDocx(outputPath) {
         }
       },
       children: [
-        new TextRun({ text: 'LinkedIn: ', size: 18 }),
-        buildLinkRun(profile.linkedinDisplay, profile.linkedinHref, primaryColor, 18),
-        new TextRun({ text: '   •   GitHub: ', size: 18 }),
-        buildLinkRun(profile.githubDisplay, profile.githubHref, primaryColor, 18),
-        new TextRun({ text: '   •   Portfolio: ', size: 18 }),
-        buildLinkRun(profile.portfolioDisplay, profile.portfolioHref, primaryColor, 18)
+        buildLinkRun('LinkedIn', profile.linkedinHref, primaryColor, 18.5),
+        new TextRun({ text: '   •   ', size: 18.5, color: mutedColor }),
+        buildLinkRun('GitHub', profile.githubHref, primaryColor, 18.5),
+        new TextRun({ text: '   •   ', size: 18.5, color: mutedColor }),
+        buildLinkRun('Portfolio', profile.portfolioHref, primaryColor, 18.5)
       ]
     }),
 

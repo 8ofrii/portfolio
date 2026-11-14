@@ -17,7 +17,9 @@ async function inspectPDF(fileName) {
     'PostgreSQL',
     'Claude Code',
     'Antigravity',
-    'portfolio-mrt6.onrender.com'
+    'LinkedIn',
+    'GitHub',
+    'Portfolio'
   ];
 
   console.log('\nKeyword Extraction Check:');

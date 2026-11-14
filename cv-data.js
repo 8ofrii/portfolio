@@ -35,7 +35,7 @@ const skillSets = {
   },
   productUiUx: {
     label: 'UI/UX & Product Ownership',
-    text: 'Requirements Discovery, End-to-End Solution Architecture, Workflow UX Design, Admin & Verification Interfaces, Stakeholder Translation'
+    text: 'Requirements Discovery, End-to-End Solution Architecture, Technical Documentation, Workflow UX Design, Admin & Verification Interfaces, Stakeholder Translation'
   },
   apisDatabases: {
     label: 'APIs & Databases',

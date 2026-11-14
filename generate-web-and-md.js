@@ -20,9 +20,7 @@ function generateMasterMarkdown() {
   lines.push(`- **Location:** ${profile.location}`);
   lines.push(`- **Phone / WhatsApp:** [${profile.phoneDisplay}](${profile.phoneHref})`);
   lines.push(`- **Email:** [${profile.email}](${profile.emailHref})`);
-  lines.push(`- **LinkedIn:** [${profile.linkedinDisplay}](${profile.linkedinHref})`);
-  lines.push(`- **GitHub:** [${profile.githubDisplay}](${profile.githubHref})`);
-  lines.push(`- **Portfolio:** [${profile.portfolioDisplay}](${profile.portfolioHref})`);
+  lines.push(`- **Links:** [LinkedIn](${profile.linkedinHref}) • [GitHub](${profile.githubHref}) • [Portfolio](${profile.portfolioHref})`);
   lines.push('');
   lines.push('---');
   lines.push('');
@@ -102,9 +100,11 @@ function renderCvBodyHtml() {
         <span>&bull; Email: <a href="${escapeHtml(profile.emailHref)}">${escapeHtml(profile.email)}</a></span>
       </div>
       <div class="contact-links">
-        <span>LinkedIn: <a href="${escapeHtml(profile.linkedinHref)}" target="_blank" rel="noopener">${escapeHtml(profile.linkedinDisplay)}</a></span>
-        <span>GitHub: <a href="${escapeHtml(profile.githubHref)}" target="_blank" rel="noopener">${escapeHtml(profile.githubDisplay)}</a></span>
-        <span>Portfolio: <a href="${escapeHtml(profile.portfolioHref)}" target="_blank" rel="noopener">${escapeHtml(profile.portfolioDisplay)}</a></span>
+        <a href="${escapeHtml(profile.linkedinHref)}" target="_blank" rel="noopener">LinkedIn</a>
+        <span aria-hidden="true">&bull;</span>
+        <a href="${escapeHtml(profile.githubHref)}" target="_blank" rel="noopener">GitHub</a>
+        <span aria-hidden="true">&bull;</span>
+        <a href="${escapeHtml(profile.portfolioHref)}" target="_blank" rel="noopener">Portfolio</a>
       </div>
     </div>
 
@@ -259,9 +259,9 @@ function generateResumeHtml() {
     .header h1 { font-family: 'Outfit', sans-serif; font-size: 25px; font-weight: 800; color: #0f2942; letter-spacing: -0.4px; margin-bottom: 4px; }
     .header .title { font-size: 14px; font-weight: 700; color: #0284c7; margin-bottom: 10px; }
     .header .contact-info { font-size: 12.8px; color: #47627d; display: flex; flex-wrap: wrap; gap: 14px; font-weight: 500; margin-bottom: 6px; }
-    .header .contact-links { font-size: 12.8px; display: flex; flex-wrap: wrap; gap: 16px; }
-    .header a, .project-title a { color: #0284c7; text-decoration: none; font-weight: 600; }
-    .header a:hover, .project-title a:hover { text-decoration: underline; }
+    .header .contact-links { font-size: 13px; color: #64748b; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    .header a, .project-title a { color: #0284c7; text-decoration: underline; text-underline-offset: 3px; font-weight: 700; }
+    .header a:hover, .project-title a:hover { color: #0369a1; }
     h2 {
       font-family: 'Outfit', sans-serif;
       font-size: 13.5px;

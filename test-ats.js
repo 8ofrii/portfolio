@@ -41,9 +41,9 @@ async function testATSFile(fileName, extraKeywords = []) {
     { label: 'Location', test: 'Cairo / Benha, Egypt' },
     { label: 'Phone', test: '+20 102 419 0741' },
     { label: 'Email', test: 'mahmoudzanaty454@gmail.com' },
-    { label: 'LinkedIn', test: 'linkedin.com/in/mahmoud-abd-el-gaffar-4aa378219' },
-    { label: 'GitHub', test: 'github.com/8ofrii' },
-    { label: 'Portfolio', test: 'portfolio-mrt6.onrender.com' }
+    { label: 'LinkedIn', test: 'LinkedIn' },
+    { label: 'GitHub', test: 'GitHub' },
+    { label: 'Portfolio', test: 'Portfolio' }
   ];
 
   let contactFound = 0;

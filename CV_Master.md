@@ -4,9 +4,7 @@
 - **Location:** Cairo / Benha, Egypt
 - **Phone / WhatsApp:** [+20 102 419 0741](tel:+201024190741)
 - **Email:** [mahmoudzanaty454@gmail.com](mailto:mahmoudzanaty454@gmail.com)
-- **LinkedIn:** [linkedin.com/in/mahmoud-abd-el-gaffar-4aa378219](https://www.linkedin.com/in/mahmoud-abd-el-gaffar-4aa378219/)
-- **GitHub:** [github.com/8ofrii](https://github.com/8ofrii)
-- **Portfolio:** [portfolio-mrt6.onrender.com](https://portfolio-mrt6.onrender.com/)
+- **Links:** [LinkedIn](https://www.linkedin.com/in/mahmoud-abd-el-gaffar-4aa378219/) • [GitHub](https://github.com/8ofrii) • [Portfolio](https://portfolio-mrt6.onrender.com/)
 
 ---
 
@@ -22,7 +20,7 @@ AI Product Engineer combining hands-on AI solutions, workflow automation, and in
 - **Enterprise Integrations:** REST APIs, Webhooks, OAuth 2.0, Google Workspace, Microsoft 365, HubSpot CRM, WhatsApp Integration Initiatives, Enterprise ERP Exposure (SAP, Odoo, Oracle)
 - **APIs & Databases:** PostgreSQL (Direct Hands-on), MySQL (Direct Hands-on), Relational Schema Design, Connection Pooling, Role-Based Access Control (RBAC), Audit Logging, Zod Schema Validation
 - **Web Development:** Web Applications, Operations Dashboards, HTML5, CSS3, Bootstrap 5, Responsive Design, Bilingual RTL/LTR Interfaces, Frontend–Backend Connectivity
-- **UI/UX & Product Ownership:** Requirements Discovery, End-to-End Solution Architecture, Workflow UX Design, Admin & Verification Interfaces, Stakeholder Translation
+- **UI/UX & Product Ownership:** Requirements Discovery, End-to-End Solution Architecture, Technical Documentation, Workflow UX Design, Admin & Verification Interfaces, Stakeholder Translation
 - **Development, QA & Cloud:** Claude Code, Google Antigravity, Git / GitHub, Automated Verification (Vitest, Endpoint Testing), Render, Docker, AWS, DigitalOcean, Linux VPS
 - **Programming Foundations:** JavaScript (Practical Foundation); TypeScript & Python (Working Knowledge / AI-Assisted Implementation)
 
