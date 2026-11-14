@@ -26,12 +26,16 @@ async function inspectPDF(fileName) {
     console.log(`  - ${kw}: ${match ? 'FOUND' : 'MISSING'}`);
     if (!match) process.exitCode = 1;
   });
+
+  if (data.text.includes('Mahmoud Zanaty')) {
+    console.log('  - Legacy alias check: UNEXPECTED "Mahmoud Zanaty" FOUND');
+    process.exitCode = 1;
+  }
 }
 
 async function main() {
   await inspectPDF('Mahmoud_Abd_El-Ghaffar_Resume.pdf');
   await inspectPDF('Mahmoud_Abd_El-Ghaffar_CV.pdf');
-  await inspectPDF('Mahmoud_Abd_El-Ghaffar_Automation_Engineer.pdf');
 }
 
 main();

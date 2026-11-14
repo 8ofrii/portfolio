@@ -1,5 +1,5 @@
-# MAHMOUD ABD EL-GHAFFAR (Mahmoud Zanaty)
-**AI Product Engineer  |  AI Solutions, Automation & Web Applications**
+# MAHMOUD ABD EL-GHAFFAR
+**AI Product Engineer  |  AI Solutions, Automation, Integrations & Web Apps**
 
 - **Location:** Cairo / Benha, Egypt
 - **Phone / WhatsApp:** [+20 102 419 0741](tel:+201024190741)
@@ -11,12 +11,7 @@
 ---
 
 ## Professional Summary
-
-### Primary Focus — AI Product Engineer
-AI Product Engineer with workflow automation delivery dating back to 2021 and end-to-end product ownership from stakeholder discovery through verification. Combining a Computer Engineering degree (2025) with startup AI engineering and internal operations automation across ~30 companies, I pair solution architecture, REST/OAuth API research, and relational database design (PostgreSQL, MySQL) with AI-assisted development (Claude Code, Google Antigravity) to ship production-ready software—delivering 30+ custom platform nodes, an A-to-Z Flowise workflow monetization engine, conversational BI database agents, operational dashboards, and deterministic RBAC AI applications.
-
-### Tailored Focus — AI Automation & Integration Engineer
-AI Automation & Integration Engineer bringing hands-on workflow automation expertise since 2021 and a Computer Engineering degree (2025), turning repetitive operational bottlenecks into resilient AI solutions, automated pipelines, and web applications. Proven track record architecting 30+ custom workflow and integration nodes, executing an internal Flowise Chatflow and Agent Flow monetization engine A-to-Z, automating processes across ~30 companies (n8n, Make, Zapier, Teamwork), and connecting relational databases (PostgreSQL, MySQL), webhooks, and OAuth 2.0/REST APIs across Google Workspace, Microsoft 365, and HubSpot using AI-assisted workflows (Claude Code, Google Antigravity).
+AI Product Engineer combining hands-on AI solutions, workflow automation, and integration delivery since 2021 with a Computer Engineering degree (2025) and full ownership from discovery through verification. Proven across startup AI platform engineering and multi-company internal operations (~30 companies), turning operational bottlenecks into scalable AI pipelines and tested web applications. Pairing solution architecture, third-party REST/OAuth 2.0/webhook integration, and SQL design (PostgreSQL, MySQL) with AI-assisted engineering (Claude Code, Google Antigravity), I deliver 30+ custom workflow nodes, an A-to-Z Flowise Chatflow/Agent Flow monetization engine, enterprise workspace/CRM connectors, conversational BI database agents, dashboards, and deterministic RBAC AI applications.
 
 ---
 
@@ -24,10 +19,10 @@ AI Automation & Integration Engineer bringing hands-on workflow automation exper
 
 - **AI & LLM Technologies:** LLM API Integrations, Prompt & Context Engineering, Conversational BI, RAG Concepts, Policy-Grounded Q&A (Zero-Hallucination Design), Token & Cost Estimation
 - **AI Agents & Automation:** AI Agents, Workflow Automation (Since 2021), Flowise (Chatflows & Agent Flows APIs), MicroMind Platform, n8n, Make, Zapier, LangChain, LangGraph, Model Context Protocol (MCP)
-- **Web Development:** Web Applications, Operations Dashboards, HTML5, CSS3, Bootstrap 5, Responsive Design, Bilingual RTL/LTR Interfaces, Frontend–Backend Connectivity
-- **UI/UX & Product Ownership:** Requirements Discovery, End-to-End Solution Architecture, Workflow UX Design, Admin & Verification Interfaces, Stakeholder Translation
 - **Enterprise Integrations:** REST APIs, Webhooks, OAuth 2.0, Google Workspace, Microsoft 365, HubSpot CRM, WhatsApp Integration Initiatives, Enterprise ERP Exposure (SAP, Odoo, Oracle)
 - **APIs & Databases:** PostgreSQL (Direct Hands-on), MySQL (Direct Hands-on), Relational Schema Design, Connection Pooling, Role-Based Access Control (RBAC), Audit Logging, Zod Schema Validation
+- **Web Development:** Web Applications, Operations Dashboards, HTML5, CSS3, Bootstrap 5, Responsive Design, Bilingual RTL/LTR Interfaces, Frontend–Backend Connectivity
+- **UI/UX & Product Ownership:** Requirements Discovery, End-to-End Solution Architecture, Workflow UX Design, Admin & Verification Interfaces, Stakeholder Translation
 - **Development, QA & Cloud:** Claude Code, Google Antigravity, Git / GitHub, Automated Verification (Vitest, Endpoint Testing), Render, Docker, AWS, DigitalOcean, Linux VPS
 - **Programming Foundations:** JavaScript (Practical Foundation); TypeScript & Python (Working Knowledge / AI-Assisted Implementation)
 
@@ -40,11 +35,11 @@ AI Automation & Integration Engineer bringing hands-on workflow automation exper
 *Startup AI product and automation engineering role with end-to-end ownership from stakeholder discovery and API research through architecture, AI-assisted delivery, debugging, and verification.*
 
 - **End-to-End Product & Solution Ownership:** Owned platform features and standalone deliverables from stakeholder requirements and API contract analysis through system architecture, AI-assisted implementation (Claude Code, Google Antigravity), code review, root-cause debugging, and functional QA.
+- **30+ Custom Platform & Integration Nodes:** Built, restructured, and refined 30+ custom workflow and integration nodes from scratch and across the platform runtime—organizing node tiers iteratively (~10 nodes per cycle), extending native actions, isolating integration edge cases, and supporting cross-team debugging.
 - **Flowise Workflow & Monetization Engine (Internal):** Solely architected and executed an internal Flowise API orchestration system converting natural-language descriptions into programmatic Chatflows and Agent Flows—implementing LLM routing, dual-key monetization switching (user vs. platform key), schema validation, and dynamic Chatflow ID provisioning.
 - **Conversational BI Data Agent & Report Bot:** Engineered and iterated conversational BI tools—a natural-language Report Bot and database-connected Data Agent—translating user questions into structured relational database queries and verified operational reports.
-- **Web Applications & Operational Dashboards:** Built responsive web interfaces and internal operations dashboards from scratch (HTML5, CSS3, Bootstrap 5, JavaScript), connecting interactive UIs to backend REST endpoints and relational databases deployed on Render.
-- **30+ Custom Platform & Integration Nodes:** Built, restructured, and refined 30+ custom workflow and integration nodes from scratch and across the platform runtime—organizing node tiers iteratively (~10 nodes per cycle), extending native actions, isolating integration edge cases, and supporting cross-team debugging.
 - **Enterprise & SaaS API Integrations:** Mapped external API specifications, OAuth 2.0 flows, and webhook payloads to build and integrate connectors spanning Google Workspace, Microsoft 365, HubSpot CRM, external REST services, relational databases, and WhatsApp integration initiatives.
+- **Web Applications & Operational Dashboards:** Built responsive web interfaces and internal operations dashboards from scratch (HTML5, CSS3, Bootstrap 5, JavaScript), connecting interactive UIs to backend REST endpoints and relational databases deployed on Render.
 
 ### **Operatives** — *Workflow Automation & Operations Specialist*
 **Feb 2020 – Sep 2023**
@@ -68,13 +63,13 @@ AI Automation & Integration Engineer bringing hands-on workflow automation exper
 - **End-to-End Orchestration:** Independently researched Flowise API schemas and built frontend/backend integration logic transforming natural-language business descriptions into structured Chatflows and Agent Flows, provisioning Chatflow IDs with user-selected LLMs and dual-mode API keys (personal vs. platform-managed monetization keys).
 - **Verification & Status:** Debugged payload validation schemas across Chatflow and Agent Flow endpoints and completed full endpoint testing; retained strictly as an internal development system (never publicly launched).
 
-### **3. AI Data Agent & Conversational BI Reporting** *(Internal • Anonymized)*
-- **Stack:** AI Agents • Conversational BI • PostgreSQL / MySQL • Structured Report Formatting
-- **Database Intelligence:** Built and refined conversational AI interfaces (Data Agent and Report Bot) translating non-technical natural-language questions into structured relational database queries and readable operational reports verified through functional test scenarios.
-
-### **4. Enterprise Integrations & Custom Platform Nodes** *(Platform Engineering • Anonymized)*
+### **3. Enterprise Integrations & Custom Platform Nodes** *(Platform Engineering • Anonymized)*
 - **Stack:** Custom Nodes • REST APIs • Webhooks • OAuth 2.0 • Google Workspace • Microsoft 365 • HubSpot • n8n / Make / Zapier
 - **Connectors & Runtime Extensions:** Extended automation platform capabilities by building and iteratively restructuring 30+ custom workflow and integration nodes (~10 nodes per iteration), upgrading existing actions, and connecting external APIs, OAuth 2.0 services, webhooks, CRM/workspace suites, and internal Teamwork/n8n/Make/Zapier pipelines supporting ~30 companies dating back to 2021.
+
+### **4. AI Data Agent & Conversational BI Reporting** *(Internal • Anonymized)*
+- **Stack:** AI Agents • Conversational BI • PostgreSQL / MySQL • Structured Report Formatting
+- **Database Intelligence:** Built and refined conversational AI interfaces (Data Agent and Report Bot) translating non-technical natural-language questions into structured relational database queries and readable operational reports verified through functional test scenarios.
 
 ### **5. Web Applications & Operational Dashboards** *(Web & UI • Render Deployed)*
 - **Stack:** HTML5 • CSS3 • Bootstrap 5 • JavaScript • REST APIs • PostgreSQL / MySQL • Render

@@ -11,13 +11,11 @@ function escapeHtml(str) {
 }
 
 function generateMasterMarkdown() {
-  const { profile, experienceMicroMind, experienceOperatives, educationAndTraining, variants } = cvData;
-  const prod = variants.product;
-  const auto = variants.automation;
+  const { profile, experienceMicroMind, experienceOperatives, educationAndTraining, cv } = cvData;
 
   const lines = [];
   lines.push(`# ${profile.headerName}`);
-  lines.push(`**${prod.roleTitle}**`);
+  lines.push(`**${cv.roleTitle}**`);
   lines.push('');
   lines.push(`- **Location:** ${profile.location}`);
   lines.push(`- **Phone / WhatsApp:** [${profile.phoneDisplay}](${profile.phoneHref})`);
@@ -29,18 +27,13 @@ function generateMasterMarkdown() {
   lines.push('---');
   lines.push('');
   lines.push('## Professional Summary');
-  lines.push('');
-  lines.push(`### Primary Focus — AI Product Engineer`);
-  lines.push(prod.summary);
-  lines.push('');
-  lines.push(`### Tailored Focus — AI Automation & Integration Engineer`);
-  lines.push(auto.summary);
+  lines.push(cv.summary);
   lines.push('');
   lines.push('---');
   lines.push('');
   lines.push('## Core Technical Competencies');
   lines.push('');
-  prod.skillsOrder.forEach((s) => {
+  cv.skillsOrder.forEach((s) => {
     lines.push(`- **${s.label}:** ${s.text}`);
   });
   lines.push('');
@@ -52,7 +45,7 @@ function generateMasterMarkdown() {
   lines.push(`**${experienceMicroMind.period}**`);
   lines.push(`*${experienceMicroMind.subtitle}*`);
   lines.push('');
-  prod.microMindBulletOrder.forEach((b) => {
+  cv.microMindBulletOrder.forEach((b) => {
     lines.push(`- **${b.label}:** ${b.text}`);
   });
   lines.push('');
@@ -68,7 +61,7 @@ function generateMasterMarkdown() {
   lines.push('');
   lines.push('## Selected Key Projects');
   lines.push('');
-  prod.projectOrder.forEach((proj, idx) => {
+  cv.projectOrder.forEach((proj, idx) => {
     lines.push(`### **${idx + 1}. ${proj.title}** *(${proj.status})*`);
     if (proj.links.length > 0) {
       const mdLinks = proj.links.map((l) => `[${l.label}](${l.url})`).join(' • ');
@@ -96,14 +89,13 @@ function generateMasterMarkdown() {
   console.log('Generated Markdown: CV_Master.md');
 }
 
-function renderVariantHtml(variantKey) {
-  const variant = cvData.variants[variantKey];
-  const { profile, experienceMicroMind, experienceOperatives, educationAndTraining } = cvData;
+function renderCvBodyHtml() {
+  const { profile, experienceMicroMind, experienceOperatives, educationAndTraining, cv } = cvData;
 
   return `
     <div class="header">
       <h1>${escapeHtml(profile.headerName)}</h1>
-      <div class="title">${escapeHtml(variant.roleTitle)}</div>
+      <div class="title">${escapeHtml(cv.roleTitle)}</div>
       <div class="contact-info">
         <span>${escapeHtml(profile.location)}</span>
         <span>&bull; Phone: <a href="${escapeHtml(profile.phoneHref)}">${escapeHtml(profile.phoneDisplay)}</a></span>
@@ -117,11 +109,11 @@ function renderVariantHtml(variantKey) {
     </div>
 
     <h2>Professional Summary</h2>
-    <p>${escapeHtml(variant.summary)}</p>
+    <p>${escapeHtml(cv.summary)}</p>
 
     <h2>Core Technical Competencies</h2>
     <div class="skills-list">
-      ${variant.skillsOrder.map((s) => `<div class="skill-row">&bull; <strong>${escapeHtml(s.label)}:</strong> ${escapeHtml(s.text)}</div>`).join('\n      ')}
+      ${cv.skillsOrder.map((s) => `<div class="skill-row">&bull; <strong>${escapeHtml(s.label)}:</strong> ${escapeHtml(s.text)}</div>`).join('\n      ')}
     </div>
 
     <h2>Professional Experience</h2>
@@ -135,7 +127,7 @@ function renderVariantHtml(variantKey) {
       </div>
       <div class="exp-sub">${escapeHtml(experienceMicroMind.subtitle)}</div>
       <ul>
-        ${variant.microMindBulletOrder.map((b) => `<li><strong>${escapeHtml(b.label)}:</strong> ${escapeHtml(b.text)}</li>`).join('\n        ')}
+        ${cv.microMindBulletOrder.map((b) => `<li><strong>${escapeHtml(b.label)}:</strong> ${escapeHtml(b.text)}</li>`).join('\n        ')}
       </ul>
     </div>
 
@@ -153,7 +145,7 @@ function renderVariantHtml(variantKey) {
     </div>
 
     <h2>Selected Key Projects</h2>
-    ${variant.projectOrder.map((proj, idx) => `
+    ${cv.projectOrder.map((proj, idx) => `
     <div class="project-card">
       <div class="project-title">
         <span>${idx + 1}. ${escapeHtml(proj.title)}</span>
@@ -226,30 +218,6 @@ function generateResumeHtml() {
       font-size: 15px;
       flex-wrap: wrap;
     }
-    .variant-tabs {
-      max-width: 880px;
-      margin: 0 auto 16px;
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-    .variant-tab {
-      padding: 8px 16px;
-      border-radius: 999px;
-      border: 1px solid rgba(15, 41, 66, 0.12);
-      background: rgba(255, 255, 255, 0.72);
-      color: #47627d;
-      font-size: 13px;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-    .variant-tab.active {
-      background: linear-gradient(135deg, #0284c7 0%, #0ea5e9 55%, #0d9488 100%);
-      color: #ffffff;
-      border-color: transparent;
-      box-shadow: 0 6px 16px -4px rgba(2, 132, 199, 0.35);
-    }
     .bar-actions { display: flex; gap: 8px; flex-wrap: wrap; }
     .btn {
       display: inline-flex;
@@ -287,8 +255,6 @@ function generateResumeHtml() {
       border-radius: 20px;
       border: 1px solid rgba(255, 255, 255, 0.92);
     }
-    .cv-variant { display: none; }
-    .cv-variant.active { display: block; }
     .header { border-bottom: 2px solid #0284c7; padding-bottom: 16px; margin-bottom: 20px; }
     .header h1 { font-family: 'Outfit', sans-serif; font-size: 25px; font-weight: 800; color: #0f2942; letter-spacing: -0.4px; margin-bottom: 4px; }
     .header .title { font-size: 14px; font-weight: 700; color: #0284c7; margin-bottom: 10px; }
@@ -331,7 +297,7 @@ function generateResumeHtml() {
     @media (max-width: 640px) { .page-container { padding: 24px 18px; } }
     @media print {
       body { background: #fff; padding: 0; }
-      .print-bar, .variant-tabs { display: none; }
+      .print-bar { display: none; }
       .page-container { box-shadow: none; border: none; padding: 0; max-width: 100%; border-radius: 0; }
       h2 { page-break-after: avoid; }
       .exp-item, .project-card, .edu-item { page-break-inside: avoid; }
@@ -342,23 +308,16 @@ function generateResumeHtml() {
   <div class="print-bar">
     <div class="bar-title">
       <a id="portfolio-back-link" href="index.html" class="btn btn-secondary" style="padding: 6px 11px;">&larr; Portfolio</a>
-      <strong>Mahmoud Abd El-Ghaffar &mdash; Tailored CV Suite</strong>
+      <strong>Mahmoud Abd El-Ghaffar &mdash; Resume / CV</strong>
     </div>
     <div class="bar-actions">
       <a id="dl-pdf" href="Mahmoud_Abd_El-Ghaffar_Resume.pdf" download class="btn btn-primary">Download PDF</a>
-      <a id="dl-docx" href="Mahmoud_Abd_El-Ghaffar_AI_Product_Engineer.docx" download class="btn btn-secondary">Download DOCX</a>
       <button class="btn btn-secondary" onclick="window.print()">Print</button>
     </div>
   </div>
 
-  <div class="variant-tabs" role="tablist">
-    <button class="variant-tab active" onclick="switchVariant('product', this)">AI Product Engineer (Primary)</button>
-    <button class="variant-tab" onclick="switchVariant('automation', this)">AI Automation &amp; Integration Engineer</button>
-  </div>
-
   <div class="page-container">
-    <div id="cv-product" class="cv-variant active">${renderVariantHtml('product')}</div>
-    <div id="cv-automation" class="cv-variant">${renderVariantHtml('automation')}</div>
+    ${renderCvBodyHtml()}
   </div>
 
   <script>
@@ -372,22 +331,6 @@ function generateResumeHtml() {
         backLink.setAttribute('href', '/');
       }
     })();
-
-    function switchVariant(key, btn) {
-      document.querySelectorAll('.cv-variant').forEach(el => el.classList.remove('active'));
-      document.querySelectorAll('.variant-tab').forEach(el => el.classList.remove('active'));
-      document.getElementById('cv-' + key).classList.add('active');
-      btn.classList.add('active');
-      var dlPdf = document.getElementById('dl-pdf');
-      var dlDocx = document.getElementById('dl-docx');
-      if (key === 'automation') {
-        dlPdf.href = 'Mahmoud_Abd_El-Ghaffar_Automation_Engineer.pdf';
-        dlDocx.href = 'Mahmoud_Abd_El-Ghaffar_Automation_Engineer.docx';
-      } else {
-        dlPdf.href = 'Mahmoud_Abd_El-Ghaffar_Resume.pdf';
-        dlDocx.href = 'Mahmoud_Abd_El-Ghaffar_AI_Product_Engineer.docx';
-      }
-    }
   </script>
 </body>
 </html>

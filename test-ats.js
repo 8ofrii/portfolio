@@ -57,7 +57,7 @@ async function testATSFile(fileName, extraKeywords = []) {
   });
 
   const baseKeywords = [
-    'AI Solutions', 'Workflow Automation', 'Web Applications',
+    'AI Solutions', 'Workflow Automation', 'Web Applications', 'Enterprise Integrations',
     'Smart Task Assistant', 'Flowise', 'MicroMind', 'TypeScript', 'PostgreSQL',
     'REST APIs', 'Webhooks', 'OAuth 2.0', 'Claude Code', 'Antigravity', 'Docker',
     'Render', 'n8n', 'Zapier', 'Make', 'LangChain', 'LangGraph', 'RBAC',
@@ -90,7 +90,7 @@ async function testATSFile(fileName, extraKeywords = []) {
 
 async function main() {
   await testATSFile('Mahmoud_Abd_El-Ghaffar_Resume.pdf', ['AI Product Engineer']);
-  await testATSFile('Mahmoud_Abd_El-Ghaffar_Automation_Engineer.pdf', ['AI Automation & Integration Engineer']);
+  await testATSFile('Mahmoud_Abd_El-Ghaffar_CV.pdf', ['AI Product Engineer']);
 }
 
 main();

@@ -2,8 +2,7 @@
 
 const profile = {
   fullName: 'MAHMOUD ABD EL-GHAFFAR',
-  alternateName: 'Mahmoud Zanaty',
-  headerName: 'MAHMOUD ABD EL-GHAFFAR (Mahmoud Zanaty)',
+  headerName: 'MAHMOUD ABD EL-GHAFFAR',
   location: 'Cairo / Benha, Egypt',
   phoneDisplay: '+20 102 419 0741',
   phoneHref: 'tel:+201024190741',
@@ -200,67 +199,35 @@ const educationAndTraining = [
   }
 ];
 
-const variants = {
-  product: {
-    roleTitle: 'AI Product Engineer  |  AI Solutions, Automation & Web Applications',
-    subject: 'Professional CV - AI Product Engineer',
-    summary: 'AI Product Engineer with workflow automation delivery dating back to 2021 and end-to-end product ownership from stakeholder discovery through verification. Combining a Computer Engineering degree (2025) with startup AI engineering and internal operations automation across ~30 companies, I pair solution architecture, REST/OAuth API research, and relational database design (PostgreSQL, MySQL) with AI-assisted development (Claude Code, Google Antigravity) to ship production-ready software—delivering 30+ custom platform nodes, an A-to-Z Flowise workflow monetization engine, conversational BI database agents, operational dashboards, and deterministic RBAC AI applications.',
-    skillsOrder: [
-      skillSets.aiLlm,
-      skillSets.agentsAutomation,
-      skillSets.webDev,
-      skillSets.productUiUx,
-      skillSets.integrations,
-      skillSets.apisDatabases,
-      skillSets.devCloud,
-      skillSets.programming
-    ],
-    microMindBulletOrder: [
-      experienceMicroMind.bullets.ownership,
-      experienceMicroMind.bullets.monetization,
-      experienceMicroMind.bullets.dataAgent,
-      experienceMicroMind.bullets.webApps,
-      experienceMicroMind.bullets.nodes,
-      experienceMicroMind.bullets.integrations
-    ],
-    projectOrder: [
-      projects.smartTaskAssistant,
-      projects.workflowMonetization,
-      projects.dataAgentReporting,
-      projects.enterpriseIntegrations,
-      projects.webDashboards
-    ]
-  },
-  automation: {
-    roleTitle: 'AI Automation & Integration Engineer  |  Workflow Platforms, APIs & Enterprise Integrations',
-    subject: 'Professional CV - AI Automation & Integration Engineer',
-    summary: 'AI Automation & Integration Engineer bringing hands-on workflow automation expertise since 2021 and a Computer Engineering degree (2025), turning repetitive operational bottlenecks into resilient AI solutions, automated pipelines, and web applications. Proven track record architecting 30+ custom workflow and integration nodes, executing an internal Flowise Chatflow and Agent Flow monetization engine A-to-Z, automating processes across ~30 companies (n8n, Make, Zapier, Teamwork), and connecting relational databases (PostgreSQL, MySQL), webhooks, and OAuth 2.0/REST APIs across Google Workspace, Microsoft 365, and HubSpot using AI-assisted workflows (Claude Code, Google Antigravity).',
-    skillsOrder: [
-      skillSets.agentsAutomation,
-      skillSets.integrations,
-      skillSets.apisDatabases,
-      skillSets.aiLlm,
-      skillSets.devCloud,
-      skillSets.webDev,
-      skillSets.productUiUx,
-      skillSets.programming
-    ],
-    microMindBulletOrder: [
-      experienceMicroMind.bullets.nodes,
-      experienceMicroMind.bullets.integrations,
-      experienceMicroMind.bullets.monetization,
-      experienceMicroMind.bullets.dataAgent,
-      experienceMicroMind.bullets.ownership,
-      experienceMicroMind.bullets.webApps
-    ],
-    projectOrder: [
-      projects.enterpriseIntegrations,
-      projects.workflowMonetization,
-      projects.dataAgentReporting,
-      projects.smartTaskAssistant,
-      projects.webDashboards
-    ]
-  }
+const cv = {
+  roleTitle: 'AI Product Engineer  |  AI Solutions, Automation, Integrations & Web Apps',
+  subject: 'Professional CV - AI Product & Automation Engineer',
+  summary: 'AI Product Engineer combining hands-on AI solutions, workflow automation, and integration delivery since 2021 with a Computer Engineering degree (2025) and full ownership from discovery through verification. Proven across startup AI platform engineering and multi-company internal operations (~30 companies), turning operational bottlenecks into scalable AI pipelines and tested web applications. Pairing solution architecture, third-party REST/OAuth 2.0/webhook integration, and SQL design (PostgreSQL, MySQL) with AI-assisted engineering (Claude Code, Google Antigravity), I deliver 30+ custom workflow nodes, an A-to-Z Flowise Chatflow/Agent Flow monetization engine, enterprise workspace/CRM connectors, conversational BI database agents, dashboards, and deterministic RBAC AI applications.',
+  skillsOrder: [
+    skillSets.aiLlm,
+    skillSets.agentsAutomation,
+    skillSets.integrations,
+    skillSets.apisDatabases,
+    skillSets.webDev,
+    skillSets.productUiUx,
+    skillSets.devCloud,
+    skillSets.programming
+  ],
+  microMindBulletOrder: [
+    experienceMicroMind.bullets.ownership,
+    experienceMicroMind.bullets.nodes,
+    experienceMicroMind.bullets.monetization,
+    experienceMicroMind.bullets.dataAgent,
+    experienceMicroMind.bullets.integrations,
+    experienceMicroMind.bullets.webApps
+  ],
+  projectOrder: [
+    projects.smartTaskAssistant,
+    projects.workflowMonetization,
+    projects.enterpriseIntegrations,
+    projects.dataAgentReporting,
+    projects.webDashboards
+  ]
 };
 
 module.exports = {
@@ -270,5 +237,5 @@ module.exports = {
   experienceOperatives,
   projects,
   educationAndTraining,
-  variants
+  cv
 };

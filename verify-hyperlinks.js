@@ -40,4 +40,3 @@ function verifyLinks(fileName) {
 
 verifyLinks('Mahmoud_Abd_El-Ghaffar_Resume.pdf');
 verifyLinks('Mahmoud_Abd_El-Ghaffar_CV.pdf');
-verifyLinks('Mahmoud_Abd_El-Ghaffar_Automation_Engineer.pdf');

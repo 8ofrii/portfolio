@@ -14,9 +14,8 @@ const fs = require('fs');
 const path = require('path');
 const cvData = require('./cv-data');
 
-async function createResumeDocx(variantKey, outputPath) {
-  const variant = cvData.variants[variantKey];
-  const { profile, experienceMicroMind, experienceOperatives, educationAndTraining } = cvData;
+async function createResumeDocx(outputPath) {
+  const { profile, experienceMicroMind, experienceOperatives, educationAndTraining, cv } = cvData;
 
   const primaryColor = '0284C7';
   const darkColor = '0F2942';
@@ -42,7 +41,7 @@ async function createResumeDocx(variantKey, outputPath) {
       spacing: { before: 0, after: 80 },
       children: [
         new TextRun({
-          text: variant.roleTitle,
+          text: cv.roleTitle,
           bold: true,
           size: 21, // 10.5pt
           color: primaryColor
@@ -87,13 +86,13 @@ async function createResumeDocx(variantKey, outputPath) {
       spacing: { before: 50, after: 110, line: 276 },
       keepLines: true,
       children: [
-        new TextRun({ text: variant.summary, size: 19.5, color: bodyColor })
+        new TextRun({ text: cv.summary, size: 19.5, color: bodyColor })
       ]
     }),
 
     // 3. Core Technical Competencies
     createSectionHeader('CORE TECHNICAL COMPETENCIES', darkColor),
-    ...variant.skillsOrder.map((skill) =>
+    ...cv.skillsOrder.map((skill) =>
       createBulletPoint(skill.label, skill.text, darkColor, bodyColor, 19)
     ),
 
@@ -108,7 +107,7 @@ async function createResumeDocx(variantKey, outputPath) {
       mutedColor
     ),
     createSubHeader(experienceMicroMind.subtitle, mutedColor),
-    ...variant.microMindBulletOrder.map((b) =>
+    ...cv.microMindBulletOrder.map((b) =>
       createBulletPoint(b.label, b.text, darkColor, bodyColor, 19.5)
     ),
 
@@ -127,7 +126,7 @@ async function createResumeDocx(variantKey, outputPath) {
 
     // 5. Selected Key Projects
     createSectionHeader('SELECTED KEY PROJECTS', darkColor),
-    ...variant.projectOrder.flatMap((proj, idx) => [
+    ...cv.projectOrder.flatMap((proj, idx) => [
       createProjectHeader(idx + 1, proj, darkColor, primaryColor, mutedColor),
       new Paragraph({
         spacing: { before: 10, after: 30 },
@@ -322,8 +321,7 @@ function createBulletPoint(label, content, darkColor, bodyColor, size = 19.5) {
 }
 
 async function main() {
-  await createResumeDocx('product', path.join(__dirname, 'Mahmoud_Abd_El-Ghaffar_AI_Product_Engineer.docx'));
-  await createResumeDocx('automation', path.join(__dirname, 'Mahmoud_Abd_El-Ghaffar_Automation_Engineer.docx'));
+  await createResumeDocx(path.join(__dirname, 'Mahmoud_Abd_El-Ghaffar_AI_Product_Engineer.docx'));
 }
 
 main().catch((err) => {

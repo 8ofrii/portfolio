@@ -3,9 +3,8 @@ const fs = require('fs');
 const path = require('path');
 const cvData = require('./cv-data');
 
-function generateResumePDF(variantKey, outputPath) {
-  const variant = cvData.variants[variantKey];
-  const { profile, experienceMicroMind, experienceOperatives, educationAndTraining } = cvData;
+function generateResumePDF(outputPath) {
+  const { profile, experienceMicroMind, experienceOperatives, educationAndTraining, cv } = cvData;
 
   return new Promise((resolve, reject) => {
     const pageWidth = 595.28;
@@ -20,10 +19,10 @@ function generateResumePDF(variantKey, outputPath) {
       compress: false,
       bufferPages: true,
       info: {
-        Title: `Mahmoud Abd El-Ghaffar - ${variant.roleTitle}`,
+        Title: `Mahmoud Abd El-Ghaffar - ${cv.roleTitle}`,
         Author: profile.headerName,
-        Subject: variant.subject,
-        Keywords: 'AI Product Engineer, AI Solutions, Workflow Automation, Web Applications, Smart Task Assistant, Flowise, MicroMind, TypeScript, PostgreSQL, REST APIs, Webhooks, OAuth 2.0, Claude Code, Antigravity, Docker, Render, n8n, Zapier, Make, LangChain, LangGraph, RBAC'
+        Subject: cv.subject,
+        Keywords: 'AI Product Engineer, AI Solutions, Workflow Automation, Enterprise Integrations, Web Applications, Smart Task Assistant, Flowise, MicroMind, TypeScript, PostgreSQL, REST APIs, Webhooks, OAuth 2.0, Claude Code, Antigravity, Docker, Render, n8n, Zapier, Make, LangChain, LangGraph, RBAC'
       }
     });
 
@@ -133,8 +132,8 @@ function generateResumePDF(variantKey, outputPath) {
 
     doc.fillColor(primary)
       .font('Helvetica-Bold')
-      .fontSize(10.0)
-      .text(variant.roleTitle, margin, doc.y, { width: contentWidth });
+      .fontSize(9.8)
+      .text(cv.roleTitle, margin, doc.y, { width: contentWidth });
     doc.moveDown(0.28);
 
     // Contact Line 1
@@ -172,7 +171,7 @@ function generateResumePDF(variantKey, outputPath) {
     doc.fillColor(bodyText)
       .font('Helvetica')
       .fontSize(9.1)
-      .text(variant.summary, margin, doc.y, {
+      .text(cv.summary, margin, doc.y, {
         width: contentWidth,
         lineGap: 2.1,
         align: 'left'
@@ -181,7 +180,7 @@ function generateResumePDF(variantKey, outputPath) {
 
     // 3. Core Technical Competencies
     addSectionHeader('Core Technical Competencies');
-    variant.skillsOrder.forEach((skill) => {
+    cv.skillsOrder.forEach((skill) => {
       addHangingBullet(skill.label, skill.text, 8.85, 1.8, 2.5);
     });
 
@@ -194,7 +193,7 @@ function generateResumePDF(variantKey, outputPath) {
       experienceMicroMind.period,
       experienceMicroMind.subtitle
     );
-    variant.microMindBulletOrder.forEach((b) => {
+    cv.microMindBulletOrder.forEach((b) => {
       addHangingBullet(b.label, b.text, 9.0, 1.9, 3.2);
     });
 
@@ -211,7 +210,7 @@ function generateResumePDF(variantKey, outputPath) {
 
     // 5. Selected Key Projects
     addSectionHeader('Selected Key Projects');
-    variant.projectOrder.forEach((proj, idx) => {
+    cv.projectOrder.forEach((proj, idx) => {
       // Measure minimum block header + first bullet to avoid mid-title page split
       const firstBullet = proj.bullets[0];
       doc.font('Helvetica').fontSize(8.9);
@@ -292,9 +291,8 @@ function generateResumePDF(variantKey, outputPath) {
 }
 
 async function main() {
-  await generateResumePDF('product', path.join(__dirname, 'Mahmoud_Abd_El-Ghaffar_Resume.pdf'));
-  await generateResumePDF('product', path.join(__dirname, 'Mahmoud_Abd_El-Ghaffar_CV.pdf'));
-  await generateResumePDF('automation', path.join(__dirname, 'Mahmoud_Abd_El-Ghaffar_Automation_Engineer.pdf'));
+  await generateResumePDF(path.join(__dirname, 'Mahmoud_Abd_El-Ghaffar_Resume.pdf'));
+  await generateResumePDF(path.join(__dirname, 'Mahmoud_Abd_El-Ghaffar_CV.pdf'));
 }
 
 main().catch((err) => {
