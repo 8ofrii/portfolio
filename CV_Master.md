@@ -13,10 +13,10 @@
 ## Professional Summary
 
 ### Primary Focus — AI Product Engineer
-Computer Engineering graduate (2025) and AI Product Engineer who turns ambiguous business requirements into complete, tested digital products. Brings end-to-end technical ownership across requirements analysis, solution architecture, API research, relational database design (PostgreSQL, MySQL), UI/dashboard delivery, and AI-assisted development (Claude Code, Google Antigravity)—delivering safe RBAC web applications, Flowise workflow monetization systems, conversational BI data agents, and custom automation nodes.
+AI Product Engineer with workflow automation delivery dating back to 2021 and end-to-end product ownership from stakeholder discovery through verification. Combining a Computer Engineering degree (2025) with startup AI engineering and internal operations automation across ~30 companies, I pair solution architecture, REST/OAuth API research, and relational database design (PostgreSQL, MySQL) with AI-assisted development (Claude Code, Google Antigravity) to ship production-ready software—delivering 30+ custom platform nodes, an A-to-Z Flowise workflow monetization engine, conversational BI database agents, operational dashboards, and deterministic RBAC AI applications.
 
 ### Tailored Focus — AI Automation & Integration Engineer
-Computer Engineering graduate (2025) and AI Automation & Integration Engineer with workflow automation experience dating back to 2021. Specializes in translating operational bottlenecks into reliable AI solutions and automated pipelines—building custom platform nodes from scratch, researching third-party REST APIs and OAuth 2.0/webhook flows, orchestrating Flowise Chatflows and Agent Flows, and connecting relational databases (PostgreSQL, MySQL) and AI agents to enterprise workspace and CRM tools using AI-assisted development workflows (Claude Code, Google Antigravity).
+AI Automation & Integration Engineer bringing hands-on workflow automation expertise since 2021 and a Computer Engineering degree (2025), turning repetitive operational bottlenecks into resilient AI solutions, automated pipelines, and web applications. Proven track record architecting 30+ custom workflow and integration nodes, executing an internal Flowise Chatflow and Agent Flow monetization engine A-to-Z, automating processes across ~30 companies (n8n, Make, Zapier, Teamwork), and connecting relational databases (PostgreSQL, MySQL), webhooks, and OAuth 2.0/REST APIs across Google Workspace, Microsoft 365, and HubSpot using AI-assisted workflows (Claude Code, Google Antigravity).
 
 ---
 
@@ -36,22 +36,22 @@ Computer Engineering graduate (2025) and AI Automation & Integration Engineer wi
 ## Professional Experience
 
 ### **AI MicroMind** — *AI & Automation Engineer*
-**Feb 2024 – Present**
-*Startup engineering environment with independent end-to-end ownership from requirements research through design, verification, and delivery.*
+**Jun 2024 – Present**
+*Startup AI product and automation engineering role with end-to-end ownership from stakeholder discovery and API research through architecture, AI-assisted delivery, debugging, and verification.*
 
-- **End-to-End Solution Ownership:** Independently owned features and standalone deliverables from requirements gathering and API documentation research through architecture design, AI-assisted implementation (Claude Code, Google Antigravity), code review, debugging, and functional testing.
-- **Workflow Creation & Monetization System (Internal):** Solely executed A-to-Z technical implementation of an internal Flowise API integration converting natural-language problem descriptions into programmatic Chatflows and Agent Flows—with LLM selection, dual-key routing (user key vs. platform monetization key), and Chatflow ID provisioning.
-- **Conversational BI Data Agent & Report Bot:** Developed and refined conversational BI tools—including a natural-language Report Bot and a database-connected Data Agent—interpreting user queries, querying connected relational business databases, and formatting structured operational outputs.
-- **Web Applications & Operational Dashboards:** Built responsive web applications and internal dashboards from scratch (HTML5, CSS3, Bootstrap 5, JavaScript), connecting interactive interfaces to backend services and relational databases deployed on Render.
-- **AI Platform Nodes & Core Debugging:** Built, restructured, and refined 30+ custom workflow and integration nodes from scratch and across existing platform runtimes—enhancing node actions, organizing node tiers iteratively (~10 nodes per iteration), investigating integration edge cases, and supporting cross-team debugging.
-- **Enterprise & SaaS API Integrations:** Researched external API contracts, OAuth 2.0 authentication flows, and webhook payloads to work on integrations across Google Workspace, Microsoft 365, HubSpot CRM, external REST services, databases, and WhatsApp integration initiatives.
+- **End-to-End Product & Solution Ownership:** Owned platform features and standalone deliverables from stakeholder requirements and API contract analysis through system architecture, AI-assisted implementation (Claude Code, Google Antigravity), code review, root-cause debugging, and functional QA.
+- **Flowise Workflow & Monetization Engine (Internal):** Solely architected and executed an internal Flowise API orchestration system converting natural-language descriptions into programmatic Chatflows and Agent Flows—implementing LLM routing, dual-key monetization switching (user vs. platform key), schema validation, and dynamic Chatflow ID provisioning.
+- **Conversational BI Data Agent & Report Bot:** Engineered and iterated conversational BI tools—a natural-language Report Bot and database-connected Data Agent—translating user questions into structured relational database queries and verified operational reports.
+- **Web Applications & Operational Dashboards:** Built responsive web interfaces and internal operations dashboards from scratch (HTML5, CSS3, Bootstrap 5, JavaScript), connecting interactive UIs to backend REST endpoints and relational databases deployed on Render.
+- **30+ Custom Platform & Integration Nodes:** Built, restructured, and refined 30+ custom workflow and integration nodes from scratch and across the platform runtime—organizing node tiers iteratively (~10 nodes per cycle), extending native actions, isolating integration edge cases, and supporting cross-team debugging.
+- **Enterprise & SaaS API Integrations:** Mapped external API specifications, OAuth 2.0 flows, and webhook payloads to build and integrate connectors spanning Google Workspace, Microsoft 365, HubSpot CRM, external REST services, relational databases, and WhatsApp integration initiatives.
 
 ### **Operatives** — *Workflow Automation & Operations Specialist*
-**2020 – 2022**
-*Progressive operational and internal workflow automation roles separated across distinct delivery phases.*
+**Feb 2020 – Sep 2023**
+*Progressed from enterprise operations and e-invoicing troubleshooting (Feb 2020 – 2021) into multi-company internal workflow automation (2021 – Sep 2023).*
 
-- **Internal Workflow Automation (2021 – 2022):** Designed and deployed internal business process automations across Zapier, Make, n8n, Teamwork, and Teamwork Desk supporting internal operations across ~30 companies—utilizing event-driven triggers, webhooks, automated task creation, comment-based automation, and dynamic variable mapping (task IDs, names, owners) to significantly reduce repetitive manual work.
-- **Operations & E-Invoicing Support (2020 – 2021):** Supported electronic invoicing operations, investigated cross-system discrepancies, and resolved daily workflow bottlenecks across enterprise business environments with hands-on exposure to SAP, Odoo, and Oracle.
+- **Internal Workflow Automation (2021 – Sep 2023):** Architected and maintained internal business process automations across Zapier, Make, n8n, Teamwork, and Teamwork Desk supporting daily operations for ~30 companies—implementing event-driven triggers, webhooks, automated task provisioning, comment-triggered rules, and dynamic variable mapping (task IDs, names, owners) that significantly reduced repetitive manual work.
+- **Operations & E-Invoicing Support (Feb 2020 – 2021):** Managed electronic invoicing operations, investigated cross-system discrepancies, and resolved daily operational bottlenecks across enterprise business environments with hands-on exposure to SAP, Odoo, and Oracle.
 
 ---
 

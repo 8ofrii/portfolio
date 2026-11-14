@@ -98,6 +98,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 86px;
   background-color: var(--bg-canvas-solid);
   overflow-x: hidden;
   max-width: 100%;

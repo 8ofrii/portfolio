@@ -341,7 +341,7 @@ function generateResumeHtml() {
 <body>
   <div class="print-bar">
     <div class="bar-title">
-      <a href="index.html" class="btn btn-secondary" style="padding: 6px 11px;">&larr; Portfolio</a>
+      <a id="portfolio-back-link" href="index.html" class="btn btn-secondary" style="padding: 6px 11px;">&larr; Portfolio</a>
       <strong>Mahmoud Abd El-Ghaffar &mdash; Tailored CV Suite</strong>
     </div>
     <div class="bar-actions">
@@ -362,6 +362,17 @@ function generateResumeHtml() {
   </div>
 
   <script>
+    (function () {
+      if (window.location.protocol === 'file:') return;
+      if (/\\/resume\\.html$/i.test(window.location.pathname)) {
+        window.history.replaceState(null, '', '/resume' + window.location.search + window.location.hash);
+      }
+      var backLink = document.getElementById('portfolio-back-link');
+      if (backLink) {
+        backLink.setAttribute('href', '/');
+      }
+    })();
+
     function switchVariant(key, btn) {
       document.querySelectorAll('.cv-variant').forEach(el => el.classList.remove('active'));
       document.querySelectorAll('.variant-tab').forEach(el => el.classList.remove('active'));

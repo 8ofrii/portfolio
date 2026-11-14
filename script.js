@@ -136,13 +136,92 @@ const projectsData = [
 ];
 
 let activeCategory = "all";
+const VALID_SECTIONS = ["about", "approach", "projects", "skills", "experience", "contact"];
 
 document.addEventListener("DOMContentLoaded", () => {
   initTheme();
   renderProjects(projectsData);
   initSearch();
   initKeyboardHandlers();
+  initCleanRouting();
 });
+
+function scrollToSection(sectionId, instant = false) {
+  if (!sectionId) {
+    window.scrollTo({ top: 0, behavior: instant ? "auto" : "smooth" });
+    return;
+  }
+  const targetEl = document.getElementById(sectionId);
+  if (targetEl) {
+    targetEl.scrollIntoView({ behavior: instant ? "auto" : "smooth", block: "start" });
+  }
+}
+
+function resolveSectionFromPath() {
+  if (window.__initialSection && VALID_SECTIONS.includes(window.__initialSection)) {
+    return window.__initialSection;
+  }
+  const seg = window.location.pathname.replace(/^\/+|\/+$/g, "").toLowerCase();
+  return VALID_SECTIONS.includes(seg) ? seg : "";
+}
+
+function initCleanRouting() {
+  const isHttp = window.location.protocol !== "file:";
+  const isHosted = isHttp && !/^(localhost|127\.0\.0\.1)$/i.test(window.location.hostname);
+
+  document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+    const rawHref = anchor.getAttribute("href") || "";
+    const targetId = rawHref.slice(1).toLowerCase();
+    if (rawHref === "#") {
+      anchor.dataset.section = "home";
+      if (isHttp) anchor.setAttribute("href", "/");
+    } else if (VALID_SECTIONS.includes(targetId)) {
+      anchor.dataset.section = targetId;
+      if (isHttp) anchor.setAttribute("href", "/" + targetId);
+    }
+  });
+
+  if (isHosted) {
+    document.querySelectorAll('a[href="resume.html"]').forEach((anchor) => {
+      anchor.setAttribute("href", "/resume");
+    });
+  }
+
+  document.addEventListener("click", (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+    const link = e.target.closest("a[data-section]");
+    if (!link) return;
+
+    const section = link.dataset.section;
+    if (section !== "home" && !VALID_SECTIONS.includes(section)) return;
+
+    e.preventDefault();
+    closeMobileMenu();
+
+    if (isHttp) {
+      const nextPath = section === "home" ? "/" : "/" + section;
+      const targetUrl = nextPath + window.location.search;
+      if (window.location.pathname + window.location.search !== targetUrl || window.location.hash) {
+        window.history.pushState({ section }, "", targetUrl);
+      }
+    }
+
+    scrollToSection(section === "home" ? "" : section);
+  });
+
+  if (isHttp) {
+    window.addEventListener("popstate", (e) => {
+      const stateSection = e.state && typeof e.state.section === "string" ? e.state.section : "";
+      const section = VALID_SECTIONS.includes(stateSection) ? stateSection : resolveSectionFromPath();
+      scrollToSection(section);
+    });
+
+    const initialSection = resolveSectionFromPath();
+    if (initialSection) {
+      window.requestAnimationFrame(() => scrollToSection(initialSection));
+    }
+  }
+}
 
 function renderProjects(projects) {
   const container = document.getElementById("projects-grid");

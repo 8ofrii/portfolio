@@ -4,7 +4,41 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mahmoud Abd El-Ghaffar | AI Product Engineer — Solutions, Automation &amp; Web Apps</title>
-  <meta name="description" content="Portfolio of Mahmoud Abd El-Ghaffar — Computer Engineering graduate and AI Product Engineer specializing in AI solutions, workflow automation, enterprise integrations, and web applications.">
+  <meta name="description" content="Portfolio of Mahmoud Abd El-Ghaffar — AI Product Engineer bringing workflow automation since 2021 (~30 companies), 30+ custom platform nodes, Flowise orchestration, enterprise integrations, and tested AI web applications.">
+  <script>
+    (function () {
+      if (window.location.protocol === 'file:') return;
+      var sections = ['about', 'approach', 'projects', 'skills', 'experience', 'contact'];
+      var restored = null;
+      try {
+        restored = sessionStorage.getItem('spa_route');
+        if (restored) sessionStorage.removeItem('spa_route');
+      } catch (e) {}
+
+      var raw = restored || (window.location.pathname + window.location.search + window.location.hash);
+      var url = new URL(raw, window.location.origin);
+      var cleanPath = url.pathname.replace(/\/index\.html$/i, '/').replace(/\/+$/, '') || '/';
+      var hashSection = (url.hash || '').replace(/^#/, '').toLowerCase();
+
+      if (sections.indexOf(hashSection) !== -1) {
+        cleanPath = '/' + hashSection;
+        window.__initialSection = hashSection;
+      } else {
+        var seg = cleanPath.replace(/^\//, '').toLowerCase();
+        if (sections.indexOf(seg) !== -1) {
+          cleanPath = '/' + seg;
+          window.__initialSection = seg;
+        } else if (cleanPath !== '/') {
+          cleanPath = '/';
+        }
+      }
+
+      var targetUrl = cleanPath + url.search;
+      if ((window.location.pathname + window.location.search + window.location.hash) !== targetUrl) {
+        window.history.replaceState({ section: window.__initialSection || '' }, '', targetUrl);
+      }
+    })();
+  </script>
   <link rel="shortcut icon" href="favicon.ico">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   
@@ -99,7 +133,7 @@
       </h1>
 
       <p class="hero-subtitle">
-        Bridging business requirements, AI capabilities, and web platforms into complete, tested digital products. I handle requirements analysis, solution architecture, API research, AI-assisted implementation (using Claude Code &amp; Google Antigravity), code review, and production delivery.
+        AI Product Engineer turning complex business requirements into tested AI applications, workflow platforms, and web dashboards. Combining Computer Engineering fundamentals with workflow automation since 2021 (~30 companies) and startup AI engineering (Claude Code &amp; Google Antigravity)—having built 30+ custom platform nodes, led Flowise workflow monetization A-to-Z, and shipped deterministic RBAC AI web apps.
       </p>
 
       <div class="hero-tags">
@@ -157,7 +191,7 @@
             <span class="metric-tag">Ownership</span>
           </div>
           <div class="metric-label">End-to-End Delivery</div>
-          <div class="metric-sub">Requirements, architecture, platform nodes, debugging &amp; QA.</div>
+          <div class="metric-sub">A-to-Z specs, 30+ custom nodes, APIs, debugging &amp; QA.</div>
         </div>
       </div>
     </div>
@@ -317,18 +351,18 @@
       <div class="section-header">
         <span class="section-subtitle">Background</span>
         <h2 class="section-title">Experience, Education &amp; Training</h2>
-        <p class="section-desc">End-to-end engineering ownership in startup product teams and operational workflow automation since 2021.</p>
+        <p class="section-desc">Multi-year track record spanning startup AI product engineering (Jun 2024 – Present) and internal workflow automation &amp; operations (Feb 2020 – Sep 2023).</p>
       </div>
 
       <div class="timeline">
         <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div class="timeline-content">
-            <div class="timeline-date">Feb 2024 – Present</div>
+            <div class="timeline-date">Jun 2024 – Present</div>
             <h3 class="timeline-role">AI &amp; Automation Engineer</h3>
             <h4 class="timeline-company">AI MicroMind</h4>
             <p class="timeline-desc">
-              Owned platform features end-to-end in a startup environment—from requirements research and solution design to AI-assisted implementation, code review, debugging, and testing. Built, restructured, and refined 30+ custom workflow and integration nodes iteratively, worked on a conversational Data Agent and Report Bot querying business databases, built full web dashboards deployed on Render, and led technical execution of an internal Flowise API workflow creation and monetization system.
+              Owned AI product and platform capabilities end-to-end in a startup environment—from stakeholder discovery and API contract research through solution architecture, AI-assisted implementation (Claude Code, Google Antigravity), code review, debugging, and verification. Built, restructured, and refined 30+ custom workflow and integration nodes (~10 per iteration), solely executed an internal Flowise API workflow monetization engine A-to-Z, engineered conversational BI Data Agent &amp; Report Bot database tools, and built web dashboards deployed on Render.
             </p>
             <div class="timeline-tags">
               <span>30+ Platform Nodes</span>
@@ -343,11 +377,11 @@
         <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div class="timeline-content">
-            <div class="timeline-date">2020 – 2022</div>
+            <div class="timeline-date">Feb 2020 – Sep 2023</div>
             <h3 class="timeline-role">Workflow Automation &amp; Operations</h3>
             <h4 class="timeline-company">Operatives</h4>
             <p class="timeline-desc">
-              Built internal business process automations starting in 2021 using Zapier, Make, n8n, Teamwork, and Teamwork Desk—supporting operations across ~30 companies via webhook triggers, comment-based workflows, and dynamic variable mapping to significantly reduce repetitive manual work. Supported electronic invoicing operations and investigated system issues across business applications with exposure to ERP/CRM environments (SAP, Odoo, Oracle).
+              Progressed from electronic invoicing operations and cross-system discrepancy resolution across SAP, Odoo, and Oracle (Feb 2020 – 2021) into architecting internal business process automations across ~30 companies using Zapier, Make, n8n, Teamwork, and Teamwork Desk (2021 – Sep 2023)—leveraging webhooks, automated task provisioning, comment triggers, and dynamic variable mapping to eliminate repetitive manual work.
             </p>
             <div class="timeline-tags">
               <span>n8n / Zapier / Make</span>
