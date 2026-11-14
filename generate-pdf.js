@@ -1,199 +1,303 @@
 const PDFDocument = require('pdfkit');
 const fs = require('fs');
 const path = require('path');
+const cvData = require('./cv-data');
 
-function generateResumePDF(roleTitle, summaryText, outputPath) {
-  return new Promise((resolve) => {
+function generateResumePDF(variantKey, outputPath) {
+  const variant = cvData.variants[variantKey];
+  const { profile, experienceMicroMind, experienceOperatives, educationAndTraining } = cvData;
+
+  return new Promise((resolve, reject) => {
+    const pageWidth = 595.28;
+    const pageHeight = 841.89;
+    const margin = 38;
+    const bottomLimit = pageHeight - 36;
+    const contentWidth = pageWidth - margin * 2;
+
     const doc = new PDFDocument({
       size: 'A4',
-      margin: 34,
+      margins: { top: 34, bottom: 36, left: margin, right: margin },
       compress: false,
+      bufferPages: true,
       info: {
-        Title: `Mahmoud Abd El-Ghaffar - ${roleTitle}`,
-        Author: 'Mahmoud Abd El-Ghaffar (Mahmoud Zanaty)',
-        Subject: 'Professional Resume - AI Product Engineer',
-        Keywords: 'AI Product Engineer, AI Solutions, Workflow Automation, Web Applications, Smart Task Assistant, Flowise, MicroMind, TypeScript, PostgreSQL, REST APIs'
+        Title: `Mahmoud Abd El-Ghaffar - ${variant.roleTitle}`,
+        Author: profile.headerName,
+        Subject: variant.subject,
+        Keywords: 'AI Product Engineer, AI Solutions, Workflow Automation, Web Applications, Smart Task Assistant, Flowise, MicroMind, TypeScript, PostgreSQL, REST APIs, Webhooks, OAuth 2.0, Claude Code, Antigravity, Docker, Render, n8n, Zapier, Make, LangChain, LangGraph, RBAC'
       }
     });
 
     const stream = fs.createWriteStream(outputPath);
     doc.pipe(stream);
+    stream.on('error', reject);
 
-    // Design Tokens
-    const primaryColor = '#0284c7';
-    const darkColor = '#0f2942';
-    const bodyTextColor = '#334155';
-    const mutedColor = '#64748b';
+    // Design Palette (Oceanic Slate & Sky — Print-Friendly Executive Hierarchy)
+    const primary = '#0284c7';
+    const tealAccent = '#0d9488';
+    const darkNavy = '#0f2942';
+    const bodyText = '#334155';
+    const muted = '#64748b';
     const ruleColor = '#cbd5e1';
 
-    const pageWidth = 595.28;
-    const margin = 34;
-    const contentWidth = pageWidth - (margin * 2);
+    function drawTopAccentBar() {
+      doc.save();
+      doc.rect(0, 0, pageWidth * 0.65, 4).fill(primary);
+      doc.rect(pageWidth * 0.65, 0, pageWidth * 0.35, 4).fill(tealAccent);
+      doc.restore();
+    }
+
+    function ensureSpace(neededHeight) {
+      if (doc.y + neededHeight > bottomLimit) {
+        doc.addPage();
+        drawTopAccentBar();
+        doc.y = 36;
+      }
+    }
 
     function addSectionHeader(title) {
-      doc.moveDown(0.45);
-      doc.fillColor(darkColor).fontSize(10).font('Helvetica-Bold').text(title.toUpperCase(), margin, doc.y, { characterSpacing: 0.6 });
-      doc.strokeColor(ruleColor).lineWidth(0.8)
-         .moveTo(margin, doc.y + 2)
-         .lineTo(pageWidth - margin, doc.y + 2)
-         .stroke();
-      doc.moveDown(0.35);
+      ensureSpace(46);
+      doc.moveDown(0.5);
+      const yStart = doc.y;
+      doc.fillColor(darkNavy)
+        .font('Helvetica-Bold')
+        .fontSize(10.5)
+        .text(title.toUpperCase(), margin, yStart, { characterSpacing: 0.7, width: contentWidth });
+      const lineY = doc.y + 2;
+      doc.strokeColor(ruleColor).lineWidth(0.75)
+        .moveTo(margin, lineY)
+        .lineTo(pageWidth - margin, lineY)
+        .stroke();
+      doc.strokeColor(primary).lineWidth(2.0)
+        .moveTo(margin, lineY)
+        .lineTo(margin + 36, lineY)
+        .stroke();
+      doc.y = lineY + 7;
     }
 
-    function addBullet(label, text) {
-      doc.fillColor(darkColor).fontSize(8.4).font('Helvetica-Bold').text('•  ' + label + ': ', margin, doc.y, {
-        continued: true,
-        lineGap: 1.4,
-        width: contentWidth
-      });
-      doc.fillColor(bodyTextColor).font('Helvetica').text(text, {
-        lineGap: 1.4,
-        width: contentWidth
-      });
-      doc.moveDown(0.18);
+    function addHangingBullet(label, text, fontSize = 9.0, lineGap = 1.9, bottomSpace = 3) {
+      const textX = margin + 12;
+      const textWidth = contentWidth - 12;
+      const combined = `${label}: ${text}`;
+      doc.font('Helvetica').fontSize(fontSize);
+      const estHeight = doc.heightOfString(combined, { width: textWidth, lineGap }) + bottomSpace;
+      ensureSpace(Math.min(estHeight + 4, 140));
+
+      const startY = doc.y;
+      doc.fillColor(primary).font('Helvetica-Bold').fontSize(fontSize).text('•', margin + 2, startY);
+      doc.fillColor(darkNavy)
+        .font('Helvetica-Bold')
+        .fontSize(fontSize)
+        .text(`${label}: `, textX, startY, { continued: true, lineGap, width: textWidth });
+      doc.fillColor(bodyText)
+        .font('Helvetica')
+        .fontSize(fontSize)
+        .text(text, { lineGap, width: textWidth, align: 'left' });
+      doc.y += bottomSpace;
     }
 
-    function addJobHeader(role, company, dateRange) {
+    function addJobHeader(role, company, period, subtitle) {
+      doc.font('Helvetica').fontSize(8.4);
+      const subH = subtitle ? doc.heightOfString(subtitle, { width: contentWidth, lineGap: 1.4 }) + 6 : 0;
+      ensureSpace(58 + subH);
+
       const yPos = doc.y;
-      doc.fillColor(darkColor).fontSize(9.4).font('Helvetica-Bold').text(`${role} `, margin, yPos, { continued: true });
-      doc.fillColor(primaryColor).text(`— ${company}`);
-      doc.fillColor(mutedColor).fontSize(8.4).font('Helvetica-Bold').text(dateRange, margin, yPos + 0.5, {
+      doc.fillColor(darkNavy).font('Helvetica-Bold').fontSize(10.2).text(`${role} `, margin, yPos, { continued: true });
+      doc.fillColor(primary).font('Helvetica-Bold').fontSize(10.0).text(`— ${company}`);
+      doc.fillColor(muted).font('Helvetica-Bold').fontSize(8.9).text(period, margin, yPos + 0.8, {
         width: contentWidth,
         align: 'right'
       });
       doc.x = margin;
-      doc.moveDown(0.2);
+      doc.y += 2;
+
+      if (subtitle) {
+        doc.fillColor(muted)
+          .font('Helvetica-Oblique')
+          .fontSize(8.4)
+          .text(subtitle, margin, doc.y, { width: contentWidth, lineGap: 1.4 });
+        doc.y += 4;
+      } else {
+        doc.y += 2;
+      }
     }
 
+    // --- Page 1 Top Accent ---
+    drawTopAccentBar();
+
     // 1. Header
-    doc.fillColor(darkColor).fontSize(17.5).font('Helvetica-Bold').text('MAHMOUD ABD EL-GHAFFAR (Mahmoud Zanaty)', margin, doc.y);
+    doc.fillColor(darkNavy)
+      .font('Helvetica-Bold')
+      .fontSize(17.5)
+      .text(profile.headerName, margin, 26, { width: contentWidth });
     doc.moveDown(0.12);
-    doc.fillColor(primaryColor).fontSize(9.8).font('Helvetica-Bold').text(roleTitle, margin, doc.y);
-    doc.moveDown(0.25);
 
-    // Contact Info
-    doc.fillColor(bodyTextColor).fontSize(8.2).font('Helvetica').text('Cairo / Benha, Egypt   •   Phone: ', margin, doc.y, { continued: true });
-    doc.fillColor(primaryColor).font('Helvetica-Bold').text('+20 102 419 0741', { link: 'tel:+201024190741', underline: true, continued: true });
-    doc.fillColor(bodyTextColor).font('Helvetica').text('   •   Email: ', { continued: true });
-    doc.fillColor(primaryColor).font('Helvetica-Bold').text('mahmoudzanaty454@gmail.com', { link: 'mailto:mahmoudzanaty454@gmail.com', underline: true });
+    doc.fillColor(primary)
+      .font('Helvetica-Bold')
+      .fontSize(10.0)
+      .text(variant.roleTitle, margin, doc.y, { width: contentWidth });
+    doc.moveDown(0.28);
 
-    doc.moveDown(0.14);
-    doc.fillColor(bodyTextColor).fontSize(8.2).font('Helvetica').text('LinkedIn: ', margin, doc.y, { continued: true });
-    doc.fillColor(primaryColor).font('Helvetica-Bold').text('linkedin.com/in/mahmoud-abd-el-gaffar-4aa378219', { link: 'https://www.linkedin.com/in/mahmoud-abd-el-gaffar-4aa378219/', underline: true, continued: true });
-    doc.fillColor(bodyTextColor).font('Helvetica').text('   •   GitHub: ', { continued: true });
-    doc.fillColor(primaryColor).font('Helvetica-Bold').text('github.com/8ofrii', { link: 'https://github.com/8ofrii', underline: true, continued: true });
-    doc.fillColor(bodyTextColor).font('Helvetica').text('   •   Portfolio: ', { continued: true });
-    doc.fillColor(primaryColor).font('Helvetica-Bold').text('portfolio-mrt6.onrender.com', { link: 'https://portfolio-mrt6.onrender.com/', underline: true });
+    // Contact Line 1
+    doc.fillColor(bodyText).font('Helvetica').fontSize(8.5)
+      .text(`${profile.location}  •  Phone: `, margin, doc.y, { continued: true });
+    doc.fillColor(primary).font('Helvetica-Bold')
+      .text(profile.phoneDisplay, { link: profile.phoneHref, underline: true, continued: true });
+    doc.fillColor(bodyText).font('Helvetica')
+      .text('  •  Email: ', { continued: true });
+    doc.fillColor(primary).font('Helvetica-Bold')
+      .text(profile.email, { link: profile.emailHref, underline: true });
+
+    doc.moveDown(0.16);
+
+    // Contact Line 2 (sized compactly so all three links sit cleanly on one unbroken line)
+    doc.fillColor(bodyText).font('Helvetica').fontSize(8.15)
+      .text('LinkedIn: ', margin, doc.y, { continued: true });
+    doc.fillColor(primary).font('Helvetica-Bold')
+      .text(profile.linkedinDisplay, { link: profile.linkedinHref, underline: true, continued: true });
+    doc.fillColor(bodyText).font('Helvetica')
+      .text('  •  GitHub: ', { continued: true });
+    doc.fillColor(primary).font('Helvetica-Bold')
+      .text(profile.githubDisplay, { link: profile.githubHref, underline: true, continued: true });
+    doc.fillColor(bodyText).font('Helvetica')
+      .text('  •  Portfolio: ', { continued: true });
+    doc.fillColor(primary).font('Helvetica-Bold')
+      .text(profile.portfolioDisplay, { link: profile.portfolioHref, underline: true });
+
+    doc.y += 7;
+    doc.strokeColor(primary).lineWidth(1.1).moveTo(margin, doc.y).lineTo(pageWidth - margin, doc.y).stroke();
+    doc.y += 4;
 
     // 2. Professional Summary
     addSectionHeader('Professional Summary');
-    doc.fillColor(bodyTextColor).fontSize(8.4).font('Helvetica').text(summaryText, margin, doc.y, {
-      lineGap: 1.8,
-      align: 'justify',
-      width: contentWidth
-    });
+    doc.fillColor(bodyText)
+      .font('Helvetica')
+      .fontSize(9.1)
+      .text(variant.summary, margin, doc.y, {
+        width: contentWidth,
+        lineGap: 2.1,
+        align: 'left'
+      });
+    doc.y += 2;
 
-    // 3. Core Competencies
+    // 3. Core Technical Competencies
     addSectionHeader('Core Technical Competencies');
-    addBullet('AI & Automation', 'AI Agents, Workflow Automation, Flowise, MicroMind Platform, n8n, Make, Zapier, RAG Concepts, LangChain, LangGraph, Model Context Protocol (MCP), LLM API Integrations.');
-    addBullet('Enterprise Integrations', 'REST APIs, Webhooks, OAuth 2.0, Google Workspace, Microsoft 365, CRM Integrations (HubSpot), WhatsApp Integration Initiatives, ERP Exposure (SAP, Odoo, Oracle).');
-    addBullet('Web & UI Engineering', 'HTML5, CSS3, Bootstrap 5, Responsive UI/UX, Dashboard Development, JavaScript (Practical Foundation), Frontend/Backend Integration.');
-    addBullet('Databases', 'PostgreSQL (Direct Hands-on), MySQL (Direct Hands-on), Relational Schema Design, Parameterized Querying.');
-    addBullet('Development & Cloud', 'Google Antigravity, Claude Code, Git/GitHub, Render, Docker, AWS, DigitalOcean, Linux VPS.');
-    addBullet('Programming Foundations', 'JavaScript (Practical Foundation), TypeScript (Basic), Python (Basic).');
+    variant.skillsOrder.forEach((skill) => {
+      addHangingBullet(skill.label, skill.text, 8.85, 1.8, 2.5);
+    });
 
     // 4. Professional Experience
     addSectionHeader('Professional Experience');
 
-    // Job 1
-    addJobHeader('AI & Automation Engineer', 'AI MicroMind', '2024 – Present');
-    doc.fillColor(mutedColor).fontSize(7.9).font('Helvetica-Oblique').text('Startup environment owning technical tasks end-to-end from requirements analysis to testing and delivery.', margin, doc.y);
-    doc.moveDown(0.2);
+    addJobHeader(
+      experienceMicroMind.role,
+      experienceMicroMind.company,
+      experienceMicroMind.period,
+      experienceMicroMind.subtitle
+    );
+    variant.microMindBulletOrder.forEach((b) => {
+      addHangingBullet(b.label, b.text, 9.0, 1.9, 3.2);
+    });
 
-    addBullet('End-to-End Ownership', 'Independently led technical tasks from requirements gathering and API research through solution design, AI-assisted coding, code review, debugging, testing, and delivery.');
-    addBullet('AI Platform & Node Dev', 'Modified existing platform components and built new custom nodes from scratch, enhancing node actions and resolving bugs using Claude Code and Google Antigravity.');
-    addBullet('AI Data Agent & Report Bot', 'Worked on conversational AI tools including a Report Bot and Data Agent that interpret natural-language questions, query connected business databases, and return formatted reports.');
-    addBullet('Workflow & Monetization (Internal)', 'Independently implemented an internal system integrating Flowise APIs to generate Chatflows and Agent Flows from natural language problem descriptions, with LLM selection, API key routing, and monetization support.');
-    addBullet('Web Apps & Integrations', 'Built responsive web dashboards connected to backend APIs and databases (deployed on Render); worked on integrations across Google Workspace, Microsoft 365, HubSpot, webhooks, and external APIs.');
-
-    doc.moveDown(0.22);
-
-    // Job 2
-    addJobHeader('Workflow Automation & Operations', 'Operatives', '2020 – 2022');
-    addBullet('Internal Workflow Automation (2021 – 2022)', 'Built internal business process automations using Zapier, Make, n8n, Teamwork, and Teamwork Desk, utilizing event-driven triggers, webhooks, comment-based automation, and dynamic variable mapping.');
-    addBullet('Operations & E-Invoicing (2020 – 2021)', 'Worked with electronic invoicing processes, troubleshot system discrepancies, and supported enterprise applications with exposure to SAP, Odoo, and Oracle.');
+    doc.y += 6;
+    addJobHeader(
+      experienceOperatives.role,
+      experienceOperatives.company,
+      experienceOperatives.period,
+      experienceOperatives.subtitle
+    );
+    experienceOperatives.bullets.forEach((b) => {
+      addHangingBullet(b.label, b.text, 9.0, 1.9, 3.2);
+    });
 
     // 5. Selected Key Projects
     addSectionHeader('Selected Key Projects');
+    variant.projectOrder.forEach((proj, idx) => {
+      // Measure minimum block header + first bullet to avoid mid-title page split
+      const firstBullet = proj.bullets[0];
+      doc.font('Helvetica').fontSize(8.9);
+      const firstBulletH = doc.heightOfString(`${firstBullet.label}: ${firstBullet.text}`, {
+        width: contentWidth - 12,
+        lineGap: 1.8
+      });
+      ensureSpace(34 + Math.min(firstBulletH, 90));
 
-    // Project 1
-    doc.fillColor(darkColor).fontSize(8.8).font('Helvetica-Bold').text('1. Smart Task Assistant ', margin, doc.y, { continued: true });
-    doc.fillColor(primaryColor).text('[Public Production]  •  ', { continued: true });
-    doc.fillColor(primaryColor).text('github.com/8ofrii/smart-task-assistant', {
-      link: 'https://github.com/8ofrii/smart-task-assistant',
-      underline: true,
-      continued: true
+      const titleLineY = doc.y;
+      doc.fillColor(darkNavy)
+        .font('Helvetica-Bold')
+        .fontSize(9.5)
+        .text(`${idx + 1}. ${proj.title} `, margin, titleLineY, { continued: true });
+
+      const badgeColor = proj.statusKind === 'public' ? primary : muted;
+      doc.fillColor(badgeColor)
+        .font('Helvetica-Bold')
+        .fontSize(8.6)
+        .text(`[${proj.status}]`, { continued: proj.links.length > 0 });
+
+      if (proj.links.length > 0) {
+        proj.links.forEach((lnk) => {
+          doc.fillColor(bodyText).font('Helvetica').fontSize(8.6).text('  •  ', { continued: true });
+          doc.fillColor(primary).font('Helvetica-Bold').fontSize(8.6).text(lnk.label, {
+            link: lnk.url,
+            underline: true,
+            continued: lnk !== proj.links[proj.links.length - 1]
+          });
+        });
+      }
+
+      doc.y += 2;
+      doc.fillColor(muted)
+        .font('Helvetica-Bold')
+        .fontSize(8.2)
+        .text(`Stack: ${proj.stack}`, margin, doc.y, { width: contentWidth, lineGap: 1.4 });
+      doc.y += 2.5;
+
+      proj.bullets.forEach((b) => {
+        addHangingBullet(b.label, b.text, 8.9, 1.85, 2.5);
+      });
+      doc.y += 4;
     });
-    doc.fillColor(bodyTextColor).font('Helvetica').text('  •  ', { continued: true });
-    doc.fillColor(primaryColor).font('Helvetica-Bold').text('Live App', {
-      link: 'https://smart-task-assistant-5gu8.onrender.com',
-      underline: true
-    });
-    doc.moveDown(0.12);
-    addBullet('Architecture & Security', 'Personal project built with TypeScript & PostgreSQL enforcing deterministic Role-Based Access Control (RBAC) that isolates the LLM from business execution rules. Includes Arabic/English NLP, audit logging, and 29 automated tests (Vitest).');
-
-    // Project 2
-    doc.fillColor(darkColor).fontSize(8.8).font('Helvetica-Bold').text('2. AI Workflow Creation & Monetization System ', margin, doc.y, { continued: true });
-    doc.fillColor(mutedColor).font('Helvetica').text('[Internal • Unpublished]');
-    doc.moveDown(0.12);
-    addBullet('Flowise API Integration', 'Researched Flowise APIs and endpoints to automate Chatflow and Agent Flow creation from natural language inputs, supporting user/platform API key selection and monetization logic with completed endpoint testing.');
-
-    // Project 3
-    doc.fillColor(darkColor).fontSize(8.8).font('Helvetica-Bold').text('3. AI Data Agent & Conversational Reporting ', margin, doc.y, { continued: true });
-    doc.fillColor(mutedColor).font('Helvetica').text('[Internal • Anonymized]');
-    doc.moveDown(0.12);
-    addBullet('Database Intelligence', 'Natural-language interface connecting to business databases, retrieving relevant operational results, and formatting structured report outputs for stakeholders.');
 
     // 6. Education & Professional Training
     addSectionHeader('Education & Professional Training');
-    doc.fillColor(darkColor).fontSize(8.6).font('Helvetica-Bold').text('B.Sc. in Computer Engineering ', margin, doc.y, { continued: true });
-    doc.fillColor(bodyTextColor).font('Helvetica').text('— Faculty of Engineering, Shoubra, Benha University (Graduated 2025)');
-    doc.moveDown(0.12);
-    doc.fillColor(darkColor).fontSize(8.6).font('Helvetica-Bold').text('Web Designer Professional Training (120 Hours) ', margin, doc.y, { continued: true });
-    doc.fillColor(bodyTextColor).font('Helvetica').text('— NTI / ITIDA (Aug 25 – Sep 19, 2024) • HTML, CSS, JavaScript, Bootstrap, UI/UX, Portfolio & Proposal Writing');
+    educationAndTraining.forEach((edu) => {
+      doc.font('Helvetica').fontSize(8.6);
+      const detailH = doc.heightOfString(edu.details, { width: contentWidth, lineGap: 1.6 });
+      ensureSpace(26 + detailH);
 
+      const eduY = doc.y;
+      doc.fillColor(darkNavy).font('Helvetica-Bold').fontSize(9.4).text(`${edu.title} `, margin, eduY, { continued: true });
+      doc.fillColor(bodyText).font('Helvetica').fontSize(9.2).text(`— ${edu.institution}`);
+      doc.fillColor(muted).font('Helvetica-Bold').fontSize(8.7).text(edu.period, margin, eduY + 0.5, {
+        width: contentWidth,
+        align: 'right'
+      });
+      doc.x = margin;
+      doc.y += 1.5;
+      doc.fillColor(muted).font('Helvetica').fontSize(8.5).text(edu.details, margin, doc.y, {
+        width: contentWidth,
+        lineGap: 1.6
+      });
+      doc.y += 5;
+    });
+
+    const pageRange = doc.bufferedPageRange();
+    const finalY = Math.round(doc.y);
     doc.end();
 
     stream.on('finish', () => {
-      console.log(`Generated PDF: ${outputPath}`);
+      console.log(`Generated PDF: ${path.basename(outputPath)} | Pages: ${pageRange.count} | Final Y: ${finalY}/${Math.round(bottomLimit)}`);
       resolve();
     });
   });
 }
 
 async function main() {
-  const summaryProduct = "Computer Engineering graduate and AI Product Engineer specializing in translating business requirements into complete, production-ready digital products. Experienced in end-to-end technical ownership—spanning requirements research, solution architecture, AI-assisted development (using Claude Code and Google Antigravity), API integrations, and thorough testing. Proven ability in developing custom platform integration nodes, conversational BI data agents over relational databases, workflow creation and monetization systems, and responsive web dashboards.";
-
-  const summaryAutomation = "Computer Engineering graduate and AI Automation & Integration Engineer with workflow automation experience dating back to 2021. Specializes in building custom platform nodes, event-driven webhooks, API integrations, and conversational AI agents connecting relational databases (PostgreSQL, MySQL), workspace tools, and CRM/ERP interfaces. Employs AI-assisted development workflows to rapidly prototype, test, and deliver end-to-end automations.";
-
-  await generateResumePDF(
-    'AI Product Engineer  |  AI Solutions, Automation & Web Applications',
-    summaryProduct,
-    path.join(__dirname, 'Mahmoud_Abd_El-Ghaffar_Resume.pdf')
-  );
-
-  // Keep Mahmoud_Abd_El-Ghaffar_CV.pdf synchronized so no legacy file persists
-  await generateResumePDF(
-    'AI Product Engineer  |  AI Solutions, Automation & Web Applications',
-    summaryProduct,
-    path.join(__dirname, 'Mahmoud_Abd_El-Ghaffar_CV.pdf')
-  );
-
-  await generateResumePDF(
-    'AI Automation & Integration Engineer  |  Workflow Platforms & Enterprise Integrations',
-    summaryAutomation,
-    path.join(__dirname, 'Mahmoud_Abd_El-Ghaffar_Automation_Engineer.pdf')
-  );
+  await generateResumePDF('product', path.join(__dirname, 'Mahmoud_Abd_El-Ghaffar_Resume.pdf'));
+  await generateResumePDF('product', path.join(__dirname, 'Mahmoud_Abd_El-Ghaffar_CV.pdf'));
+  await generateResumePDF('automation', path.join(__dirname, 'Mahmoud_Abd_El-Ghaffar_Automation_Engineer.pdf'));
 }
 
-main();
+main().catch((err) => {
+  console.error('Failed to generate PDFs:', err);
+  process.exit(1);
+});

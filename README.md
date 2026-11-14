@@ -9,9 +9,11 @@ Official web portfolio and ATS-optimized CV suite for **Mahmoud Abd El-Ghaffar (
 - **Design System:** Executive Frosted Glassmorphism supporting both **Light Mode** (warm alabaster cream & airy sky-blue mesh) and **Dark Mode** (deep oceanic petrol & translucent frosted glass).
 - **Zero-Build Frontend:** Pure semantic HTML5, modern CSS3 (`backdrop-filter`, CSS variables, fluid responsive grids), and vanilla JavaScript (`index.html`, `styles.css`, `script.js`, `resume.html`).
 - **CV Generation & Verification Suite:**
-  - `CV_Master.md` — Editable Markdown master copy.
-  - `generate-pdf.js` — Generates ATS-compliant PDF resumes with clickable hyperlink annotations (`Mahmoud_Abd_El-Ghaffar_Resume.pdf`, `Mahmoud_Abd_El-Ghaffar_CV.pdf`, and `Mahmoud_Abd_El-Ghaffar_Automation_Engineer.pdf`).
+  - `cv-data.js` — Single source of truth driving all CV outputs and role-tailored variants (`product` and `automation`).
+  - `CV_Master.md` — Generated Markdown master copy covering both tailored focus variants.
+  - `generate-pdf.js` — Generates 2-page ATS-compliant PDF resumes with clickable hyperlink annotations (`Mahmoud_Abd_El-Ghaffar_Resume.pdf`, `Mahmoud_Abd_El-Ghaffar_CV.pdf`, and `Mahmoud_Abd_El-Ghaffar_Automation_Engineer.pdf`).
   - `generate-docx.js` — Generates editable Microsoft Word resumes (`Mahmoud_Abd_El-Ghaffar_AI_Product_Engineer.docx` and `Mahmoud_Abd_El-Ghaffar_Automation_Engineer.docx`).
+  - `generate-web-and-md.js` — Regenerates `CV_Master.md` and the interactive Web CV (`resume.html`) with live variant switching.
   - `test-ats.js`, `inspect-pdf.js`, `verify-hyperlinks.js` — Automated ATS parsing, text extraction, and hyperlink integrity checks.
 
 ---

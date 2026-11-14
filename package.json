@@ -3,7 +3,7 @@
   "version": "2.0.0",
   "description": "AI Product Engineer Portfolio & ATS-Optimized Resume Suite",
   "scripts": {
-    "build:cv": "node generate-pdf.js && node generate-docx.js",
+    "build:cv": "node generate-pdf.js && node generate-docx.js && node generate-web-and-md.js",
     "verify:cv": "node test-ats.js && node verify-hyperlinks.js && node inspect-pdf.js"
   },
   "dependencies": {

@@ -1,5 +1,5 @@
-# Mahmoud Abd El-Ghaffar (Mahmoud Zanaty)
-**AI Product Engineer | AI Solutions, Automation & Web Applications**
+# MAHMOUD ABD EL-GHAFFAR (Mahmoud Zanaty)
+**AI Product Engineer  |  AI Solutions, Automation & Web Applications**
 
 - **Location:** Cairo / Benha, Egypt
 - **Phone / WhatsApp:** [+20 102 419 0741](tel:+201024190741)
@@ -12,18 +12,24 @@
 
 ## Professional Summary
 
-Computer Engineering graduate and AI Product Engineer specializing in translating business requirements into complete, production-ready digital products. Experienced in end-to-end technical ownership—spanning requirements research, solution architecture, AI-assisted development (using Claude Code and Google Antigravity), API integrations, and thorough testing. Proven ability in developing custom platform integration nodes, conversational BI data agents over relational databases, workflow creation and monetization architectures, and responsive web dashboards.
+### Primary Focus — AI Product Engineer
+Computer Engineering graduate (2025) and AI Product Engineer who turns ambiguous business requirements into complete, tested digital products. Brings end-to-end technical ownership across requirements analysis, solution architecture, API research, relational database design (PostgreSQL, MySQL), UI/dashboard delivery, and AI-assisted development (Claude Code, Google Antigravity)—delivering safe RBAC web applications, Flowise workflow monetization systems, conversational BI data agents, and custom automation nodes.
+
+### Tailored Focus — AI Automation & Integration Engineer
+Computer Engineering graduate (2025) and AI Automation & Integration Engineer with workflow automation experience dating back to 2021. Specializes in translating operational bottlenecks into reliable AI solutions and automated pipelines—building custom platform nodes from scratch, researching third-party REST APIs and OAuth 2.0/webhook flows, orchestrating Flowise Chatflows and Agent Flows, and connecting relational databases (PostgreSQL, MySQL) and AI agents to enterprise workspace and CRM tools using AI-assisted development workflows (Claude Code, Google Antigravity).
 
 ---
 
 ## Core Technical Competencies
 
-- **AI & Automation:** AI Agents, Workflow Automation, Flowise, MicroMind Platform, n8n, Make, Zapier, RAG Concepts, LangChain, LangGraph, Model Context Protocol (MCP), LLM API Integrations.
-- **Enterprise Integrations:** REST APIs, Webhooks, OAuth 2.0, Google Workspace, Microsoft 365, CRM Integrations (HubSpot), WhatsApp Integration Initiatives, ERP Exposure (SAP, Odoo, Oracle).
-- **Web & UI Engineering:** HTML5, CSS3, Bootstrap 5, Responsive UI/UX, Dashboard Development, JavaScript (Practical Foundation), Frontend/Backend Integration.
-- **Databases:** PostgreSQL (Direct Hands-on), MySQL (Direct Hands-on), Relational Schema Design, Parameterized Querying.
-- **Development & Cloud:** Google Antigravity, Claude Code, Git/GitHub, Render, Docker, AWS, DigitalOcean, Linux VPS.
-- **Programming Foundations:** JavaScript (Practical Foundation), TypeScript (Basic), Python (Basic).
+- **AI & LLM Technologies:** LLM API Integrations, Prompt & Context Engineering, Conversational BI, RAG Concepts, Policy-Grounded Q&A (Zero-Hallucination Design), Token & Cost Estimation
+- **AI Agents & Automation:** AI Agents, Workflow Automation (Since 2021), Flowise (Chatflows & Agent Flows APIs), MicroMind Platform, n8n, Make, Zapier, LangChain, LangGraph, Model Context Protocol (MCP)
+- **Web Development:** Web Applications, Operations Dashboards, HTML5, CSS3, Bootstrap 5, Responsive Design, Bilingual RTL/LTR Interfaces, Frontend–Backend Connectivity
+- **UI/UX & Product Ownership:** Requirements Discovery, End-to-End Solution Architecture, Workflow UX Design, Admin & Verification Interfaces, Stakeholder Translation
+- **Enterprise Integrations:** REST APIs, Webhooks, OAuth 2.0, Google Workspace, Microsoft 365, HubSpot CRM, WhatsApp Integration Initiatives, Enterprise ERP Exposure (SAP, Odoo, Oracle)
+- **APIs & Databases:** PostgreSQL (Direct Hands-on), MySQL (Direct Hands-on), Relational Schema Design, Connection Pooling, Role-Based Access Control (RBAC), Audit Logging, Zod Schema Validation
+- **Development, QA & Cloud:** Claude Code, Google Antigravity, Git / GitHub, Automated Verification (Vitest, Endpoint Testing), Render, Docker, AWS, DigitalOcean, Linux VPS
+- **Programming Foundations:** JavaScript (Practical Foundation); TypeScript & Python (Working Knowledge / AI-Assisted Implementation)
 
 ---
 
@@ -31,43 +37,56 @@ Computer Engineering graduate and AI Product Engineer specializing in translatin
 
 ### **AI MicroMind** — *AI & Automation Engineer*
 **2024 – Present**
-*Startup environment owning technical tasks end-to-end from requirements analysis to testing and delivery.*
+*Startup engineering environment with independent end-to-end ownership from requirements research through design, verification, and delivery.*
 
-- **End-to-End Ownership:** Independently led technical tasks from requirements gathering and API research through solution design, AI-assisted coding, code review, debugging, testing, and delivery.
-- **AI Platform & Node Development:** Modified existing platform components and built new custom nodes from scratch, enhancing node actions and resolving bugs using Claude Code and Google Antigravity.
-- **AI Data Agent & Report Bot:** Worked on conversational AI tools including a Report Bot and Data Agent that interpret natural-language questions, query connected business databases, and return formatted reports.
-- **Workflow Creation & Monetization System (Internal):** Independently implemented an internal system integrating Flowise APIs to generate Chatflows and Agent Flows from natural language problem descriptions, with LLM selection, API key routing, and monetization support.
-- **Web Applications & Enterprise Integrations:** Built responsive web dashboards connected to backend APIs and databases (deployed on Render); worked on integrations across Google Workspace, Microsoft 365, HubSpot, webhooks, and external APIs.
+- **End-to-End Solution Ownership:** Independently owned features and standalone deliverables from requirements gathering and API documentation research through architecture design, AI-assisted implementation (Claude Code, Google Antigravity), code review, debugging, and functional testing.
+- **Workflow Creation & Monetization System (Internal):** Solely executed A-to-Z technical implementation of an internal Flowise API integration converting natural-language problem descriptions into programmatic Chatflows and Agent Flows—with LLM selection, dual-key routing (user key vs. platform monetization key), and Chatflow ID provisioning.
+- **Conversational BI Data Agent & Report Bot:** Developed and refined conversational BI tools—including a natural-language Report Bot and a database-connected Data Agent—interpreting user queries, querying connected relational business databases, and formatting structured operational outputs.
+- **Web Applications & Operational Dashboards:** Built responsive web applications and internal dashboards from scratch (HTML5, CSS3, Bootstrap 5, JavaScript), connecting interactive interfaces to backend services and relational databases deployed on Render.
+- **AI Platform Nodes & Core Debugging:** Architected new custom platform nodes from scratch and upgraded existing node actions inside the automation runtime, investigating integration edge cases and supporting cross-team technical troubleshooting.
+- **Enterprise & SaaS API Integrations:** Researched external API contracts, OAuth 2.0 authentication flows, and webhook payloads to work on integrations across Google Workspace, Microsoft 365, HubSpot CRM, external REST services, databases, and WhatsApp integration initiatives.
 
-### **Operatives** — *Workflow Automation & Operations*
+### **Operatives** — *Workflow Automation & Operations Specialist*
 **2020 – 2022**
+*Progressive operational and internal workflow automation roles separated across distinct delivery phases.*
 
-- **Internal Workflow Automation (2021 – 2022):** Built internal business process automations using Zapier, Make, n8n, Teamwork, and Teamwork Desk, utilizing event-driven triggers, webhooks, comment-based automation, and dynamic variable mapping.
-- **Operations & E-Invoicing Support (2020 – 2021):** Worked with electronic invoicing processes, troubleshot system discrepancies, and supported enterprise applications with exposure to SAP, Odoo, and Oracle.
+- **Internal Workflow Automation (2021 – 2022):** Designed and deployed internal business process automations across Zapier, Make, n8n, Teamwork, and Teamwork Desk—utilizing event-driven triggers, webhooks, automated task creation, comment-based automation, and dynamic variable mapping (task IDs, names, owners).
+- **Operations & E-Invoicing Support (2020 – 2021):** Supported electronic invoicing operations, investigated cross-system discrepancies, and resolved daily workflow bottlenecks across enterprise business environments with hands-on exposure to SAP, Odoo, and Oracle.
 
 ---
 
 ## Selected Key Projects
 
-### **1. Smart Task Assistant** *(Public Production Project)*
-- **Links:** [GitHub Repository](https://github.com/8ofrii/smart-task-assistant) • [Live Application](https://smart-task-assistant-5gu8.onrender.com)
-- **Stack:** TypeScript, PostgreSQL, Role-Based Access Control (RBAC), Arabic/English NLP, Vitest, Render.
-- **Highlights:** Personal project enforcing deterministic authorization boundaries (RBAC) that isolate the AI layer from business execution rules. Features comprehensive audit logging and **29 automated tests**.
+### **1. Smart Task Assistant** *(Public Production • Live Demo)*
+- **Links:** [github.com/8ofrii/smart-task-assistant](https://github.com/8ofrii/smart-task-assistant) • [Live App (Render)](https://smart-task-assistant-5gu8.onrender.com)
+- **Stack:** TypeScript • PostgreSQL • Deterministic RBAC • Zod • Luxon • Arabic/English NLP • Vitest • Render
+- **Security & Architecture:** Designed a bilingual (Arabic/English RTL & LTR) AI task management application that strictly isolates LLM semantic parsing from business execution rules by enforcing deterministic Role-Based Access Control (authorization.service.ts, task.service.ts) and database-backed identity verification in PostgreSQL.
+- **Safeguards & Verification:** Blocks prompt-injection role escalation (403 Forbidden logged to audit_logs), enforces Friday-to-Saturday schedule rollover (Asia/Riyadh timezone via Luxon), grounds policy Q&A without hallucination, documents 100-employee cost modeling (DECISIONS.md), and passes 29 automated Vitest tests plus an interactive T01–T10 web verification suite.
 
 ### **2. AI Workflow Creation & Monetization System** *(Internal Development • Unpublished)*
-- **Stack:** Flowise APIs, REST Integration, LLM Selection, API Key Monetization.
-- **Highlights:** Researched Flowise APIs and endpoints to automate Chatflow and Agent Flow creation from natural language descriptions, supporting user/platform API key selection and monetization logic with completed endpoint testing.
+- **Stack:** Flowise APIs • REST Integration • LLM Routing • API Key Monetization Architecture • Endpoint QA
+- **End-to-End Orchestration:** Independently researched Flowise API schemas and built frontend/backend integration logic transforming natural-language business descriptions into structured Chatflows and Agent Flows, provisioning Chatflow IDs with user-selected LLMs and dual-mode API keys (personal vs. platform-managed monetization keys).
+- **Verification & Status:** Debugged payload validation schemas across Chatflow and Agent Flow endpoints and completed full endpoint testing; retained strictly as an internal development system (never publicly launched).
 
-### **3. AI Data Agent & Conversational Reporting** *(Internal • Anonymized)*
-- **Stack:** AI Agents, Relational Databases (PostgreSQL / MySQL), Dynamic Reporting, Web UI.
-- **Highlights:** Natural-language interface connecting to business databases, retrieving relevant operational results, and formatting structured report outputs for stakeholders.
+### **3. AI Data Agent & Conversational BI Reporting** *(Internal • Anonymized)*
+- **Stack:** AI Agents • Conversational BI • PostgreSQL / MySQL • Structured Report Formatting
+- **Database Intelligence:** Built and refined conversational AI interfaces (Data Agent and Report Bot) translating non-technical natural-language questions into structured relational database queries and readable operational reports verified through functional test scenarios.
+
+### **4. Enterprise Integrations & Custom Platform Nodes** *(Platform Engineering • Anonymized)*
+- **Stack:** Custom Nodes • REST APIs • Webhooks • OAuth 2.0 • Google Workspace • Microsoft 365 • HubSpot • n8n / Make / Zapier
+- **Connectors & Runtime Extensions:** Extended automation platform capabilities by building custom nodes from scratch, upgrading existing actions, and connecting external APIs, OAuth 2.0 services, webhooks, CRM/workspace suites, and internal Teamwork/n8n/Make/Zapier pipelines dating back to 2021.
+
+### **5. Web Applications & Operational Dashboards** *(Web & UI • Render Deployed)*
+- **Stack:** HTML5 • CSS3 • Bootstrap 5 • JavaScript • REST APIs • PostgreSQL / MySQL • Render
+- **Full-Stack UI Delivery:** Designed responsive web frontends and administrative dashboards from scratch, integrating form workflows and live data views with backend endpoints and SQL databases deployed on Render.
 
 ---
 
 ## Education & Professional Training
 
 - **B.Sc. in Computer Engineering**  
-  *Faculty of Engineering, Shoubra — Benha University* (Graduated 2025)
+  *Faculty of Engineering, Shoubra — Benha University* (Graduated 2025)  
+  *Academic foundation in Computer Systems Architecture, Database Management Systems, Algorithms, and Software Engineering.*
 - **Web Designer Professional Training (120 Hours)**  
   *NTI / ITIDA (National Telecommunication Institute)* (Aug 25 – Sep 19, 2024)  
-  *Focus: HTML, CSS, JavaScript, Bootstrap, UI/UX Fundamentals, Portfolio Development, Pricing, Project Management & Proposal Writing.*
+  *Focus: HTML5, CSS3, JavaScript, Bootstrap, UI/UX Design Fundamentals, Portfolio Branding, Project Management, Pricing & Proposal Writing.*
