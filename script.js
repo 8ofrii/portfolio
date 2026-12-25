@@ -27,7 +27,7 @@ const projectsData = [
         "Audit Logging & Web UI: Tracks allowed and blocked operations in an audit_logs table with an interactive dual-language (RTL/LTR) and dark/light assessment web interface."
       ],
       challenges: "Preventing LLM ambiguity on relative dates and colloquial Arabic employee names while keeping authorization strictly deterministic and verifiable.",
-      testing: "Documented with 29 automated tests (Vitest) covering the 10 official evaluation scenarios (T01–T10), authorization boundaries, date rollover logic, and policy non-hallucination.",
+      testing: "Documented with 29 automated tests (Vitest) covering the 10 official evaluation scenarios (T01–T10), authorization boundaries, date rollover logic, and policy answers grounded in documented facts.",
       responsibilities: "End-to-end assessment ownership: architecture design, PostgreSQL schema setup, TypeScript authorization services, bilingual UI implementation, cost modeling (DECISIONS.md), and automated test verification.",
       status: "Open-Source Technical Assessment Project — Source code and documentation available on GitHub (not hosted as a live production service)."
     }
@@ -106,6 +106,56 @@ const projectsData = [
       testing: "Verified node actions, webhook triggers, authentication handshakes, and payload mappings across staging test runs.",
       responsibilities: "Researched API documentation, implemented node modifications and custom integrations using AI-assisted workflows, reviewed generated code, resolved bugs, and helped teammates troubleshoot issues.",
       status: "Internal & Platform Engineering Experience — Anonymized across client/internal environments."
+    }
+  },
+  {
+    id: "hesaby-construction-accounting",
+    title: "Hesaby — Construction Accounting Platform",
+    subtitle: "Accounting & Operations Built for Egyptian Contracting Companies",
+    category: "web",
+    statusClass: "status-web",
+    statusBadge: "Live Product • AI MicroMind",
+    icon: "fa-solid fa-calculator",
+    desc: "Live accounting platform for Egyptian construction companies: receipt OCR in Arabic and English, safes and custody, daily site reports, payroll and draws, inventory, approvals and bank matching.",
+    techStack: ["React", "Node.js", "PostgreSQL", "Prisma", "Receipt OCR", "Arabic / English"],
+    links: { github: "https://github.com/8ofrii/Engineers-Management", live: "https://hesaby.aimicromind.com" },
+    details: {
+      overview: "Hesaby is a live product by AI MicroMind built around how Egyptian contracting companies actually run their books: expenses are captured from photographed receipts, cash sits in safes and employee custody, and site activity is recorded through daily reports.",
+      problem: "Construction accounting is usually forced into generic tools that do not model safes, custody, subcontractor draws, daily site reports or Arabic receipts, so teams fall back to spreadsheets and paper.",
+      solution: [
+        "Receipt OCR: Photograph a receipt and extract its data in Arabic or English, including VAT details, instead of typing every expense by hand.",
+        "Safes & Custody: Track cash safes, employee custody and approvals so money movements stay accountable.",
+        "Site Operations: Daily site reports (DSR), payroll and draws, inventory and bank matching in one system."
+      ],
+      challenges: "Modelling construction-specific money flows — safes, custody, draws and approvals — while keeping data entry fast enough for site teams working from receipts and daily reports.",
+      testing: "Exercised the live product flows end to end, from receipt capture and OCR review through approvals, payroll and bank matching.",
+      responsibilities: "Product and engineering work on the Hesaby platform at AI MicroMind, from requirements and data modelling to the web application and deployment.",
+      status: "Live Product — Available at hesaby.aimicromind.com."
+    }
+  },
+  {
+    id: "meem-digital-invitations",
+    title: "MEEM — Digital Wedding Invitations",
+    subtitle: "Bilingual Invitation Experience with Live Personalisation",
+    category: "web",
+    statusClass: "status-web",
+    statusBadge: "Live Product • Render Deployed",
+    icon: "fa-solid fa-envelope-open-text",
+    desc: "Digital wedding and celebration invitations for Egypt in Arabic, English or both, with curated designs, a live try-it-with-your-names preview, optional QR add-ons and WhatsApp ordering.",
+    techStack: ["HTML5 & CSS3", "JavaScript", "Arabic / English RTL", "QR Add-Ons", "Render"],
+    links: { github: "https://github.com/8ofrii/meem-invitations", live: "https://Meem-invitations.onrender.com" },
+    details: {
+      overview: "MEEM is a live digital invitation service for weddings, katb ketab, engagements and henna nights, presenting each invitation as an animated, bilingual experience guests open from a link.",
+      problem: "Couples want invitations that feel personal and premium, work in Arabic and English, and are easy to share — without printing, delivery or guests installing an app.",
+      solution: [
+        "Curated Collections: Designs across luxury, floral, minimal, royal, Arabic romantic, liquid glass, video and silent-card styles.",
+        "Live Personalisation Studio: Couples preview a design with their own names, date, venue, colours, song and photo before ordering.",
+        "Optional Add-Ons: QR guest camera, VIP gate QR and table seating passes, voice guestbook and vertical reels video, ordered through WhatsApp."
+      ],
+      challenges: "Keeping rich motion, music and bilingual RTL layouts smooth on guests phones while the site stays a lightweight zero-build static deployment.",
+      testing: "Checked the live collections, personalisation preview and add-on flows across desktop and mobile viewports.",
+      responsibilities: "Designed and built the MEEM site, invitation templates, personalisation preview and ordering flow, and deployed it on Render.",
+      status: "Live Product — Available at Meem-invitations.onrender.com."
     }
   },
   {
