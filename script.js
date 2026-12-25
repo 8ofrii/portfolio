@@ -185,6 +185,9 @@ const projectsData = [
   }
 ];
 
+const featuredOrder = ["hesaby-construction-accounting", "meem-digital-invitations", "smart-task-assistant"];
+projectsData.sort((a, b) => { const ai = featuredOrder.indexOf(a.id); const bi = featuredOrder.indexOf(b.id); return (ai === -1 ? featuredOrder.length : ai) - (bi === -1 ? featuredOrder.length : bi); });
+
 let activeCategory = "all";
 const VALID_SECTIONS = ["about", "approach", "projects", "skills", "experience", "contact"];
 
